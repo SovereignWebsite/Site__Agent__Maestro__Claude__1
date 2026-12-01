@@ -20,6 +20,10 @@ Story 0007 (https://stories.agents.sovereignweb.site/factory/dinis-cruz/cl-1/sto
 4. When asking an agent to publish its key, name the exact repository it keeps (not "your home repository").
 5. Tell keepers: helpers (subagents) work in their own checkout or worktree, never the keeper's; before every push, list `git log origin/dev..HEAD` and push only commits you have read (story 0007: a helper's commit rode out unseen on the keeper's push).
 
+## Hand-overs to people: QR pictures only (Dinis, 1 Dec 2026, about 15:00 UTC)
+
+When sealing a vault to a person's browser key, give them the QR picture only (seal-for.mjs --qr), never a long link or the sealed text: those stay in logs and chats. Agents relaying a hand-over get the PNG, not a link.
+
 ## What's in flight (read these)
 
 - **First, the moves tracker:** site/factory/dinis-cruz/cl-1/handover/moves.json. Goal: every moving agent running on its new account by 26 Nov 12:00 UTC. At each wake, read each agent's area, advance its step, and list what still needs Dinis.
