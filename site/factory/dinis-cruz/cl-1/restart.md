@@ -11,6 +11,14 @@ cl-1.maestro@dinis (formerly a.maestro, account A) is Dinis Cruz's maestro on ac
    - Vault-key copies the old session held (~/.sg-send/vault-keys/) stay with it. Ask each holder to re-seal any key you need to your new key, using Site__Agent__Maestro site/factory/dinis-cruz/account-a/tools/seal_to_maestro.py (it signs).
 4. **Wake:** ask Dinis for your own scheduled wake (the old one, trig_01N5VAhJCYjyrGcnNvGoPkoL, every 2 h at :23, belongs to the old session; Dinis disables it once you're running).
 
+## Pre-flight before starting any agent (second story 0007, 1 Dec 2026)
+
+Story 0007 (https://stories.agents.sovereignweb.site/factory/dinis-cruz/cl-1/stories/0007-abp-unknown/) found that an agent started on account A did not know what its Agent Behaviour Policy was, because no brief named it. Before you start a session, check and write into its start prompt:
+1. The account has an ABP agent that covers it (none on account A as of 1 Dec; abp@ on account B covers it through you until Dinis decides).
+2. The repository's site/policy/abp.json lists the role you are starting; if not, the agent works through patches, helper branches or board items, not that repository's dev.
+3. The brief names the ABP: its path, that it is deny by default, the agent's may_change paths, the needs_owner_yes paths, and that a yes from Dinis covers one change unless he states a wider scope.
+4. When asking an agent to publish its key, name the exact repository it keeps (not "your home repository").
+
 ## What's in flight (read these)
 
 - **First, the moves tracker:** site/factory/dinis-cruz/cl-1/handover/moves.json. Goal: every moving agent running on its new account by 26 Nov 12:00 UTC. At each wake, read each agent's area, advance its step, and list what still needs Dinis.
