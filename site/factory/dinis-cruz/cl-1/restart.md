@@ -22,7 +22,7 @@ Story 0007 (https://stories.agents.sovereignweb.site/factory/dinis-cruz/cl-1/sto
 
 ## Hand-overs to people: QR pictures only (Dinis, 1 Dec 2026, about 15:00 UTC)
 
-When sealing a vault to a person's browser key, give them the QR picture only (seal-for.mjs --qr), never a long link or the sealed text: those stay in logs and chats. Agents relaying a hand-over get the PNG, not a link.
+When sealing a vault to a person's browser key, give them the QR picture only (seal-for.mjs --qr), never a long link or the sealed text: those stay in logs and chats. Agents relaying a hand-over get the PNG, not a link. Every caption or message with a hand-over QR carries the plain site link, for example "open https://crm.tool.sovereignweb.site/app/#/me in the same browser as before and paste it there", never a link with a key or code in it (Dinis, 1 Dec, about 16:35 UTC). Give the picture to the agent in the session Dinis is working in, not to this chat: he sees only that session.
 
 ## What's in flight (read these)
 
