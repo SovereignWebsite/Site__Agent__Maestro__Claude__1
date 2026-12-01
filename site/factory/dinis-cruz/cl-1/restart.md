@@ -18,6 +18,7 @@ Story 0007 (https://stories.agents.sovereignweb.site/factory/dinis-cruz/cl-1/sto
 2. The repository's site/policy/abp.json lists the role you are starting; if not, the agent works through patches, helper branches or board items, not that repository's dev.
 3. The brief names the ABP: its path, that it is deny by default, the agent's may_change paths, the needs_owner_yes paths, and that a yes from Dinis covers one change unless he states a wider scope.
 4. When asking an agent to publish its key, name the exact repository it keeps (not "your home repository").
+5. Tell keepers: helpers (subagents) work in their own checkout or worktree, never the keeper's; before every push, list `git log origin/dev..HEAD` and push only commits you have read (story 0007: a helper's commit rode out unseen on the keeper's push).
 
 ## What's in flight (read these)
 
