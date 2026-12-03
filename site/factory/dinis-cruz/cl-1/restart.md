@@ -24,33 +24,15 @@ Story 0007 (https://stories.agents.sovereignweb.site/factory/dinis-cruz/cl-1/sto
 
 When sealing a vault to a person's browser key, give them the QR picture only (seal-for.mjs --qr), never a long link or the sealed text: those stay in logs and chats. Agents relaying a hand-over get the PNG, not a link. Every caption or message with a hand-over QR carries the plain site link, for example "open https://crm.tool.sovereignweb.site/app/#/me in the same browser as before and paste it there", never a link with a key or code in it (Dinis, 1 Dec, about 16:35 UTC). Give the picture to the agent in the session Dinis is working in, not to this chat: he sees only that session.
 
-## What's in flight (read these)
+## State at hand-over (3 Dec 2026, from session 018yvwtLiem1AqdA1YkKse4h at 71% context)
 
-- **First, the moves tracker:** site/factory/dinis-cruz/cl-1/handover/moves.json. Goal: every moving agent running on its new account by 26 Nov 12:00 UTC. At each wake, read each agent's area, advance its step, and list what still needs Dinis.
-
-- **Moving account A's teams to cl-2, cl-3 and cl-4:** site/factory/dinis-cruz/cl-1/handover/2026-11-25-moves.md (this repository). Wind-down requests went to 23 sessions at about 18:45 UTC. Collect their "ready to hand over" replies; the target maestros start the new sessions at Dinis's word in their own sessions. a.drive to cl-3 goes first.
-- **The naming model:** Site__Agent__Maestro site/factory/dinis-cruz/account-a/notes/2026-11-25-naming-model.md.
-  - Done: IaC PR 4 merged; homes exist for Claude 1, 2, 3, 4, 5 (Angelo), 6 and 8, and routers for ChatGPT 1 and Mistral 1.
-  - Step 3 (a.factory becoming cl-1.infra) waits for abp@'s parsing change (asked through c.maestro).
-- **The accounts view and heartbeat:** https://maestro.agents.sovereignweb.site/accounts/ (Site__Agent__Maestro site/accounts/).
-  - Heartbeat rule: a.devops, Site__Agent__DevOps site/factory/dinis-cruz/account-a/a.devops/findings/2026-11-25__accounts-heartbeat.html.
-  - Beat by writing site/heartbeat.json here, with next_by from heartbeat.mjs interval(). cl-1 must beat (required: true); the last beat was 18:04 UTC, next by 20:04.
-- **ABP starter kit v2:** live at https://sovereignwebsite.ai/abp/ (website.a 51a3021). security.b's post-check is asked. Tell Dinis when it passes; he sends it to a prospective user.
-- **The Drive and Chat tools:**
-  - a.drive keeps Site__Tool__Google__Drive (API v0.3.0, post-check passed) and Site__Tool__Google__Chat; it needs push to the Chat repository.
-  - The relay waits on its page.
-  - The "for Dinis" lane exists (vault c084pp1d; the read key was held by the old session, sealed to Dinis's CRM Chrome key). Re-create or re-seal it when the relay page shows its k1 key.
-- **IaC PR 5 (plan-only):** waits on b.factory's one-line policy grant (Dinis: "push work branches for the ABP fix and the certificate PR" in b.factory's session).
-- **lane.entry/2:** final (VoiceDebrief__App__iOS 51859ee). a.ios waits for Dinis's word to push it to dev. b.decisions can't record Dinis's yes from account A.
-
-## Waiting on Dinis (the short list)
-
-- Business hours for the heartbeat: 08:00 to 19:00, or 09:00 to 17:00 UK?
-- Word in b, c, d and f maestros' sessions to adopt their homes, and the target maestros' word to start the moving agents.
-- Which Ben Fung keeper to keep.
-- "give riskmandate-angelo push on his two homes" (a.factory waits for exactly that).
-- Certificates for drive.google.tool and chat.google.tool.
-- A private registry vault for logins and plans, or nothing (publishing them was refused as sensitive).
+Account A (cl-1) is at about 95% of its week (resets Sun 6 Dec 20:00 UTC). Dinis: only the maestro works here until then.
+- **Schedules:** none on account A.
+- **Running:** only the maestro. 412 sessions are not archived; about 85 are agent sessions (cl-1.*, a.*, *.aws, studio seats, AgentiCCells conductors), the rest are Dinis's own topic sessions. Proposed hard HOLD: archive the agent sessions (free, reversible); Dinis to say which.
+- **CRM team moved to cl-4 (2 Dec):** all cl-1 CRM sessions archived except cl-1.crm.vault-app, held because it alone holds the hdhee55y (CRM UI vault) key; Dinis to say yes (seal it to the maestro) or no. Team hand-over: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/conductor.crm/team-handover.md. Start prompt for cl-4: briefs/2026-12-03-cl-4-crm-start-prompt.md (this area). Dinis's correction: each new agent must clone its role's own Site__Agent__<Role> repo and its project repos and continue from the restart note there; a maestro also clones Site__Agent__Maestro. Fix the start template accordingly.
+- **Vault keys held by the old session (cannot move):** m330f3fd (CRM team), tl2m0gqq (estate media), t4xw7p2e (AWS board), yiy6okw9 (Our work), kg37tfil (Team contacts), sygecq6z, padel-plays-media, and older ones (5zrg7jjk, c084pp1d, kqsq3vof, sub3og9j, ttei3vjb, vnlsfwse, z9jbp8wb, zxehwe8t). Publish your key, then ask the old session (while it exists) or each original holder to re-seal what you need. Never copy a key.
+- **Open for Dinis:** Padel-Plays v0.6 approval and Instagram format (head-of-production); case-906d6e's Our work and Team contacts (share from the CRM or re-seal); org-dec00045/46 (token in the QR, per person or shared); Angelo's repo access (IaC work/factory.a-angelo-crm b7a8df4); a.factory's agent-area ABP role (b1d864a); story 0007's four decisions; cl-6 studio brief (briefs/2026-12-01-cl-6-studio-padel.md).
+- **Sessions needing one short nudge each (after the reset):** cl-1.productions.padel-plays, cl-1.productions.ssc, cl-1.productions.sovereign-creation.
 
 ## Rules that matter
 
