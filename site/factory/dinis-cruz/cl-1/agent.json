@@ -25,13 +25,44 @@
       "home": "SovereignWebsite/Site__Agent__Licence-to-Operate",
       "area": "site/factory/dinis-cruz/cl-1/licence-to-operate/",
       "started": "2026-12-07T12:44Z"
+    },
+    {
+      "name": "cl-1.infra@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtMzG8u34Fn6tu62bSV",
+      "home": "SovereignWebsite/Site__Agent__Infra",
+      "area": "site/factory/dinis-cruz/cl-1/",
+      "started": "2026-12-07T13:24Z"
+    },
+    {
+      "name": "cl-1.services.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+      "home": "SovereignWebsite/Site__Agent__Conductor",
+      "area": "site/factory/dinis-cruz/cl-1/services/",
+      "started": "2026-12-07T13:24Z"
     }
   ],
   "waiting_on": [
     {
-      "what": "joiner reviews and key commits from cl-1.jml and cl-1.licence-to-operate",
+      "what": "key and area commits from cl-1.infra and cl-1.services.conductor",
       "who": "those agents",
-      "since": "2026-12-07T12:45Z"
+      "since": "2026-12-07T13:24Z"
+    },
+    {
+      "what": "licenses-to-operate site repo and push for account A licence records",
+      "who": "cl-1.infra",
+      "since": "2026-12-07T13:24Z"
+    },
+    {
+      "what": "first Factory delivery (Agentics Foundation debrief)",
+      "who": "cl-1.services.conductor",
+      "since": "2026-12-07T13:24Z"
+    },
+    {
+      "what": "consent to name the Yours to keep requester; unpushed-work check before archiving",
+      "who": "Dinis; cl-1.maestro",
+      "since": "2026-12-07T13:24Z"
     }
   ],
   "repositories": {
@@ -45,5 +76,5 @@
     "recycle_by": 375000,
     "refresh_at": 250000
   },
-  "updated": "2026-12-07T12:51Z"
+  "updated": "2026-12-07T13:24Z"
 }
