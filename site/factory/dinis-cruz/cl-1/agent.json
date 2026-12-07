@@ -1,0 +1,44 @@
+{
+  "name": "cl-1.maestro@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+  "role": "maestro for Claude account A (cl-1)",
+  "key": {
+    "file": "site/keys/cl-1.maestro.json",
+    "fingerprint": "sha256:1f20cd34302e8a74",
+    "signing_fingerprint": "sha256:8809a187b8d55205"
+  },
+  "state": "working: mapping the services factory and observability by delivery; then archiving on account A",
+  "children": [
+    {
+      "name": "cl-1.jml@dinis",
+      "generation": 1,
+      "home": "SovereignWebsite/Site__Agent__JML",
+      "started": "2026-12-07"
+    },
+    {
+      "name": "cl-1.licence-to-operate@dinis",
+      "generation": 1,
+      "home": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+      "started": "2026-12-07"
+    }
+  ],
+  "waiting_on": [
+    {
+      "what": "joiner reviews and key commits from cl-1.jml and cl-1.licence-to-operate",
+      "who": "those agents",
+      "since": "2026-12-07T12:45Z"
+    }
+  ],
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+    "working": [
+      "SovereignWebsite/Site__Agent__Maestro"
+    ]
+  },
+  "recycle": {
+    "mark": 250000,
+    "recycle_by": 375000
+  },
+  "updated": "2026-12-07T12:45Z"
+}
