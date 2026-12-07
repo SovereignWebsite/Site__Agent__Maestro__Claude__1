@@ -27,7 +27,7 @@
   {
    "repo": "SovereignWebsite/Site__Agent__Maestro",
    "branch": "dev",
-   "role": "shared maestro site; account A licence records to be placed at site/factory/dinis-cruz/account-a/licence/",
+   "role": "shared maestro site; account A licence records to be placed at (dropped)",
    "access": "read",
    "push_needed": true,
    "checked": "b8fe6fe"
