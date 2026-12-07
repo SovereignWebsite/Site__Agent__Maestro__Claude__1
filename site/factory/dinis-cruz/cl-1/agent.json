@@ -20,11 +20,12 @@
     },
     {
       "name": "cl-1.licence-to-operate@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
       "home": "SovereignWebsite/Site__Agent__Licence-to-Operate",
       "area": "site/factory/dinis-cruz/cl-1/licence-to-operate/",
-      "started": "2026-12-07T12:44Z"
+      "started": "2026-12-07T13:44Z",
+      "previous": "gen 1 archived 2026-12-07 on Dinis's word"
     },
     {
       "name": "cl-1.infra@dinis",
@@ -76,5 +77,5 @@
     "recycle_by": 375000,
     "refresh_at": 250000
   },
-  "updated": "2026-12-07T13:24Z"
+  "updated": "2026-12-07T13:44Z"
 }
