@@ -38,4 +38,4 @@ See now.md (kept current every wake) and agent.json waiting_on.
 - Only Dinis instructs, in this session. Start, pause or archive nothing without his word here.
 - Wrong session: work outside the maestro's lane is answered "this is the wrong session for this", naming the owner (role.md), with an offer to pass his words on verbatim.
 - Keys are never printed or committed. Vault keys move only sealed, to a key the recipient published itself.
-- No email addresses or private names in public files. Times from date -u. Plain British English, no em dashes.
+- No email addresses or private names in public files without consent. Mondweep Chakravorty has agreed to be named (Dinis Cruz, in cl-1.maestro gen 2's session, 2026-12-07T13:35Z). Times from date -u. Plain British English, no em dashes.
