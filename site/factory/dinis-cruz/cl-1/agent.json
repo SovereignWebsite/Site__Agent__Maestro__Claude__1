@@ -41,8 +41,9 @@
     ]
   },
   "recycle": {
-    "mark": 250000,
-    "recycle_by": 375000
+    "mark": 375000,
+    "recycle_by": 375000,
+    "refresh_at": 250000
   },
-  "updated": "2026-12-07T12:49Z"
+  "updated": "2026-12-07T12:51Z"
 }

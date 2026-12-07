@@ -6,7 +6,8 @@
  "account": "cl-1 (account A)",
  "parent": {
   "agent": "cl-1.maestro@dinis (gen 1)",
-  "note": "gen 1 handed over and is archived; the maestro starts its own successor"
+  "note": "gen 1 handed over and is archived; the maestro starts its own successor",
+  "session": "https://claude.ai/code/session_018yvwtLiem1AqdA1YkKse4h"
  },
  "started_at": "2026-12-03T12:55Z",
  "basis": {
@@ -48,11 +49,12 @@
   "cost_line": "now.md"
  },
  "recycle": {
-  "mark": 250000,
+  "mark": 375000,
   "recycle_by": 375000,
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro (itself)",
-  "autocompact": "enabled by the platform (threshold 784k); recycle happens well before it"
+  "autocompact": "enabled by the platform (threshold 784k); recycle happens well before it",
+  "note": "maestros recycle at 375k (Site__Agent__Maestro CLAUDE.md); \u267b\ufe0f and restart.md refresh at 250k"
  },
  "vault_keys": {
   "held": 15,
@@ -71,5 +73,5 @@
   "not_used": "no other credential"
  },
  "role_file": "role.md next to this file",
- "updated_at": "2026-12-07T12:49Z"
+ "updated_at": "2026-12-07T12:51Z"
 }

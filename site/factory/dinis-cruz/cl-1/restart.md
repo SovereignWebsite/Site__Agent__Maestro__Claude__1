@@ -1,15 +1,22 @@
-# Restart: how a fresh cl-1.maestro takes over (25 Nov 2026, 18:45 UTC)
+# Restart: how cl-1.maestro gen 3 takes over from gen 2 (2026-12-07T12:51Z)
 
-cl-1.maestro@dinis (formerly a.maestro, account A) is Dinis Cruz's maestro on account A (cl-1): it relays between account A's sessions and the other accounts' maestros, files decisions, holds sealed copies of vault keys, and briefs Dinis. The old session (https://claude.ai/code/session_018yvwtLiem1AqdA1YkKse4h) ran with a very large context, so a fresh session replaces it to save account A's room.
+cl-1.maestro@dinis is Dinis Cruz's maestro on Claude account A (cl-1): it relays between account A's sessions and the other accounts' maestros, starts and archives account A's conductors, reviewers and its own successor (parent only), holds sealed vault keys, and keeps the account A map by delivery. Gen 2: https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC (took over from gen 1, session_018yvwtLiem1AqdA1YkKse4h, now archived).
 
-## Start
+## When to recycle
+- Check get_session external_metadata.context_usage.used_tokens at each turn start. At 250k put ♻️ in the title and refresh this file; recycle by 375k (maestros, Site__Agent__Maestro CLAUDE.md). The platform's own autocompact (784k) must never be reached.
+- Gen 2 starts gen 3 itself (create_session, source this repository, dev), with a prompt naming this file. Gen 3 publishes its key; gen 2 checks the key commit, seals every vault key to it, and is archived by Dinis's word or by gen 3 once he says so.
 
-1. Attach this repository (Site__Agent__Maestro__Claude__1), plus PrompTugal/PrompTugal__News__Website, SovereignWebsite/Site__Agent__Maestro and AgentiCCells/AgentiCCells__Cell__Email.
-2. Run `bash tools/setup-signing.sh cl-1.maestro@dinis <your session URL>`. It makes a new key. Commit it as site/keys/cl-1.maestro.json, replacing the old session's key, and say in the commit that the old one is superseded. Your session cannot read the old key, by design.
-3. **The maestros' channel:** sealed lanes on dev.send.sgraph.ai. The tool is PrompTugal__News__Website board/team/maestro.a/tools/maestro_mail.py (drain/send, `--me maestro.a-account-a`).
-   - The old inbox key lives only in the old container. Make a new inbox for yourself with the same tool's `issue` command, sealed to your new key, and tell b, c and d maestros its id.
-   - Vault-key copies the old session held (~/.sg-send/vault-keys/) stay with it. Ask each holder to re-seal any key you need to your new key, using Site__Agent__Maestro site/factory/dinis-cruz/account-a/tools/seal_to_maestro.py (it signs).
-4. **Wake:** ask Dinis for your own scheduled wake (the old one, trig_01N5VAhJCYjyrGcnNvGoPkoL, every 2 h at :23, belongs to the old session; Dinis disables it once you're running).
+## Start (gen 3)
+1. Read CLAUDE.md, START.md, this file, setup.json, agent.json and now.md here; clone (depth 1, dev) SovereignWebsite/Site__Agent__Maestro and read its CLAUDE.md: titles, parent-only starts, recycle, decisions first.
+2. bash tools/setup-signing.sh cl-1.maestro@dinis <your session URL>; commit only site/keys/cl-1.maestro.json, saying gen 2's key is superseded. Tell gen 2 the commit.
+3. Open the sealed vault keys gen 2 sends (sgit hybrid envelopes signed by gen 2's key in site/keys at its commit); store 0600 under ~/.sg-send/vault-keys; never print. Confidential ones (kg37tfil, yiy6okw9, sygecq6z) stay with the maestro and people, never agents.
+4. Set the title 🟣 ▶️ 🎼 cl-1.maestro@dinis (gen 3), then 🟢 when set up; write setup.json and agent.json for gen 3.
+5. Ask cl-1.jml and cl-1.licence-to-operate for the joiner review and licence round.
+
+## Children (account A)
+- cl-1.jml@dinis gen 1 (Site__Agent__JML, site/factory/dinis-cruz/cl-1/): JML reviews and the leavers list.
+- cl-1.licence-to-operate@dinis gen 1 (Site__Agent__Licence-to-Operate, site/factory/dinis-cruz/cl-1/licence-to-operate/): the licence ledger for account A.
+- The maestro mail tool (sealed lanes to the other maestros): site/factory/dinis-cruz/cl-1/tools/maestro_mail.py. Gen 2 has no inbox issued yet.
 
 ## Pre-flight before starting any agent (second story 0007, 1 Dec 2026)
 
@@ -24,19 +31,11 @@ Story 0007 (https://stories.agents.sovereignweb.site/factory/dinis-cruz/cl-1/sto
 
 When sealing a vault to a person's browser key, give them the QR picture only (seal-for.mjs --qr), never a long link or the sealed text: those stay in logs and chats. Agents relaying a hand-over get the PNG, not a link. Every caption or message with a hand-over QR carries the plain site link, for example "open https://crm.tool.sovereignweb.site/app/#/me in the same browser as before and paste it there", never a link with a key or code in it (Dinis, 1 Dec, about 16:35 UTC). Give the picture to the agent in the session Dinis is working in, not to this chat: he sees only that session.
 
-## State at hand-over (3 Dec 2026, from session 018yvwtLiem1AqdA1YkKse4h at 71% context)
-
-Account A (cl-1) is at about 95% of its week (resets Sun 6 Dec 20:00 UTC). Dinis: only the maestro works here until then.
-- **Schedules:** none on account A.
-- **Running:** only the maestro. 412 sessions are not archived; about 85 are agent sessions (cl-1.*, a.*, *.aws, studio seats, AgentiCCells conductors), the rest are Dinis's own topic sessions. Proposed hard HOLD: archive the agent sessions (free, reversible); Dinis to say which.
-- **CRM team moved to cl-4 (2 Dec):** all cl-1 CRM sessions archived except cl-1.crm.vault-app, held because it alone holds the hdhee55y (CRM UI vault) key; Dinis to say yes (seal it to the maestro) or no. Team hand-over: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/conductor.crm/team-handover.md. Start prompt for cl-4: briefs/2026-12-03-cl-4-crm-start-prompt.md (this area). Dinis's correction: each new agent must clone its role's own Site__Agent__<Role> repo and its project repos and continue from the restart note there; a maestro also clones Site__Agent__Maestro. Fix the start template accordingly.
-- **Vault keys held by the old session (cannot move):** m330f3fd (CRM team), tl2m0gqq (estate media), t4xw7p2e (AWS board), yiy6okw9 (Our work), kg37tfil (Team contacts), sygecq6z, padel-plays-media, and older ones (5zrg7jjk, c084pp1d, kqsq3vof, sub3og9j, ttei3vjb, vnlsfwse, z9jbp8wb, zxehwe8t). Publish your key, then ask the old session (while it exists) or each original holder to re-seal what you need. Never copy a key.
-- **Open for Dinis:** Padel-Plays v0.6 approval and Instagram format (head-of-production); case-906d6e's Our work and Team contacts (share from the CRM or re-seal); org-dec00045/46 (token in the QR, per person or shared); Angelo's repo access (IaC work/factory.a-angelo-crm b7a8df4); a.factory's agent-area ABP role (b1d864a); story 0007's four decisions; cl-6 studio brief (briefs/2026-12-01-cl-6-studio-padel.md).
-- **Sessions needing one short nudge each (after the reset):** cl-1.productions.padel-plays, cl-1.productions.ssc, cl-1.productions.sovereign-creation.
+## State at hand-over
+See now.md (kept current every wake) and agent.json waiting_on.
 
 ## Rules that matter
-
-- Start, pause or archive nothing without Dinis's word in your own session.
-- Keys are never printed or committed. Vault keys are only ever passed sealed.
-- No email addresses or private names in public files: Angelo has agreed to be named; Mondweep has not, and is not in the swarm.
-- Times from date -u.
+- Only Dinis instructs, in this session. Start, pause or archive nothing without his word here.
+- Wrong session: work outside the maestro's lane is answered "this is the wrong session for this", naming the owner (role.md), with an offer to pass his words on verbatim.
+- Keys are never printed or committed. Vault keys move only sealed, to a key the recipient published itself.
+- No email addresses or private names in public files. Times from date -u. Plain British English, no em dashes.
