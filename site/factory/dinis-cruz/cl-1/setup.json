@@ -1,0 +1,75 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.maestro@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+ "generation": 2,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 1)",
+  "note": "gen 1 handed over and is archived; the maestro starts its own successor"
+ },
+ "started_at": "2026-12-03T12:55Z",
+ "basis": {
+  "words": "can you refresh your current session (since you are now at 71% context)",
+  "where": "cl-1.maestro gen 1's session",
+  "when": "2026-12-03"
+ },
+ "lane": "account A's maestro: relay, starts and archives (parent only), sealed vault keys, the account A map by delivery",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "branch": "dev",
+   "role": "shared maestro site; account A licence records to be placed at site/factory/dinis-cruz/account-a/licence/",
+   "access": "read",
+   "push_needed": true,
+   "checked": "b8fe6fe"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.maestro.json",
+  "commit": "a2b7c6b",
+  "signing_fingerprint": "sha256:8809a187b8d55205",
+  "previous_generations": "gen 1 key superseded in a2b7c6b"
+ },
+ "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83c\udfbc cl-1.maestro@dinis (gen 2)",
+ "wake": "none yet; woken by Dinis or by messages",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "opus (served claude-opus-5-5)",
+  "paid_tools": "none",
+  "quote_rule": "quote in my session before any paid run; Dinis's yes first",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "mark": 250000,
+  "recycle_by": 375000,
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro (itself)",
+  "autocompact": "enabled by the platform (threshold 784k); recycle happens well before it"
+ },
+ "vault_keys": {
+  "held": 15,
+  "where": "session-local, 0600, never committed; sealed hand-over from gen 1 verified 6 Dec"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "signer": "to confirm with Dinis (the maestro cannot sign its own)"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub (session)",
+   "sgit key for sealed vault keys"
+  ],
+  "not_used": "no other credential"
+ },
+ "role_file": "role.md next to this file",
+ "updated_at": "2026-12-07T12:49Z"
+}
