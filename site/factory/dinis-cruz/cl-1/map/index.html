@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Factory by delivery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a maestro's board for one owner
+   IDEA a newspaper graphics desk page: the factory's deliveries as a pipeline, accounts as rows
+   PICTURE the delivery board: every delivery a chip in its stage column, one row per account
+   COLOUR pale pink ground, ink, teal for moving work, claret for blocked
+   TYPE Libre Franklin 800 + Libre Franklin
+   LAYOUT finding and key figures on top, the board full width beneath; sessions and clean-up below */
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--panel:light-dark(#fff3ef,#261c18);--ink:light-dark(#1a1817,#f3e9e4);--mute:light-dark(#5b524e,#b9aaa3);--rule:light-dark(#e2bfb5,#4a3a33);--teal:light-dark(#0d7680,#4fb3bc);--claret:light-dark(#990f3d,#e0567f);--done:light-dark(#8a817c,#7d706a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4.2vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;max-width:22ch}
+h2{font-weight:800;font-size:24px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
+.lede{color:var(--mute);margin:0;max-width:68ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:18px;margin-top:22px;border-top:1px solid var(--rule);padding-top:16px}
+.fig-n{font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1;white-space:nowrap}
+.fig-l{font-size:14px;color:var(--mute)}
+.board{margin-top:22px;overflow-x:auto}
+.grid{display:grid;grid-template-columns:110px repeat(6,minmax(120px,1fr));min-width:860px;border-top:2px solid var(--ink)}
+.grid>div{border-bottom:1px solid var(--rule);padding:8px 8px}
+.hd{font-weight:600;font-size:14px}
+.hd small{display:block;font-weight:400;color:var(--mute)}
+.acc{font-weight:800}
+.acc small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.chip{display:block;font-size:13px;line-height:1.3;padding:5px 7px;margin:0 0 5px;border-left:3px solid var(--teal);background:var(--panel);cursor:default}
+.chip.blocked{border-color:var(--claret)}
+.chip.closed{border-color:var(--done);color:var(--mute)}
+.chip.proposed{border-color:var(--rule)}
+.chip b{font-weight:600;white-space:nowrap}
+.more{font-size:13px;color:var(--mute);background:none;border:0;padding:2px 0;cursor:pointer;font-family:inherit;text-decoration:underline}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.bar{display:flex;height:34px;margin:14px 0 6px;border:1px solid var(--rule)}
+.bar span{display:block;height:100%}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:0}
+.scroll{overflow-x:auto;margin-top:12px;max-height:420px;overflow-y:auto;border-top:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;position:sticky;top:0;background:var(--bg)}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+ol{margin:10px 0 0;padding-left:20px}
+li{margin-bottom:8px}
+.lic{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.lic span{font-size:13px;padding:4px 8px;background:var(--panel);border-left:3px solid var(--teal)}
+.lic span.no{border-color:var(--claret)}
+.foot{font-size:13px;color:var(--mute)}
+a{color:var(--teal)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1 id="finding">Factory by delivery</h1>
+<p class="lede" id="lede">Every delivery we could find across the accounts, by stage, from the agents' own files. Loading the data.</p>
+<div class="figs" id="figs"></div>
+<div class="board"><div class="grid" id="grid"></div></div>
+<p class="foot">Stages follow the Factory's eight phases: Asked is proposed; Scope and Make are working; Check is review; Package, Sign-off and Deliver are pipeline; Wrap-up is closed; stuck or waiting on a question is blocked. Hover a chip for its owner, date and source file.</p>
+</div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap two">
+<div>
+<h2 id="s-head">Account A sessions</h2>
+<p class="lede" id="s-lede"></p>
+<div class="bar" id="s-bar"></div>
+<div class="key" id="s-key"></div>
+<div class="scroll"><table><thead><tr><th>Agent session</th><th>State</th><th>Updated</th><th class="n">Tokens</th></tr></thead><tbody id="s-rows"></tbody></table></div>
+</div>
+<div>
+<h2>Licences to operate</h2>
+<p class="lede">Account C's experiment so far; account A's round started on 7 Dec with cl-1.jml and cl-1.licence-to-operate.</p>
+<div class="lic" id="lic"></div>
+<h2 style="margin-top:28px">Clean-up, first twelve</h2>
+<ol id="clean"></ol>
+</div>
+</div></section>
+<section class="band"><div class="wrap">
+<p class="foot" id="src"></p>
+</div></section>
+<script>
+{
+const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STAGES=['proposed','working','review','pipeline','closed','blocked'];
+const LABEL={proposed:'Proposed',working:'Working',review:'Review',pipeline:'Pipeline',closed:'Closed',blocked:'Blocked'};
+const SHOW=4;
+const open={};
+function render(d){
+  const all=d.accounts.flatMap(a=>a.deliveries.map(x=>({...x,account:a.account})));
+  const by=s=>all.filter(x=>x.stage===s).length;
+  const moving=by('working')+by('review')+by('pipeline');
+  document.getElementById('finding').textContent=by('blocked')+' of '+all.length+' deliveries are blocked; '+by('pipeline')+' sit in the pipeline';
+  document.getElementById('lede').textContent='Every delivery found in the agents’ own files on '+d.generated_at.slice(0,10)+', across '+d.accounts.length+' accounts. The services factory is '+(d.services_factory.website||'')+'; most pipeline items wait on Dinis’s sign-off.';
+  document.getElementById('figs').innerHTML=[[all.length,'deliveries tracked'],[moving,'moving (working, review, pipeline)'],[by('blocked'),'blocked'],[by('closed'),'closed'],[d.account_a_sessions.open,'open sessions on account A']].map(([n,l])=>'<div><div class="fig-n">'+esc(n)+'</div><div class="fig-l">'+esc(l)+'</div></div>').join('');
+  let h='<div class="hd">Account</div>'+STAGES.map(s=>'<div class="hd">'+LABEL[s]+'<small>'+by(s)+'</small></div>').join('');
+  for(const a of d.accounts){
+    h+='<div class="acc">'+esc(a.account)+'<small>'+esc(a.maestro&&a.maestro!=='unknown'?'gen '+a.generation:'no map yet')+'</small></div>';
+    for(const s of STAGES){
+      const xs=a.deliveries.filter(x=>x.stage===s);
+      const key=a.account+s, lim=open[key]?xs.length:SHOW;
+      h+='<div>'+xs.slice(0,lim).map(x=>'<span class="chip '+s+'" title="'+esc((x.cell_or_owner||'')+' · '+(x.updated||'')+(x.blocked_on?' · waits on '+x.blocked_on:'')+' · '+(x.evidence_path||''))+'"><b>'+esc(x.id)+'</b> '+esc(x.title)+'</span>').join('')+(xs.length>SHOW?'<button class="more" data-k="'+esc(key)+'">'+(open[key]?'show fewer':'+'+(xs.length-SHOW)+' more')+'</button>':'')+'</div>';
+    }
+  }
+  const g=document.getElementById('grid');g.innerHTML=h;
+  g.querySelectorAll('.more').forEach(b=>b.onclick=()=>{open[b.dataset.k]=!open[b.dataset.k];render(d)});
+  const S=d.account_a_sessions, B=S.open_by_bucket;
+  document.getElementById('s-head').textContent=S.open+' sessions are still open on account A';
+  document.getElementById('s-lede').textContent=S.archived+' of '+S.total+' are archived. Of the open ones, '+S.open_by_class.agent+' are agents, '+S.open_by_class.topic+' are Dinis’s topic chats and '+S.open_by_class.unclear+' unclear. '+S.checked_for_unpushed+' agent sessions checked so far for unpushed work; archiving waits on the rest.';
+  const cols={COMPLETED:'var(--done)',REVIEW_READY:'var(--teal)',BLOCKED:'var(--claret)',WORKING:'var(--ink)',FAILED:'#c77d00'};
+  const tot=Object.values(B).reduce((a,b)=>a+b,0);
+  document.getElementById('s-bar').innerHTML=Object.entries(B).map(([k,v])=>'<span title="'+esc(k)+': '+v+'" style="width:'+(100*v/tot)+'%;background:'+cols[k]+'"></span>').join('');
+  document.getElementById('s-key').innerHTML=Object.entries(B).map(([k,v])=>'<span><i style="background:'+cols[k]+'"></i>'+esc(k.replace('_',' ').toLowerCase())+' '+v+'</span>').join('');
+  document.getElementById('s-rows').innerHTML=S.agents.map(r=>'<tr><td>'+esc(r.title)+'</td><td>'+esc(r.bucket.replace('_',' '))+(r.unpushed?' · unpushed':'')+'</td><td style="white-space:nowrap">'+esc(r.updated.slice(0,10))+'</td><td class="n">'+(r.tokens?Math.round(r.tokens/1000)+'k':'')+'</td></tr>').join('');
+  document.getElementById('lic').innerHTML=Object.entries(d.licences).map(([k,v])=>'<span class="'+(/withheld|fail/i.test(String(v))?'no':'')+'" title="'+esc(v)+'">'+esc(k.replace('@dinis',''))+'</span>').join('');
+  document.getElementById('clean').innerHTML=d.cleanup.map(c=>'<li><b>'+esc(c.what)+'</b> <span class="foot">'+esc(c.where)+'</span></li>').join('');
+  document.getElementById('src').textContent='Made by '+d.by+', '+d.generated_at+'. Data: data.json beside this page. Every delivery carries the file it came from.';
+}
+fetch('data.json').then(r=>r.json()).then(render).catch(e=>{document.getElementById('lede').textContent='Could not load data.json: '+e.message});
+}
+</script>
+</body>
+</html>

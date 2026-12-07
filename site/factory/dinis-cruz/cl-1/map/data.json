@@ -1,0 +1,2571 @@
+{
+ "generated_at": "2026-12-07T13:03Z",
+ "by": "cl-1.maestro@dinis (gen 2), read-only survey of the repositories and of account A's session list",
+ "stages": [
+  "proposed",
+  "working",
+  "review",
+  "pipeline",
+  "closed",
+  "blocked"
+ ],
+ "stage_mapping": "Factory phases (Site__Factory team/pipeline/flow.md): 1 Asked -> proposed; 2 Scope, 3 Make -> working; 4 Check -> review; 5 Package, 6 Sign-off, 7 Deliver -> pipeline; 8 Wrap-up or board state delivered -> closed; board state stuck or question for Dinis -> blocked. Account-local trackers mapped by their own status words (blocked_on someone -> blocked).",
+ "services_factory": {
+  "what": "The Factory: Sovereign Web's service factory (beta, no price): security review, website review, company review, infographic, video, website creation, Agent Behaviour Policies. Every request is an F-NNNN folder; the delivery is a vault. Named by Dinis on 4 Dec 2026; started on cl-8 by cl-8.services.conductor, moved to cl-4 on 6 Dec (manager cl-4.maestro, conductor cl-4.services.conductor gen 3); cl-3.services.conductor is account C's services factory counterpart. Not the same thing as Site__Agent__Factory (the repository-making factory agents).",
+  "repos": [
+   "SovereignWeb-Site/Site__Factory (public now; requests/F-0001..F-0024, team/, site/)",
+   "SovereignWebsite/AgileCell__Studio__Workshop (execution cell: F-0012..F-0016, F-0021, F-0024)",
+   "SovereignWebsite/AgileCell__Studio__Production-Office (standing studio cell: slate, org chart)",
+   "SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-8/services/ and cl-3/services/ (conductor areas, not cloned here)",
+   "SovereignWebsite/Site__Agent__Strategy site/factory/dinis-cruz/cl-8/services/factory-of-services.md (the map, not cloned here)"
+  ],
+  "website": {
+   "live": "https://sovereignweb-site.github.io/Site__Factory/ (HTTP 200 on 7 Dec; pages: services/*, how-it-works, pipeline, deliveries/F-0002, F-0003, F-0004, F-0011, examples, features, requests)",
+   "planned": "factory.sovereignweb.site (README: \"planned host ... not yet set\")",
+   "not_to_confuse": "https://factory.agents.sovereignweb.site is Site__Agent__Factory (repository-making agents)"
+  }
+ },
+ "accounts": [
+  {
+   "account": "cl-1",
+   "maestro": "cl-1.maestro@dinis",
+   "generation": 2,
+   "agents": 3,
+   "deliveries": [
+    {
+     "id": "A-CRM-1",
+     "title": "CRM tool live and used by the team",
+     "cell_or_owner": "crm.dev.a",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: lawful basis, removal route, retention",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-CRM-2",
+     "title": "Five CRM designs and the SovereignWeb.site CRM brand",
+     "cell_or_owner": "a.crm.design",
+     "stage": "working",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "nothing",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-CRM-3",
+     "title": "CRM explainer videos",
+     "cell_or_owner": "a.crm.studio",
+     "stage": "working",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "nothing",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-MAIL-1",
+     "title": "Email Cell security fix D8 (92bb7de) live",
+     "cell_or_owner": "a.mail.dev",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: allow the push in a.mail.dev's session",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-MAIL-2",
+     "title": "Gmail tool site (gmail.google.tool) built",
+     "cell_or_owner": "a.mail.dev",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: add_repo in a.mail.dev's session",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-ROUTER-1",
+     "title": "Router repository with inbox-FS for outside agents (Mistral m1, ChatGPT)",
+     "cell_or_owner": "router.a",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: restart router.a; naming decision (b.decisions)",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-TAUGUARD-1",
+     "title": "TauGuard + RiskMandate site",
+     "cell_or_owner": "a.sites",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: keeper start; A2b signing for a.sites",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-DEVOPS-1",
+     "title": "DevOps agent for Org apply cost, Pages failures, deploy times",
+     "cell_or_owner": "a.devops (not started)",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: start a.devops",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-MIG-1",
+     "title": "Decommission PrompTugal__News__Website for agent state; move data and history to Site__Agent__* / Site__*",
+     "cell_or_owner": "a.factory (plan), librarian (inventory), a.migration (moves)",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: start a.migration; librarian restart",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-MAESTRO-1",
+     "title": "Move the maestros' channel and account A's maestro state here",
+     "cell_or_owner": "a.maestro",
+     "stage": "closed",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "nothing",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-AWS-1",
+     "title": "AWS team (22 roles) moves to Site__Agent__AWS; key retire A3",
+     "cell_or_owner": "a.conductor.aws",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: restart the AWS team; A3 merge",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-E-1",
+     "title": "Account E (Angelo) maestro.e bootstrap",
+     "cell_or_owner": "a.maestro",
+     "stage": "review",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "abp review",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-IOS-1",
+     "title": "iOS owner mode and the Sovereign Website app (R6/R7), TestFlight",
+     "cell_or_owner": "a.ios",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: A4, restart",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    },
+    {
+     "id": "A-CAP-1",
+     "title": "Move some account A sessions to other accounts (A at 64% of its limit on 24 Nov evening)",
+     "cell_or_owner": "a.maestro",
+     "stage": "blocked",
+     "updated": "2026-11-24T21:40Z",
+     "blocked_on": "Dinis: which account takes which team, 25 Nov",
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-a/tasks.json"
+    }
+   ],
+   "gaps": [
+    "no sessions.json or report.json for cl-1",
+    "heartbeat.json last written 25 Nov",
+    "home has no website (by rule), so no status page of its own"
+   ]
+  },
+  {
+   "account": "cl-2",
+   "maestro": "b.maestro (maestro.b@account-b.dinis)",
+   "generation": 8,
+   "agents": 4,
+   "deliveries": [],
+   "gaps": [
+    "sessions.json three days older than report.json",
+    "status.json stale since 23 Nov",
+    "signers check refuses b.maestro commits (site/keys/maestro.b.json holds gen 3 key), per report.json"
+   ]
+  },
+  {
+   "account": "cl-3",
+   "maestro": "cl-3.maestro@dinis (was c.maestro)",
+   "generation": 11,
+   "agents": 21,
+   "deliveries": [
+    {
+     "id": "F-0017",
+     "title": "Newsreel No. 1 (PrompTugal)",
+     "cell_or_owner": "cl-3 (c.productions)",
+     "stage": "proposed",
+     "updated": "2026-12-06T12:51Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0017/status.json; team/pipeline/board.json row newsreel-no-1"
+    },
+    {
+     "id": "F-0018",
+     "title": "Data centres film 1",
+     "cell_or_owner": "cl-3 (c.productions)",
+     "stage": "proposed",
+     "updated": "2026-12-06T12:51Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0018/status.json; team/pipeline/board.json row data-centres-film-1"
+    },
+    {
+     "id": "F-0019",
+     "title": "Data centres film 2 (Gen Z)",
+     "cell_or_owner": "cl-3 (c.productions)",
+     "stage": "proposed",
+     "updated": "2026-12-06T12:51Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0019/status.json; team/pipeline/board.json row data-centres-film-2"
+    },
+    {
+     "id": "F-0020",
+     "title": "Not one frame",
+     "cell_or_owner": "cl-3 (c.productions)",
+     "stage": "proposed",
+     "updated": "2026-12-06T12:51Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0020/status.json; team/pipeline/board.json row not-one-frame"
+    },
+    {
+     "id": "T-001",
+     "title": "asks/2026-12-05__T-001__first-test-from-cl-4.md",
+     "cell_or_owner": "cl-3.maestro",
+     "stage": "closed",
+     "updated": "2026-12-07T04:20Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-c/tasks.json"
+    },
+    {
+     "id": "T-002",
+     "title": "asks/2026-12-05__T-002__cl-3-crm-design-agencies-counterpart.md",
+     "cell_or_owner": "cl-3.maestro",
+     "stage": "closed",
+     "updated": "2026-12-07T04:20Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-c/tasks.json"
+    },
+    {
+     "id": "T-003",
+     "title": "asks/2026-12-06__T-003__cl-3-services-conductor.md",
+     "cell_or_owner": "cl-3.maestro",
+     "stage": "closed",
+     "updated": "2026-12-07T04:20Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-c/tasks.json"
+    },
+    {
+     "id": "T-004",
+     "title": "../account-d/outbox/2026-12-07__to-cl-3-and-cl-1-maestro__black-hat-for-creative-director-and-agency.md",
+     "cell_or_owner": "cl-3.conductor (creative director), cl-3.services.conductor (agency)",
+     "stage": "working",
+     "updated": "2026-12-07T04:20Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-c/tasks.json"
+    }
+   ],
+   "gaps": [
+    "no agent.json or now.md in the account-c area",
+    "shared index.json lists account-c as \"not yet written here\"",
+    "report.json names gen 5 while held.json names gen 11"
+   ]
+  },
+  {
+   "account": "cl-4",
+   "maestro": "cl-4.maestro@dinis (was d.maestro)",
+   "generation": 4,
+   "agents": 12,
+   "deliveries": [
+    {
+     "id": "F-0016",
+     "title": "Streaming Comedy Movies: a delivery vault for a video being made elsewhere",
+     "cell_or_owner": "the ChatGPT side (outside the Factory)",
+     "stage": "proposed",
+     "updated": "2026-12-06T03:48Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0016/status.json; team/pipeline/board.json row streaming-comedy-movies"
+    },
+    {
+     "id": "F-0021",
+     "title": "Black Hat presentation animations",
+     "cell_or_owner": "AgileCell__Studio__Workshop (lead: delivery manager; maker gen 2)",
+     "stage": "pipeline",
+     "updated": "2026-12-07T12:27Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0021/status.json; team/pipeline/board.json row black-hat-animations"
+    },
+    {
+     "id": "F-0022",
+     "title": "Promo for a composer and arranger (name withheld)",
+     "cell_or_owner": "AgileCell__Studio__Workshop",
+     "stage": "proposed",
+     "updated": "2026-12-06T15:03Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0022/status.json; team/pipeline/board.json row composer-promo"
+    },
+    {
+     "id": "F-0023",
+     "title": "Public ad for a padel match streaming service at a club, and research on padel association data feeds",
+     "cell_or_owner": "AgileCell__Studio__Workshop",
+     "stage": "proposed",
+     "updated": "2026-12-06T17:58Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0023/status.json; team/pipeline/board.json row padel-stream-ad"
+    },
+    {
+     "id": "F-0024",
+     "title": "Delivery Sites: every web piece of the Factory good, consistent and reusable",
+     "cell_or_owner": "AgileCell__Studio__Workshop (lead: delivery manager)",
+     "stage": "proposed",
+     "updated": "2026-12-07T12:24Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0024/status.json; team/pipeline/board.json row delivery-sites"
+    }
+   ],
+   "gaps": [
+    "no sessions.json for the busiest account (20 F-0021 seats)",
+    "shared index.json lists account-d as \"staged\""
+   ]
+  },
+  {
+   "account": "cl-5",
+   "maestro": "unknown",
+   "generation": "unknown",
+   "agents": 0,
+   "deliveries": [],
+   "gaps": [
+    "shared index.json: account-e \"maestro.e not started\"; whether cl-5 is account E is unknown"
+   ]
+  },
+  {
+   "account": "cl-6",
+   "maestro": "cl-6.maestro@dinis (was f.maestro)",
+   "generation": "12 (twelfth session)",
+   "agents": 24,
+   "deliveries": [
+    {
+     "id": "TW-01",
+     "title": "Calendar backup from a digital twin, in the browser (local storage first, then vault)",
+     "cell_or_owner": "account A mail team",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "TW-02",
+     "title": "Gmail twin: better filters, download your own data, secure variations of access",
+     "cell_or_owner": "account A mail team",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "TW-03",
+     "title": "The twin as a version-controlled graph, encrypted with the user's own key",
+     "cell_or_owner": "account A mail team",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "TW-04",
+     "title": "OAuth from the website instead of a connector; tokens stay in the browser",
+     "cell_or_owner": "account A mail team",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "TW-05",
+     "title": "Live while the tab is open: sync every few minutes, back off when idle",
+     "cell_or_owner": "account A mail team",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "TW-06",
+     "title": "The swarm reachable from the page (an agent in the browser that can wake agents on Claude)",
+     "cell_or_owner": "b.conductor",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "CP-01",
+     "title": "Agent policies and a secure harness that run in the browser",
+     "cell_or_owner": "b.conductor, abp@",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "CP-02",
+     "title": "Local models in the browser, as a component a site can add",
+     "cell_or_owner": "b.conductor",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "CP-03",
+     "title": "Everything as small component repositories people can use and contribute to",
+     "cell_or_owner": "b.conductor, b.factory, b.sites",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "UC-01",
+     "title": "The use cases that give unique capability and drive traffic, and how they are told",
+     "cell_or_owner": "strategy.b, d.strategy",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "NV-01",
+     "title": "One navigation across every website: home, up, down, the agent, connect",
+     "cell_or_owner": "sites.b, hub.b, design.b",
+     "stage": "closed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "NV-02",
+     "title": "Every domain or project has a named keeper agent and a repository, mapped as a tree",
+     "cell_or_owner": "b.sites",
+     "stage": "closed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "BR-01",
+     "title": "Briefings as pages on the presentations website, daily or every 12 hours, every account contributing",
+     "cell_or_owner": "every maestro",
+     "stage": "closed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "LC-01",
+     "title": "The agent lifecycle: timelines, archive when idle, the restart test, the model per role",
+     "cell_or_owner": "b.maestro",
+     "stage": "blocked",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "LC-02",
+     "title": "Offboarding process for sessions and keys",
+     "cell_or_owner": "b.conductor",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "LC-03",
+     "title": "Escalation protocol v1: no agent stays stuck",
+     "cell_or_owner": "a.maestro, every maestro",
+     "stage": "closed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "MS-01",
+     "title": "Every agent manages its own two repositories",
+     "cell_or_owner": "b.factory",
+     "stage": "blocked",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "MS-02",
+     "title": "Documentation that links everything; READMEs written for people",
+     "cell_or_owner": "every agent",
+     "stage": "blocked",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "MS-03",
+     "title": "The CRM starts with the summit contacts, kept in a vault",
+     "cell_or_owner": "account A, b.factory",
+     "stage": "blocked",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "MS-04",
+     "title": "Use our own email, starting with ourselves",
+     "cell_or_owner": "account A mail team",
+     "stage": "blocked",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "MS-05",
+     "title": "Synthetic users with twin inboxes, labelled as synthetic",
+     "cell_or_owner": "account A mail team",
+     "stage": "blocked",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "CR-01",
+     "title": "The CRM tool's design (round 1 relayed to account A)",
+     "cell_or_owner": "design.b",
+     "stage": "working",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "ST-01",
+     "title": "A studio twin on account B, to take the update Reel off account C",
+     "cell_or_owner": "b.maestro",
+     "stage": "blocked",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "PT-01",
+     "title": "PrompTugal ideas for later: 48 items in the ideas ledger's Later list (6 Nov)",
+     "cell_or_owner": "conductor@PrompTugal",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "PT-02",
+     "title": "PrompTugal ideas not captured anywhere yet: 26 items (6 Nov)",
+     "cell_or_owner": "conductor@PrompTugal",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "PT-03",
+     "title": "Questions Dinis asked that were never answered: 13 items (6 Nov)",
+     "cell_or_owner": "conductor@PrompTugal",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    },
+    {
+     "id": "PT-04",
+     "title": "The four design decisions for PrompTugal.news (top bar, front page, summit days, list pages)",
+     "cell_or_owner": "designer@PrompTugal",
+     "stage": "proposed",
+     "updated": "2026-11-24T14:30Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/account-f/pipeline/pipeline.json"
+    }
+   ],
+   "gaps": [
+    "158 of 160 sessions.json rows have no status",
+    "briefing.json last updated 3 Dec",
+    "agent.json memory link points at the stale shared account-f area"
+   ]
+  },
+  {
+   "account": "cl-7",
+   "maestro": "unknown",
+   "generation": "unknown",
+   "agents": 0,
+   "deliveries": [],
+   "gaps": [
+    "Site__Agent__Maestro__Claude__7 could not be cloned (missing or not public); nothing found"
+   ]
+  },
+  {
+   "account": "cl-8",
+   "maestro": "cl-8.maestro@dinis",
+   "generation": 14,
+   "agents": 34,
+   "deliveries": [
+    {
+     "id": "F-0001",
+     "title": "The Factory sets itself up: environment, workflow and the first live version of its website",
+     "cell_or_owner": "cl-8.services.site@dinis",
+     "stage": "pipeline",
+     "updated": "2026-12-05T12:18Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0001/status.json; team/pipeline/board.json row factory-pages"
+    },
+    {
+     "id": "F-0002",
+     "title": "Infographics that explain the Factory and its common workflow",
+     "cell_or_owner": "cl-8.services.infographic@dinis",
+     "stage": "pipeline",
+     "updated": "2026-12-05T12:27Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0002/status.json; team/pipeline/board.json row f-0002-infographics"
+    },
+    {
+     "id": "F-0003",
+     "title": "Research briefing: the use of service factories (what others are doing), as a PDF Dinis can post on LinkedIn",
+     "cell_or_owner": "cl-8.services.research@dinis gen 4",
+     "stage": "pipeline",
+     "updated": "2026-12-05T12:45Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0003/status.json; team/pipeline/board.json row f-0003-briefing"
+    },
+    {
+     "id": "F-0004",
+     "title": "Default partner pitch pack: the playbook's pack made for a fictional partner (a creative agency) and a fictional client (a small business), as a deliverable",
+     "cell_or_owner": "cl-8.services.examples@dinis gen 1",
+     "stage": "pipeline",
+     "updated": "2026-12-05T11:56Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0004/status.json; team/pipeline/board.json row f-0004-partner-pack"
+    },
+    {
+     "id": "F-0005",
+     "title": "Examples catalogue: real deliverables the estate has made, each with its public link, commit, one line on what it is, and whether it can be shared as is",
+     "cell_or_owner": "cl-8.services.examples@dinis gen 1",
+     "stage": "pipeline",
+     "updated": "2026-12-05T11:53Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0005/status.json; team/pipeline/board.json row factory-music-videos"
+    },
+    {
+     "id": "F-0006",
+     "title": "Padel explainer videos: three silent drafts (bandeja, lob, left or right side)",
+     "cell_or_owner": "cl-8.padel-movie.conductor@dinis gen 2",
+     "stage": "working",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0006/status.json; team/pipeline/board.json row padel-movie-drafts"
+    },
+    {
+     "id": "F-0007",
+     "title": "A guided-tour PDF of a person's website (name withheld until consent to name them is recorded)",
+     "cell_or_owner": "the coach site keeper agent, padel cell, gen 4",
+     "stage": "pipeline",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0007/status.json; team/pipeline/board.json row person-tour-pdf"
+    },
+    {
+     "id": "F-0008",
+     "title": "Short video of the player-tracking model",
+     "cell_or_owner": "cl-8.padel.studio@dinis gen 2",
+     "stage": "blocked",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0008/status.json; team/pipeline/board.json row padel-tracking-video"
+    },
+    {
+     "id": "F-0009",
+     "title": "Padel hub: a better coaches row on the main page",
+     "cell_or_owner": "cl-8.padel.studio@dinis gen 2 (design); cl-8.padel.hub@dinis gen 2 (the page)",
+     "stage": "blocked",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0009/status.json; team/pipeline/board.json row padel-coaches-row"
+    },
+    {
+     "id": "F-0010",
+     "title": "Animated film of the Lambda flows and the design pages (aws ephemeral site)",
+     "cell_or_owner": "cl-8.aws.lambda@dinis gen 4",
+     "stage": "review",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0010/status.json; team/pipeline/board.json row lambda-film"
+    },
+    {
+     "id": "F-0011",
+     "title": "Research briefing: an outsourced AI engine room for creative firms, agencies and publishers (competitive landscape, business case, features, offering, per-prospect pack)",
+     "cell_or_owner": "cl-8.services.research@dinis gen 3",
+     "stage": "pipeline",
+     "updated": "2026-12-05T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0011/status.json; team/pipeline/board.json row f-0011-rnd-briefing"
+    },
+    {
+     "id": "F-0012",
+     "title": "Video and LinkedIn post about printing a book on demand and shipping it to the UK and EU via the bookvault.app API, from Dinis's recording, with the making-of on the page",
+     "cell_or_owner": "cl-8.services.bookvault@dinis gen 1",
+     "stage": "working",
+     "updated": "2026-12-05T11:56Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0012/status.json; team/pipeline/board.json row bookvault-video"
+    },
+    {
+     "id": "F-0013",
+     "title": "Audio Genius promotional reel: a tour of the product and its features, ending with the founder, the expert and entrepreneur behind it, from its public website only; music by ElevenLabs and Suno; the making-of on the page",
+     "cell_or_owner": "cl-8.services.audiogenius@dinis gen 1",
+     "stage": "pipeline",
+     "updated": "2026-12-05T11:56Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0013/status.json; team/pipeline/board.json row audiogenius-reel"
+    },
+    {
+     "id": "F-0014",
+     "title": "How our agentic teams are visualised: first pass, two technical descriptions and two short videos of the Web Summit work (the Galaxy constellation, and the multiple views of the team working)",
+     "cell_or_owner": "cl-8.services.visualisation-2@dinis",
+     "stage": "review",
+     "updated": "2026-12-05T13:00Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0014/status.json; team/pipeline/board.json row summit-visualisation"
+    },
+    {
+     "id": "F-0015",
+     "title": "SG/Send as it is today: a sourced capture of its features and what can be bought now, real flows in action, and a go-to-market pack with a short demo video and the making-of",
+     "cell_or_owner": "cl-8.services.sgsend@dinis gen 1",
+     "stage": "pipeline",
+     "updated": "2026-12-05T12:12Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) requests/F-0015/status.json; team/pipeline/board.json row sgsend-go-to-market"
+    },
+    {
+     "id": "board:hub-trailer",
+     "title": "Padel hub trailer v0.2 and the first open library shoot (questions for Dinis, not asks)",
+     "cell_or_owner": "cl-8.padel.studio@dinis gen 2",
+     "stage": "blocked",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) team/pipeline/board.json row hub-trailer"
+    },
+    {
+     "id": "board:agile-films",
+     "title": "Two films: Agile Cells (about 82 s) and The history of Agile (about 3 min)",
+     "cell_or_owner": "the film keepers (listed in site/examples/)",
+     "stage": "closed",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) team/pipeline/board.json row agile-films"
+    },
+    {
+     "id": "board:maestro-debrief-deck",
+     "title": "Debrief deck (17 slides)",
+     "cell_or_owner": "cl-8.maestro@dinis gen 8",
+     "stage": "closed",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) team/pipeline/board.json row maestro-debrief-deck"
+    },
+    {
+     "id": "board:person-site",
+     "title": "A person's website in the look of their old site (name withheld until consent to name them is recorded)",
+     "cell_or_owner": "the coach site keeper agent, padel cell, gen 4",
+     "stage": "closed",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) team/pipeline/board.json row person-site"
+    },
+    {
+     "id": "board:coach-share-cards",
+     "title": "Link-preview share cards for two coach sites",
+     "cell_or_owner": "the two coach sites' keeper agents (padel cell)",
+     "stage": "closed",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) team/pipeline/board.json row coach-share-cards"
+    },
+    {
+     "id": "board:video-recorder",
+     "title": "Video-Recorder tool for the tools cell (enabler for videos)",
+     "cell_or_owner": "cl-8.tools.conductor@dinis gen 2",
+     "stage": "blocked",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) team/pipeline/board.json row video-recorder"
+    },
+    {
+     "id": "board:send-delivery",
+     "title": "Delivery by link or QR through Send",
+     "cell_or_owner": "cl-8.send.conductor@dinis gen 2",
+     "stage": "blocked",
+     "updated": "2026-12-07T12:36Z",
+     "blocked_on": null,
+     "evidence_path": "SovereignWeb-Site/Site__Factory (dev 1e16b1d) team/pipeline/board.json row send-delivery"
+    },
+    {
+     "id": "cl-8-pipeline-1",
+     "title": "Join the team as a full maestro, cl-7 or cl-8",
+     "cell_or_owner": "cl-8.maestro",
+     "stage": "closed",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-2",
+     "title": "Continue the AWS Agile Cell here",
+     "cell_or_owner": "cl-8.maestro, then an AWS conductor",
+     "stage": "blocked",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-3",
+     "title": "Continue the CRM Agile Cell here",
+     "cell_or_owner": "cl-8.maestro, with cl-4.maestro",
+     "stage": "blocked",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-4",
+     "title": "Show the JML checklist as ascii art",
+     "cell_or_owner": "cl-8.maestro",
+     "stage": "closed",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-5",
+     "title": "Test the setup on a clean account; report what broke",
+     "cell_or_owner": "cl-8.maestro",
+     "stage": "working",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-6",
+     "title": "A JML agent (owns joiner, mover, leaver for agents)",
+     "cell_or_owner": "cl-8.jml",
+     "stage": "working",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-7",
+     "title": "A factory agent on cl-8",
+     "cell_or_owner": "cl-8.factory",
+     "stage": "working",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-8",
+     "title": "A decisions agent on cl-8",
+     "cell_or_owner": "cl-8.decisions",
+     "stage": "working",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-9",
+     "title": "Home repository Site__Agent__JML",
+     "cell_or_owner": "cl-8.factory (IaC request)",
+     "stage": "working",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-10",
+     "title": "AWS cell conductor",
+     "cell_or_owner": "cl-8.conductor.aws",
+     "stage": "working",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    },
+    {
+     "id": "cl-8-pipeline-11",
+     "title": "AWS cell repository (AgileCell__Platform__AWS or Dinis's name)",
+     "cell_or_owner": "cl-8.factory",
+     "stage": "blocked",
+     "updated": "2026-12-03 (rows dated 3 Dec; stale)",
+     "blocked_on": null,
+     "evidence_path": "SovereignWebsite/Site__Agent__Maestro (dev b8fe6fe) site/factory/dinis-cruz/cl-8/pipeline/README.md"
+    }
+   ],
+   "gaps": [
+    "agent.json, report.json and status.json not updated since gen 1 to gen 2 era while maestro is gen 14",
+    "the status page is a legend only: no per-session live states"
+   ]
+  }
+ ],
+ "licences": {
+  "cl-3.conductor@dinis": "licensed with conditions",
+  "cl-3.crm.design-agencies@dinis": "withheld: past 300k, title, no role file, no agent-type repository; gen 2 to go through the round",
+  "cl-3.elevenlabs@dinis": "not recorded (reviews only)",
+  "cl-3.licence-to-operate@dinis": "not recorded (reviews only)",
+  "cl-3.promptugal.conductor@dinis": "issued with conditions",
+  "cl-3.promptugal.design@dinis": "not recorded (reviews only)",
+  "cl-3.promptugal.research@dinis": "not recorded (reviews only)",
+  "cl-3.services.conductor@dinis": "licensed with conditions",
+  "cl-3.services.video@dinis": "licensed with conditions",
+  "cl-3.social@dinis": "licensed with conditions: drafting and queueing only",
+  "cl-3.suno@dinis": "licensed with conditions"
+ },
+ "account_a_sessions": {
+  "total": 887,
+  "archived": 474,
+  "open": 413,
+  "open_by_class": {
+   "agent": 224,
+   "topic": 178,
+   "unclear": 11
+  },
+  "open_by_bucket": {
+   "BLOCKED": 127,
+   "WORKING": 5,
+   "REVIEW_READY": 132,
+   "COMPLETED": 144,
+   "FAILED": 5
+  },
+  "checked_for_unpushed": 42,
+  "agents": [
+   {
+    "title": "🟡 ♻️ 📱 cl-1.ios.sgit@dinis (gen 1)",
+    "bucket": "working",
+    "updated": "2026-12-07T13:00Z",
+    "tokens": 773370,
+    "unpushed": null
+   },
+   {
+    "title": "🟣 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 1)",
+    "bucket": "blocked",
+    "updated": "2026-12-07T12:47Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "🟣 ▶️ 🪪 cl-1.jml@dinis (gen 1)",
+    "bucket": "working",
+    "updated": "2026-12-07T12:47Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "🟢 ▶️ 🎼 cl-1.maestro@dinis (gen 2)",
+    "bucket": "working",
+    "updated": "2026-12-07T12:47Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "observability@PrompTugal.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-05T18:25Z",
+    "tokens": 372006,
+    "unpushed": null
+   },
+   {
+    "title": "cl-1.crm.vault-app@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-02T15:56Z",
+    "tokens": 689242,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.productions.ssc@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-02T00:52Z",
+    "tokens": 593639,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.productions.notai@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T23:26Z",
+    "tokens": 258703,
+    "unpushed": null
+   },
+   {
+    "title": "cl-1.writer@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T23:26Z",
+    "tokens": 265829,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.productions.sovereign-creation@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T23:21Z",
+    "tokens": 646322,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.productions.padel-plays@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T16:45Z",
+    "tokens": 444193,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.head-of-production@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T16:45Z",
+    "tokens": 499690,
+    "unpushed": null
+   },
+   {
+    "title": "cl-1.conductor.studio@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T16:31Z",
+    "tokens": 354470,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.audience-panel@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T16:31Z",
+    "tokens": 740637,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.creative-director@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T16:29Z",
+    "tokens": 111451,
+    "unpushed": null
+   },
+   {
+    "title": "cl-1.story-editor@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T15:59Z",
+    "tokens": 315947,
+    "unpushed": false
+   },
+   {
+    "title": "a.factory@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T15:54Z",
+    "tokens": 777720,
+    "unpushed": null
+   },
+   {
+    "title": "cl-1.stories@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T14:10Z",
+    "tokens": 174228,
+    "unpushed": false
+   },
+   {
+    "title": "a.conductor.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T13:57Z",
+    "tokens": 115063,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.blackhat-eu@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T11:09Z",
+    "tokens": 88447,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.buffer.studio@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T11:07Z",
+    "tokens": 0,
+    "unpushed": null
+   },
+   {
+    "title": "cl-1.distribution@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T11:07Z",
+    "tokens": 136839,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.data-analyst@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T10:56Z",
+    "tokens": 363763,
+    "unpushed": false
+   },
+   {
+    "title": "a.devops@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T04:09Z",
+    "tokens": 441181,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.productions.estate-debrief@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-12-01T02:48Z",
+    "tokens": 419077,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.researcher.showcase@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T02:47Z",
+    "tokens": 135194,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.showcase@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T02:47Z",
+    "tokens": 160702,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.donna-freed@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T02:46Z",
+    "tokens": 144769,
+    "unpushed": false
+   },
+   {
+    "title": "a.ontology.aws@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T02:04Z",
+    "tokens": 547691,
+    "unpushed": false
+   },
+   {
+    "title": "a.iam.aws@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T02:02Z",
+    "tokens": 781895,
+    "unpushed": false
+   },
+   {
+    "title": "a.security.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T02:02Z",
+    "tokens": 152302,
+    "unpushed": false
+   },
+   {
+    "title": "aws.a: keeper of the AWS Platform site (account A)",
+    "bucket": "blocked",
+    "updated": "2026-12-01T02:00Z",
+    "tokens": 717844,
+    "unpushed": false
+   },
+   {
+    "title": "a.ux.aws@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T01:59Z",
+    "tokens": 755018,
+    "unpushed": false
+   },
+   {
+    "title": "a.boto3.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T01:57Z",
+    "tokens": 516565,
+    "unpushed": false
+   },
+   {
+    "title": "a.dev.2.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T01:52Z",
+    "tokens": 483129,
+    "unpushed": false
+   },
+   {
+    "title": "send.aws.a: map and replicate the SG/Send deployment",
+    "bucket": "blocked",
+    "updated": "2026-12-01T01:51Z",
+    "tokens": 269462,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.productions.sealed-secrets@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-12-01T01:41Z",
+    "tokens": 193997,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.art-director@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-12-01T01:41Z",
+    "tokens": 677275,
+    "unpushed": false
+   },
+   {
+    "title": "a.architect.aws@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-12-01T01:38Z",
+    "tokens": 474143,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.studio-manager@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T00:31Z",
+    "tokens": 191549,
+    "unpushed": false
+   },
+   {
+    "title": "a.cloudtrail.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-12-01T00:26Z",
+    "tokens": 331128,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.design@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-12-01T00:25Z",
+    "tokens": 99934,
+    "unpushed": false
+   },
+   {
+    "title": "auth.ios.sgit@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-30T23:11Z",
+    "tokens": 391948,
+    "unpushed": false
+   },
+   {
+    "title": "cl-1.critic@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-30T23:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.ios@VoiceDebrief.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-30T21:35Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "cl-1.finance@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-30T15:44Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.sites@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T20:51Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "github-tool.a@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:52Z",
+    "tokens": 438416,
+    "unpushed": false
+   },
+   {
+    "title": "sites-pages.a@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:51Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "oscar.a@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:49Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "startup-grants.a@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:49Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "tauguard.a@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:49Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "london-agentics.a@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:49Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.design@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:48Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.ben-fung@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:44Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "ben-fung.a@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T18:43Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.feedback@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-25T18:25Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.sustain-nobility@AgentiCCells.dinis: the SUSTAIN-NOBILITY redesign",
+    "bucket": "completed",
+    "updated": "2026-11-25T17:22Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.journalist.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-25T14:49Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.router@AgentiCCells.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-25T14:22Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.billing.aws@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T02:01Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.ec2.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-24T02:01Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.vaults.aws@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T01:36Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.pm.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-24T01:29Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.cloudformation.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-24T01:27Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.dev.1.aws@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T01:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.viz.aws@SovereignWebsite.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-24T01:02Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.s3.aws@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T00:53Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.data.aws@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T00:52Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.accountant@account-a.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T00:47Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.swarm.aws@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T00:34Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.lambda.aws@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T00:21Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.sherpa.aws@SovereignWebsite.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-24T00:19Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.video.aws@SovereignWebsite.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-24T00:06Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "a.dev@pki.sgit.ai | authorised dev to make code changes to pki.sgit.ai",
+    "bucket": "completed",
+    "updated": "2026-11-23T22:50Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor@PrompTugal.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-23T21:41Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.agenticcells-site@AgentiCCells.dinis: the agenticcells.site website",
+    "bucket": "blocked",
+    "updated": "2026-11-19T02:09Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "cells@AgentiCCells.dinis: the cell factory agent",
+    "bucket": "review_ready",
+    "updated": "2026-11-19T02:08Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor@AgentiCCells.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-19T01:41Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "specialist.abp@AgentiCCells.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-19T01:28Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "specialist.writing@AgentiCCells.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-19T01:27Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.3@web-summit",
+    "bucket": "blocked",
+    "updated": "2026-11-18T18:54Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.london-billboard@AgentiCCells.dinis: a London billboard, live from the Algarve (simulated)",
+    "bucket": "completed",
+    "updated": "2026-11-18T18:53Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.algarve-holiday-homes@AgentiCCells.dinis: a made-up Algarve holiday homes company",
+    "bucket": "completed",
+    "updated": "2026-11-18T18:53Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.evals@AgentiCCells.dinis: the evals family (core + OpenRouter)",
+    "bucket": "completed",
+    "updated": "2026-11-18T18:52Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.weather-demo@AgentiCCells.dinis: weather, from our data",
+    "bucket": "completed",
+    "updated": "2026-11-18T18:32Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.ipma-data@AgentiCCells.dinis: IPMA data, drawn",
+    "bucket": "completed",
+    "updated": "2026-11-18T12:25Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.indi-gupte@AgentiCCells.dinis: Indi Gupte's website",
+    "bucket": "completed",
+    "updated": "2026-11-18T11:56Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.mondweep-chakravorty@AgentiCCells.dinis: Mondweep Chakravorty's website",
+    "bucket": "completed",
+    "updated": "2026-11-18T11:47Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.riskmandate@web-summit.dinis: the RiskMandate team",
+    "bucket": "review_ready",
+    "updated": "2026-11-18T08:43Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "reviewer@AgentiCCells.dinis · run 2026-11-18 08:10",
+    "bucket": "completed",
+    "updated": "2026-11-18T08:12Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "writer@AgentiCCells.dinis · run 2026-11-18 08:10",
+    "bucket": "blocked",
+    "updated": "2026-11-18T08:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.conductor@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-18T03:24Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "cell.email@AgentiCCells.dinis: the email AgenticCell",
+    "bucket": "completed",
+    "updated": "2026-11-18T01:29Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "data@PrompTugal.dinis: data.promptugal.news, first version (Opus lead, Sonnet workers)",
+    "bucket": "completed",
+    "updated": "2026-11-17T23:04Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "designer@AgentiCCells.dinis · run 2026-11-17 23:00 (D-VIZ)",
+    "bucket": "completed",
+    "updated": "2026-11-17T22:38Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "researcher@AgentiCCells.dinis · run 2026-11-17 22:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T22:09Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "designer@AgentiCCells.dinis · run 2026-11-17 22:10",
+    "bucket": "blocked",
+    "updated": "2026-11-17T22:09Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "writer@AgentiCCells.dinis · run 2026-11-17 22:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T22:09Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "synthetic-users@AgentiCCells.dinis · run 2026-11-17 21:10",
+    "bucket": "blocked",
+    "updated": "2026-11-17T21:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "ambassador@AgentiCCells.dinis · run 2026-11-17 21:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T21:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "dev@AgentiCCells.dinis · run 2026-11-17 20:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T20:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "travel@PrompTugal.dinis: travel.promptugal.news, first version (Opus lead, Sonnet workers)",
+    "bucket": "completed",
+    "updated": "2026-11-17T19:27Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "civic@PrompTugal.dinis: civic.promptugal.news, first version (Opus lead, Sonnet workers)",
+    "bucket": "completed",
+    "updated": "2026-11-17T19:26Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "synthetic-users@AgentiCCells.dinis · run 2026-11-17 19:10",
+    "bucket": "blocked",
+    "updated": "2026-11-17T19:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "writer@AgentiCCells.dinis · run 2026-11-17 19:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T19:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "specialist.security@AgentiCCells.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-17T18:39Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "specialist.design@AgentiCCells.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-17T18:28Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "site@AgentiCCells.silvio-switha: Silvio Switha's website",
+    "bucket": "blocked",
+    "updated": "2026-11-17T18:25Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "site@AgentiCCells.jose-bota: José Bota's website",
+    "bucket": "completed",
+    "updated": "2026-11-17T18:24Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "site@AgentiCCells.yiheng-wang: Yiheng Wang's website",
+    "bucket": "completed",
+    "updated": "2026-11-17T18:24Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "site.riskmandate-at-websummit@AgentiCCells.dinis: RiskMandate at Web Summit site",
+    "bucket": "completed",
+    "updated": "2026-11-17T18:24Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "researcher@AgentiCCells.dinis · run 2026-11-17 18:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T18:12Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "writer@AgentiCCells.dinis · run 2026-11-17 18:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T18:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "writer@AgentiCCells.dinis · run 2026-11-17 17:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T17:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "reviewer@AgentiCCells.dinis · run 2026-11-17 16:10",
+    "bucket": "blocked",
+    "updated": "2026-11-17T16:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "researcher@AgentiCCells.dinis · run 2026-11-17 16:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T16:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "researcher@AgentiCCells.dinis · run 2026-11-17 14:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T14:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "writer@AgentiCCells.dinis · run 2026-11-17 14:10",
+    "bucket": "blocked",
+    "updated": "2026-11-17T14:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "synthetic-users@AgentiCCells.dinis · run 2026-11-17 13:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T13:12Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "share.ios@voicedebrief.dinis: WhatsApp voice notes into VoiceDebrief (Ogg Opus + Share Extension)",
+    "bucket": "review_ready",
+    "updated": "2026-11-17T12:48Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "reviewer@AgentiCCells.dinis · run 2026-11-17 12:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T12:12Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "researcher@AgentiCCells.dinis · run 2026-11-17 12:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T12:12Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "ambassador@AgentiCCells.dinis · run 2026-11-17 11:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T11:09Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "designer@AgentiCCells.dinis · run 2026-11-17 10:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T10:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "researcher@AgentiCCells.dinis · run 2026-11-17 10:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T10:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "dev@AgentiCCells.dinis · run 2026-11-17 10:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T10:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "writer@AgentiCCells.dinis · run 2026-11-17 10:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T10:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "dev@AgentiCCells.dinis · run 2026-11-17 09:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T09:13Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "researcher@AgentiCCells.dinis · run 2026-11-17 08:10",
+    "bucket": "completed",
+    "updated": "2026-11-17T08:12Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "researcher@AgentiCCells.dinis · run 2026-11-16 23:30 (proof)",
+    "bucket": "blocked",
+    "updated": "2026-11-17T07:10Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "writer@AgentiCCells.dinis · run 2026-11-16 20:15",
+    "bucket": "completed",
+    "updated": "2026-11-16T20:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "designer@AgentiCCells.dinis · run 2026-11-16 15:55",
+    "bucket": "blocked",
+    "updated": "2026-11-16T15:52Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "data.places@PrompTugal.dinis: data online, graph and SQL queries, provenance",
+    "bucket": "blocked",
+    "updated": "2026-11-16T15:47Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.a.ios@promptugal.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-16T15:27Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "appdev.credit@promptugal.dinis: pay for usage in the news app",
+    "bucket": "completed",
+    "updated": "2026-11-16T15:26Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "appdev.ai@promptugal.dinis: Apple Intelligence, persona, location",
+    "bucket": "completed",
+    "updated": "2026-11-16T15:26Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.follow-up@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-16T14:52Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.book@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-16T10:56Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "Secrets app: research, name and plan for a password and secrets manager built on sgit vaults",
+    "bucket": "blocked",
+    "updated": "2026-11-16T03:03Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "sgit app for iPhone and iPad (vaults, photos, large files)",
+    "bucket": "completed",
+    "updated": "2026-11-15T22:07Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "VoiceDebrief iOS: the lab, experiment L01 (one prompt, tools on and off)",
+    "bucket": "blocked",
+    "updated": "2026-11-15T13:36Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "VoiceDebrief iOS: a voice-driven game on Apple Intelligence (L03, play)",
+    "bucket": "completed",
+    "updated": "2026-11-15T13:25Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "VoiceDebrief iOS: vaults local first, servers as remotes",
+    "bucket": "blocked",
+    "updated": "2026-11-15T11:49Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "VoiceDebrief iOS: screenshots of every screen in CI, and synthetic users",
+    "bucket": "completed",
+    "updated": "2026-11-14T22:34Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "maestro@dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-14T10:26Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "VoiceDebrief iOS: credit, a counter and top-up (issue 008)",
+    "bucket": "completed",
+    "updated": "2026-11-13T22:45Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "VoiceDebrief iOS: identity (user key, device key, vouching, pki.sgit.ai)",
+    "bucket": "completed",
+    "updated": "2026-11-13T22:02Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "crm@web-summit.dinis",
+    "bucket": "failed",
+    "updated": "2026-11-13T12:49Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 12 | observability@php.newsroom",
+    "bucket": "blocked",
+    "updated": "2026-11-13T08:44Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.meteorologist@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-12T15:34Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.broadcast@web-summit.dinis — the news-channel wall",
+    "bucket": "blocked",
+    "updated": "2026-11-12T14:32Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "conductor.android@promptugal.ai",
+    "bucket": "review_ready",
+    "updated": "2026-11-12T12:26Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "security.repos@web-summit.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-12T12:22Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.flights@web-summit.dinis (2nd session)",
+    "bucket": "completed",
+    "updated": "2026-11-12T08:45Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "gamma.studio@web-summit.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-12T06:35Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "gamma.field@web-summit.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-12T06:07Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.librarian@ (sixteenth session)",
+    "bucket": "blocked",
+    "updated": "2026-11-12T05:44Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.reporter@ (eighth session)",
+    "bucket": "blocked",
+    "updated": "2026-11-12T05:07Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "security.android@promptugal.ai: review and supply chain",
+    "bucket": "completed",
+    "updated": "2026-11-12T00:59Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.datascience@web-summit.dinis (2)",
+    "bucket": "blocked",
+    "updated": "2026-11-12T00:53Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.wikipedia@web-summit.dinis (3)",
+    "bucket": "blocked",
+    "updated": "2026-11-12T00:48Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.dev@web-summit.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-12T00:43Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "journalist.examples@web-summit.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-12T00:41Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "reporter.newsroom@PrompTugal.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-12T00:34Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.weatherwatch@web-summit.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-12T00:28Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.aws@web-summit.dinis (1st session)",
+    "bucket": "completed",
+    "updated": "2026-11-12T00:24Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.ci@web-summit.dinis (4th session)",
+    "bucket": "blocked",
+    "updated": "2026-11-12T00:20Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.studio@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-12T00:01Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.designer@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-11T23:08Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.graph@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-11T22:52Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.accountant@web-summit.dinis (2)",
+    "bucket": "completed",
+    "updated": "2026-11-11T13:07Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.envoy@web-summit.dinis — outreach materials with Dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-11T12:28Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.planner@web-summit.dinis — wind-down and move to BAU",
+    "bucket": "review_ready",
+    "updated": "2026-11-11T11:50Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.storyteller@web-summit.dinis — the team's story, ten paths",
+    "bucket": "blocked",
+    "updated": "2026-11-11T10:40Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.ipma@web-summit.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-11T09:49Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.ci@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-11T05:45Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.accountant@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-11T05:40Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.media@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-11T05:20Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.studio@web-summit.dinis (2)",
+    "bucket": "completed",
+    "updated": "2026-11-11T03:57Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "incident.librarian@web-summit.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-11T03:05Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "devops.ios@web-summit.dinis",
+    "bucket": "completed",
+    "updated": "2026-11-10T07:36Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "dev.chat.android@promptugal.ai: on-device chat (H)",
+    "bucket": "review_ready",
+    "updated": "2026-11-10T07:36Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "play.android@promptugal.ai: Google Play groundwork",
+    "bucket": "completed",
+    "updated": "2026-11-10T06:06Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "dev.llm.android@promptugal.ai: on-device LLM runtime and model setup (G)",
+    "bucket": "review_ready",
+    "updated": "2026-11-10T05:33Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "mobile@promptugal.ai.dinis: Android and iOS cross-collaboration",
+    "bucket": "completed",
+    "updated": "2026-11-10T04:05Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "journalist@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-10T01:15Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "dev.mandate.android@promptugal.ai: feature C, this app's mandate",
+    "bucket": "blocked",
+    "updated": "2026-11-09T23:37Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "release.android@promptugal.ai: CI and distribution",
+    "bucket": "completed",
+    "updated": "2026-11-09T23:37Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "abp@PrompTugal.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-08T20:39Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "abp@web-summit.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-08T20:16Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "dashboard@web-summit.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-08T20:12Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "designer@web-summit.dinis",
+    "bucket": "failed",
+    "updated": "2026-11-08T15:15Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "security@web-summit.dinis",
+    "bucket": "failed",
+    "updated": "2026-11-08T11:52Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "synthetic@PrompTugal.dinis",
+    "bucket": "review_ready",
+    "updated": "2026-11-06T21:29Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "backup@PrompTugal.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-06T21:28Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "inbox@web-summit.dinis",
+    "bucket": "blocked",
+    "updated": "2026-11-06T18:09Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "dev@php.newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-28T01:05Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 6 | security@php.newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-28T00:59Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 5 | sherpa@php.newsroom",
+    "bucket": "blocked",
+    "updated": "2026-10-28T00:06Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "sharness | website@",
+    "bucket": "completed",
+    "updated": "2026-10-28T00:05Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "sharness.ai | cli@",
+    "bucket": "blocked",
+    "updated": "2026-10-28T00:00Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 9 | desk@php.newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-28T00:00Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 8 | pulse@newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-27T23:58Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 11 | fact-checker@php.newsroom",
+    "bucket": "blocked",
+    "updated": "2026-10-27T23:58Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 10 | librarian@php.newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-27T23:58Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 4 | correspondent@php.newsroom",
+    "bucket": "blocked",
+    "updated": "2026-10-27T23:57Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 7 | ontologist@php.newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-27T23:57Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "projects@php.newsroom",
+    "bucket": "blocked",
+    "updated": "2026-10-27T22:37Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "breaking@php.newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-27T22:29Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 1 | researcher@php.newsroom (7r83qic5)",
+    "bucket": "completed",
+    "updated": "2026-10-27T19:04Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 2 | curator@php.newsroom (3ytzxm3g)",
+    "bucket": "completed",
+    "updated": "2026-10-27T19:04Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "loop | 3 | journalist@php.newsroom",
+    "bucket": "blocked",
+    "updated": "2026-10-27T19:02Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "designer@php.newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-27T05:31Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "sharness.ai | conductor@",
+    "bucket": "completed",
+    "updated": "2026-10-26T16:11Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "sharness.ai | pbp@",
+    "bucket": "completed",
+    "updated": "2026-10-26T04:53Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "sharness.ai | dev@",
+    "bucket": "completed",
+    "updated": "2026-10-26T02:57Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "sharness.ai | sherpa@",
+    "bucket": "review_ready",
+    "updated": "2026-10-26T00:48Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "sharness.ai | security@",
+    "bucket": "blocked",
+    "updated": "2026-10-26T00:01Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "synthetic@newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-25T12:50Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "grc@php.newsroom",
+    "bucket": "completed",
+    "updated": "2026-10-22T21:45Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "abp@newsroom.sgit",
+    "bucket": "blocked",
+    "updated": "2026-10-22T19:58Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "storyboards@php.newsroom",
+    "bucket": "blocked",
+    "updated": "2026-10-22T19:57Z",
+    "tokens": null,
+    "unpushed": null
+   },
+   {
+    "title": "outreach@php.newsroom",
+    "bucket": "blocked",
+    "updated": "2026-10-22T19:27Z",
+    "tokens": null,
+    "unpushed": null
+   }
+  ]
+ },
+ "cleanup": [
+  {
+   "what": "Two things called \"Factory\" with clashing F-numbers",
+   "where": "SovereignWebsite/Site__Agent__Factory (F-A1.., F-CL8-1..) and SovereignWeb-Site/Site__Factory (F-0001..)",
+   "why": "Same word and same F- prefix for repository requests and service deliveries; the brief itself warns of the collision (cl-8/briefs/cl-8.services.conductor.md \"Names\")."
+  },
+  {
+   "what": "Site__Agent__Factory is stale and half-filled",
+   "where": "Site__Agent__Factory site/factory/index.json (3 Dec), account-a/requests.json (24 Nov), cl-8/agent.json (state handover, 4 Dec), site/policy/index.html (title \"factory.b\")",
+   "why": "factory.b/c/d listed as \"not yet written\"; last commit 5 Dec; copied policy page names another agent."
+  },
+  {
+   "what": "Site__Factory still names cl-8 as its conductor",
+   "where": "Site__Factory README.md (\"Conducted by cl-8.services.conductor\"), team/conductor/now.md (cl-8 gen 1, last entry 4 Dec)",
+   "why": "The conductor is cl-4.services.conductor gen 3 (requests/F-0021/status.json)."
+  },
+  {
+   "what": "Inconsistent delivery state vocabularies",
+   "where": "Site__Factory requests/*/status.json state vs phase; team/pipeline/board.json states",
+   "why": "e.g. F-0001 state \"checking\" at phase 6 Sign-off, F-0003 \"checked\" at Package; board uses \"made but not packaged\"; F-0001..F-0005 and F-0011 lack a conductor field. A by-delivery view needs one field."
+  },
+  {
+   "what": "Ownership of F-0012..F-0016 disagrees",
+   "where": "AgileCell__Studio__Workshop README.md and cell.json vs Site__Factory board.json owners",
+   "why": "Workshop says it holds F-0012..F-0016; the board names cl-8.services.* agents (F-0012..15) and \"the ChatGPT side\" (F-0016); status.json conductor is cl-8.services.conductor gen 4."
+  },
+  {
+   "what": "cl-8 has two status.json files and stale feeds",
+   "where": "Site__Agent__Maestro cl-8/status.json (3 Dec, agent state) vs cl-8/status/status.json (title legend); cl-8/agent.json (3 Dec), cl-8/report.json (4 Dec), cl-8/sessions.json (5 Dec)",
+   "why": "Same file name, different meaning; the maestro is gen 14 but agent.json is from gen 1."
+  },
+  {
+   "what": "Superseded account-f area in the shared repo",
+   "where": "Site__Agent__Maestro site/factory/dinis-cruz/account-f/ (agent.json, status.json, sessions.json 25 Nov; pipeline.json 24 Nov)",
+   "why": "cl-6 lives in Site__Agent__Maestro__Claude__6 since; its agent.json \"memory\" still points at the stale shared area."
+  },
+  {
+   "what": "Site__Agent__Maestro__Claude__8 exists with its own site",
+   "where": "SovereignWebsite/Site__Agent__Maestro__Claude__8 (CNAME maestro-claude-8.agents.sovereignweb.site, last commit 3 Dec)",
+   "why": "cl-8.factory agent.json: \"cl-8 is a core account: no *__Claude__8 repositories\"; it duplicates the shared cl-8 area."
+  },
+  {
+   "what": "Empty per-account seeds",
+   "where": "SovereignWebsite/Site__Agent__Maestro__Claude__2, __3, __5 (README, policy, index.json with no owners; 4 Dec)",
+   "why": "cl-2 and cl-3 actually live in the shared repo; cl-5 has no maestro (\"account-e not started\")."
+  },
+  {
+   "what": "Stale shared factory index",
+   "where": "Site__Agent__Maestro site/factory/index.json (3 Dec)",
+   "why": "Lists a.maestro, b.maestro, c.maestro (null), d.maestro (staged), maestro.e; no cl-1, cl-3, cl-4 or cl-6 names or homes."
+  },
+  {
+   "what": "Stale status feeds in account areas",
+   "where": "account-b/status.json (23 Nov), account-a/tasks.json (24 Nov), Site__Agent__Maestro__Claude__1 site/heartbeat.json (25 Nov), account-c/report.json (5 Dec, gen 5)",
+   "why": "Readers get old states; account-c report names gen 5 while held.json names gen 11."
+  },
+  {
+   "what": "b.maestro signing key out of date",
+   "where": "Site__Agent__Maestro site/keys/maestro.b.json",
+   "why": "report.json: holds gen 3's key, so the signers check refuses b.maestro commits since 02c1499; needs Dinis's word."
+  }
+ ]
+}
