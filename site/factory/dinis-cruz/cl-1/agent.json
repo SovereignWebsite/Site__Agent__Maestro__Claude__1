@@ -48,7 +48,8 @@
       "generation": 2,
       "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
       "home": "none yet (requested of cl-1.infra)",
-      "started": "2026-12-07T14:50Z"
+      "started": "2026-12-07T14:50Z",
+      "recycle": "never: Dinis, 8 Dec, in its session: don't recycle or archive this session; it relies on compaction (state in cell/ on work/sgit-ios-cell, 424c659)"
     }
   ],
   "waiting_on": [
