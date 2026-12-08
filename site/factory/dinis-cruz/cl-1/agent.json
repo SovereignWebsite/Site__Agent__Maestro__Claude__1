@@ -47,9 +47,11 @@
       "name": "cl-1.ios.sgit@dinis",
       "generation": 2,
       "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
-      "home": "none yet (requested of cl-1.infra)",
+      "home": "SovereignWebsite/Site__Agent__Dev-iOS",
       "started": "2026-12-07T14:50Z",
-      "recycle": "never: Dinis, 8 Dec, in its session: don't recycle or archive this session; it relies on compaction (state in cell/ on work/sgit-ios-cell, 424c659)"
+      "recycle": "never: Dinis, 8 Dec, in its session: don't recycle or archive this session; it relies on compaction (state in cell/ on work/sgit-ios-cell, 424c659)",
+      "area": "site/factory/dinis-cruz/account-a/",
+      "key": "7fc7fe7"
     }
   ],
   "waiting_on": [
