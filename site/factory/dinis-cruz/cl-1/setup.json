@@ -49,12 +49,12 @@
   "cost_line": "now.md"
  },
  "recycle": {
-  "mark": 250000,
-  "recycle_by": 380000,
+  "mark": 700000,
+  "recycle_by": 784000,
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro (itself)",
   "autocompact": "enabled by the platform (threshold 784k); recycle happens well before it",
-  "note": "Dinis, 8 Dec: 380k"
+  "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents \u267b\ufe0f at 380k; maestros \u267b\ufe0f and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
  },
  "vault_keys": {
   "held": 15,
@@ -73,5 +73,5 @@
   "not_used": "no other credential"
  },
  "role_file": "role.md next to this file",
- "updated_at": "2026-12-08T18:23Z"
+ "updated_at": "2026-12-08T18:25Z"
 }

@@ -3,7 +3,7 @@
 cl-1.maestro@dinis is Dinis Cruz's maestro on Claude account A (cl-1): it relays between account A's sessions and the other accounts' maestros, starts and archives account A's conductors, reviewers and its own successor (parent only), holds sealed vault keys, and keeps the account A map by delivery. Gen 2: https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC (took over from gen 1, session_018yvwtLiem1AqdA1YkKse4h, now archived).
 
 ## When to recycle
-- Check get_session external_metadata.context_usage.used_tokens at each turn start. At 250k put ♻️ in the title and refresh this file; recycle by 375k (maestros, Site__Agent__Maestro CLAUDE.md). The platform's own autocompact (784k) must never be reached.
+- Check get_session external_metadata.context_usage.used_tokens at each turn start. At 700k put ♻️ in the title and refresh this file; have the successor running before the 784k autocompact (maestros, Site__Agent__Maestro CLAUDE.md). The platform's own autocompact (784k) must never be reached.
 - Gen 2 starts gen 3 itself (create_session, source this repository, dev), with a prompt naming this file. Gen 3 publishes its key; gen 2 checks the key commit, seals every vault key to it, and is archived by Dinis's word or by gen 3 once he says so.
 
 ## Start (gen 3)
