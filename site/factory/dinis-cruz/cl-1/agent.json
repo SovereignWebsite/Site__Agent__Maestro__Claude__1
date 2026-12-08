@@ -12,11 +12,11 @@
   "children": [
     {
       "name": "cl-1.jml@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
       "home": "SovereignWebsite/Site__Agent__JML",
       "area": "site/factory/dinis-cruz/cl-1/",
-      "started": "2026-12-07T12:44Z"
+      "started": "2026-12-08T11:07Z"
     },
     {
       "name": "cl-1.licence-to-operate@dinis",
@@ -29,11 +29,11 @@
     },
     {
       "name": "cl-1.infra@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtMzG8u34Fn6tu62bSV",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K",
       "home": "SovereignWebsite/Site__Agent__Infra",
       "area": "site/factory/dinis-cruz/cl-1/",
-      "started": "2026-12-07T13:24Z"
+      "started": "2026-12-08T11:07Z"
     },
     {
       "name": "cl-1.services.conductor@dinis",
@@ -42,6 +42,13 @@
       "home": "SovereignWebsite/Site__Agent__Conductor",
       "area": "site/factory/dinis-cruz/cl-1/services/",
       "started": "2026-12-07T13:24Z"
+    },
+    {
+      "name": "cl-1.ios.sgit@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+      "home": "none yet (requested of cl-1.infra)",
+      "started": "2026-12-07T14:50Z"
     }
   ],
   "waiting_on": [
@@ -77,5 +84,5 @@
     "recycle_by": 375000,
     "refresh_at": 250000
   },
-  "updated": "2026-12-07T13:44Z"
+  "updated": "2026-12-08T11:07Z"
 }

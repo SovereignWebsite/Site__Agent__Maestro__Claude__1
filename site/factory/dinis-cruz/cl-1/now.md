@@ -1,6 +1,6 @@
 # cl-1.maestro@dinis (gen 2): now
 
-Updated 2026-12-07T15:01Z.
+Updated 2026-12-08T11:07Z.
 
 - Gen 2 took over from gen 1 on 6 Dec; all 15 vault keys came over sealed and were verified; gen 1 is archived.
 - Dinis, 7 Dec: map first, then archive. Started cl-1.jml@dinis and cl-1.licence-to-operate@dinis (gen 1 each) as account A's counterparts of cl-3's reviewers.
@@ -14,3 +14,4 @@ Updated 2026-12-07T15:01Z.
 - 7 Dec ~15:00Z, on Dinis's word: archived 227 of 231 old agent sessions on account A (each re-checked: idle, nothing unpushed, not updated today). Skipped 4 active today: cl-1.conductor.studio, cl-1.buffer.studio (waiting on an add-repo permission), cl-1.head-of-production, a.factory. No scheduled tasks are enabled on account A.
 - Started cl-1.ios.sgit gen 2 (gen 1 archive waits on Dinis). Escape-valve process for infra asked of cl-1.infra.
 - 7 Dec ~15:05Z: archived ios.sgit gen 1, cl-1.conductor.studio, cl-1.buffer.studio, cl-1.head-of-production and a.factory (Dinis's word). Decisions-first rule sent to every account A agent. Dinis's topic chats left as they are.
+- 8 Dec 11:07Z, on Dinis's word: started cl-1.infra gen 2 and cl-1.jml gen 2; gen 1s to be archived once they confirm. Dinis allows me to recycle my children myself. Waiting on bh-eu.aide's sealed vault key (Dinis's event contacts).
