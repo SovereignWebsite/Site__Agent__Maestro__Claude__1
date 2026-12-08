@@ -1,6 +1,6 @@
 # cl-1.maestro@dinis (gen 2): now
 
-Updated 2026-12-08T18:23Z.
+Updated 2026-12-08T18:35Z.
 
 - Gen 2 took over from gen 1 on 6 Dec; all 15 vault keys came over sealed and were verified; gen 1 is archived.
 - Dinis, 7 Dec: map first, then archive. Started cl-1.jml@dinis and cl-1.licence-to-operate@dinis (gen 1 each) as account A's counterparts of cl-3's reviewers.
@@ -17,3 +17,4 @@ Updated 2026-12-08T18:23Z.
 - 8 Dec 11:07Z, on Dinis's word: started cl-1.infra gen 2 and cl-1.jml gen 2; gen 1s to be archived once they confirm. Dinis allows me to recycle my children myself. Waiting on bh-eu.aide's sealed vault key (Dinis's event contacts).
 - 8 Dec 11:20Z: cl-1.jml gen 1 and cl-1.licence-to-operate gen 2 archived after clean key hand-overs; licence-to-operate now gen 3. cl-1.infra gen 2 blocked on Dinis (IaC push, merge of gen 1 key retirement). bh-eu.aide's vault key received, verified and the vault opens.
 - 8 Dec 18:23Z, on Dinis's word: started cl-1.decisions@dinis (gen 1) to take account A's decision requests (14 waiting). Recycle point now 380k; licence-on-compaction trial asked of cl-1.licence-to-operate.
+- 8 Dec 18:36Z: cl-1.infra gen 1 signed its own key hand-over (IaC 0f3529a, Site__Agent__Infra af6e022) and is archived; gen 2 is keyed (IaC 3d362eb) and unblocked by Dinis. Site__Agent__Event-Aide created. cl-1.decisions answered 8 of 14 requests; 6 with Dinis. pages.yml added to five delivery repos by cl-1.services.conductor.
