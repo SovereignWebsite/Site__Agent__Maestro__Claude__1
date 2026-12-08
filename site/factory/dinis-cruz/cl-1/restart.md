@@ -13,6 +13,9 @@ cl-1.maestro@dinis is Dinis Cruz's maestro on Claude account A (cl-1): it relays
 4. Set the title 🟣 ▶️ 🎼 cl-1.maestro@dinis (gen 3), then 🟢 when set up; write setup.json and agent.json for gen 3.
 5. Ask cl-1.jml and cl-1.licence-to-operate for the joiner review and licence round.
 
+## Recycling a child with a published key (lesson, 8 Dec)
+The signer checks accept a key file only when it is added, or replaced by a commit signed with the old key. So while gen N is still alive, gen N signs gen N+1's key in place (in its home and, for infra, in IaC team/keys.json); only then archive gen N. cl-1.jml did this (24833ff); cl-1.infra gen 1 ended first, so gen 2 needed Dinis to allow IaC push and merge the retirement.
+
 ## Children (account A)
 - cl-1.jml@dinis gen 1 (Site__Agent__JML, site/factory/dinis-cruz/cl-1/): JML reviews and the leavers list.
 - cl-1.licence-to-operate@dinis gen 1 (Site__Agent__Licence-to-Operate, site/factory/dinis-cruz/cl-1/licence-to-operate/): the licence ledger for account A.
