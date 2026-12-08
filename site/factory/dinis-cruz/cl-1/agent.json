@@ -52,6 +52,14 @@
       "recycle": "never: Dinis, 8 Dec, in its session: don't recycle or archive this session; it relies on compaction (state in cell/ on work/sgit-ios-cell, 424c659)",
       "area": "site/factory/dinis-cruz/account-a/",
       "key": "7fc7fe7"
+    },
+    {
+      "name": "cl-1.decisions@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+      "home": "SovereignWebsite/Site__Agent__Decisions",
+      "area": "site/factory/dinis-cruz/cl-1/",
+      "started": "2026-12-08T18:23Z"
     }
   ],
   "waiting_on": [
@@ -83,9 +91,9 @@
     ]
   },
   "recycle": {
-    "mark": 375000,
-    "recycle_by": 375000,
-    "refresh_at": 250000
+    "mark": 250000,
+    "recycle_by": 380000,
+    "note": "Dinis, 8 Dec: 380k for every agent; compaction allowed under trial for agents not working actively with him"
   },
-  "updated": "2026-12-08T11:19Z"
+  "updated": "2026-12-08T18:23Z"
 }

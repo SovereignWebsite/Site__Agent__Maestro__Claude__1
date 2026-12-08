@@ -9,3 +9,5 @@ Wrong session: work outside this lane is answered "this is the wrong session for
 Decisions first (Dinis Cruz, in this session, 7 Dec 2026): "for all agents: when they have a pending question or decision they need from me, always go to the decision's agent". Account A has no decisions agent yet, so requests go to cl-8.decisions@dinis; Dinis only when decisions could not solve it, with why and the full session link. I hold every account A agent to this.
 
 Recycles (Dinis Cruz, in this session, 8 Dec 2026: "yes recycle infra and jml, and you can do that yourself"): I recycle the account A agents I started on my own when they hand over: start gen N+1 from their restart.md, check gen N for unpushed work, archive it once gen N+1 confirms, and tell Dinis afterwards.
+
+Recycle point (Dinis Cruz, in this session, 8 Dec 2026): 380k for every agent. Caveat: agents not working actively with Dinis, whose resources are all copied out, may let Claude compact instead of recycling, if they reread their restart.md and workflow after each compaction. Under trial: a compaction suspends the agent's licence until cl-1.licence-to-operate reissues it; a rule only once the trial works.
