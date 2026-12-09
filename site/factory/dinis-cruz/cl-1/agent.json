@@ -50,7 +50,7 @@
       "home": "SovereignWebsite/Site__Agent__Dev-iOS",
       "started": "2026-12-07T14:50Z",
       "recycle": "never: Dinis, 8 Dec, in its session: don't recycle or archive this session; it relies on compaction (state in cell/ on work/sgit-ios-cell, 424c659)",
-      "area": "site/factory/dinis-cruz/account-a/",
+      "area": "site/factory/dinis-cruz/cl-1/ios-sgit/",
       "key": "7fc7fe7"
     },
     {
@@ -66,7 +66,7 @@
       "generation": 1,
       "session": "https://claude.ai/code/session_018yvwtQBEF4tvf3EULWrZhc",
       "home": "SovereignWebsite/Site__Agent__Dev-iOS",
-      "area": "site/factory/dinis-cruz/account-a/ios-crm/",
+      "area": "site/factory/dinis-cruz/cl-1/ios-crm/",
       "cell": "AgileCell__App__SGit-iOS (lead cl-1.ios.sgit)",
       "started": "2026-12-09T09:38Z",
       "renamed": "from cl-1.crm.ios by Dinis, 9 Dec ~09:52 UTC (key 044ecd0)"
