@@ -132,5 +132,16 @@
       "recycle": "works actively with Dinis: lets compaction happen (Site__Agent__Maestro CLAUDE.md, 8 Dec), no successor unless Dinis asks",
       "note": "was bh-eu.aide@dinis"
     }
+  ],
+  "grandchildren": [
+    {
+      "name": "cl-1.services.catalog@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+      "parent": "cl-1.services.conductor@dinis",
+      "home": "SovereignWebsite/Site__Agent__Catalog",
+      "work": "SovereignWebsite/Site__Services__Catalog",
+      "started": "2026-12-09"
+    }
   ]
 }
