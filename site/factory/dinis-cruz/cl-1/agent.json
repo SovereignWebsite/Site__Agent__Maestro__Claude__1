@@ -37,11 +37,12 @@
     },
     {
       "name": "cl-1.services.conductor@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
       "home": "SovereignWebsite/Site__Agent__Conductor",
       "area": "site/factory/dinis-cruz/cl-1/services/",
-      "started": "2026-12-07T13:24Z"
+      "started": "2026-12-09T16:45Z",
+      "previous": "gen 1 archived 9 Dec after swapping its key in 8 repositories"
     },
     {
       "name": "cl-1.ios.sgit@dinis",
@@ -85,6 +86,14 @@
       "session": "https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs",
       "home": "SovereignWebsite/Site__Agent__Reporter (to be created by cl-1.infra)",
       "started": "2026-12-09T16:28Z"
+    },
+    {
+      "name": "cl-1.security.semgrep@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
+      "home": "SovereignWebsite/Site__Agent__Security",
+      "work": "SovereignWebsite/Site__Platform__Semgrep (to be created by cl-1.infra)",
+      "started": "2026-12-09T16:49Z"
     }
   ],
   "waiting_on": [
@@ -120,7 +129,7 @@
     "recycle_by": 784000,
     "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents \u267b\ufe0f at 380k; maestros \u267b\ufe0f and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
   },
-  "updated": "2026-12-09T16:28Z",
+  "updated": "2026-12-09T16:50Z",
   "known_agents": [
     {
       "name": "cl-1.event-aide.blackhat-eu@dinis",
