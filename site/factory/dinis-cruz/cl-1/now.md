@@ -1,6 +1,6 @@
 # cl-1.maestro@dinis (gen 2): now
 
-Updated 2026-12-09T09:38Z.
+Updated 2026-12-09T16:28Z.
 
 - Gen 2 took over from gen 1 on 6 Dec; all 15 vault keys came over sealed and were verified; gen 1 is archived.
 - Dinis, 7 Dec: map first, then archive. Started cl-1.jml@dinis and cl-1.licence-to-operate@dinis (gen 1 each) as account A's counterparts of cl-3's reviewers.
@@ -19,3 +19,4 @@ Updated 2026-12-09T09:38Z.
 - 8 Dec 18:23Z, on Dinis's word: started cl-1.decisions@dinis (gen 1) to take account A's decision requests (14 waiting). Recycle point now 380k; licence-on-compaction trial asked of cl-1.licence-to-operate.
 - 8 Dec 18:36Z: cl-1.infra gen 1 signed its own key hand-over (IaC 0f3529a, Site__Agent__Infra af6e022) and is archived; gen 2 is keyed (IaC 3d362eb) and unblocked by Dinis. Site__Agent__Event-Aide created. cl-1.decisions answered 8 of 14 requests; 6 with Dinis. pages.yml added to five delivery repos by cl-1.services.conductor.
 - 9 Dec 09:38Z: started cl-1.crm.ios@dinis (gen 1), SGit CRM iOS developer in cl-1.ios.sgit's cell (Dinis: 'Create a develop agent'; choice crm.ios relayed by cl-1.ios.sgit). Compaction trial: first compaction seen (ios.sgit, ~09:00).
+- 9 Dec 16:28Z, on Dinis's word (his pasted request from b.maestro and 'Yes start the designer'): started cl-1.design and cl-1.reporter.blackhat-eu; asked cl-1.services.conductor to start cl-1.services.catalog; asked cl-1.infra for Site__Agent__Reporter and a reports repository (Dinis's word needed in infra's session).
