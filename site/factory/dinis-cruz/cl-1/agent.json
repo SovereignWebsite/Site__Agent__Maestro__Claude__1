@@ -60,6 +60,15 @@
       "home": "SovereignWebsite/Site__Agent__Decisions",
       "area": "site/factory/dinis-cruz/cl-1/",
       "started": "2026-12-08T18:23Z"
+    },
+    {
+      "name": "cl-1.crm.ios@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQBEF4tvf3EULWrZhc",
+      "home": "SovereignWebsite/Site__Agent__Dev-iOS",
+      "area": "site/factory/dinis-cruz/account-a/",
+      "cell": "AgileCell__App__SGit-iOS (lead cl-1.ios.sgit)",
+      "started": "2026-12-09T09:38Z"
     }
   ],
   "waiting_on": [
@@ -95,7 +104,7 @@
     "recycle_by": 784000,
     "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents \u267b\ufe0f at 380k; maestros \u267b\ufe0f and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
   },
-  "updated": "2026-12-08T18:42Z",
+  "updated": "2026-12-09T09:38Z",
   "known_agents": [
     {
       "name": "cl-1.event-aide.blackhat-eu@dinis",
