@@ -62,13 +62,14 @@
       "started": "2026-12-08T18:23Z"
     },
     {
-      "name": "cl-1.crm.ios@dinis",
+      "name": "cl-1.ios.crm@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_018yvwtQBEF4tvf3EULWrZhc",
       "home": "SovereignWebsite/Site__Agent__Dev-iOS",
-      "area": "site/factory/dinis-cruz/account-a/",
+      "area": "site/factory/dinis-cruz/account-a/ios-crm/",
       "cell": "AgileCell__App__SGit-iOS (lead cl-1.ios.sgit)",
-      "started": "2026-12-09T09:38Z"
+      "started": "2026-12-09T09:38Z",
+      "renamed": "from cl-1.crm.ios by Dinis, 9 Dec ~09:52 UTC (key 044ecd0)"
     }
   ],
   "waiting_on": [
