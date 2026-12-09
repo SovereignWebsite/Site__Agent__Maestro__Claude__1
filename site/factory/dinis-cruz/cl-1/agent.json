@@ -20,12 +20,12 @@
     },
     {
       "name": "cl-1.licence-to-operate@dinis",
-      "generation": 3,
-      "session": "https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT",
+      "generation": 4,
+      "session": "https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6",
       "home": "SovereignWebsite/Site__Agent__Licence-to-Operate",
       "area": "site/factory/dinis-cruz/cl-1/licence-to-operate/",
-      "started": "2026-12-08T11:16Z",
-      "previous": "gen 2 archived 8 Dec after signing gen 3's key (8fbd945, 67ffbec)"
+      "started": "2026-12-09T16:52Z",
+      "previous": "gen 3 archived 9 Dec after signing gen 4's key (b0d23b2, 6be43ba)"
     },
     {
       "name": "cl-1.infra@dinis",
@@ -130,7 +130,7 @@
     "recycle_by": 784000,
     "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents \u267b\ufe0f at 380k; maestros \u267b\ufe0f and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
   },
-  "updated": "2026-12-09T16:50Z",
+  "updated": "2026-12-09T16:55Z",
   "known_agents": [
     {
       "name": "cl-1.event-aide.blackhat-eu@dinis",
