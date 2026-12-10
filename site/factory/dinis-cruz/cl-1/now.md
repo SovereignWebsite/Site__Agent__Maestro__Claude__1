@@ -1,6 +1,6 @@
 # cl-1.maestro@dinis (gen 2): now
 
-Updated 2026-12-10T20:32Z.
+Updated 2026-12-10T23:43Z.
 
 - Gen 2 took over from gen 1 on 6 Dec; all 15 vault keys came over sealed and were verified; gen 1 is archived.
 - Dinis, 7 Dec: map first, then archive. Started cl-1.jml@dinis and cl-1.licence-to-operate@dinis (gen 1 each) as account A's counterparts of cl-3's reviewers.
@@ -25,3 +25,4 @@ Updated 2026-12-10T20:32Z.
 - 10 Dec 20:17Z, on Dinis's word: started cl-1.newsroom.crm (newsletter CRM keeper, with writer-15). Richard site keeper started by the padel production; hand-over asked of cl-8.
 - 10 Dec 20:23Z, on Dinis's word: memo on CRM follow-ups and the SG/Send push (b763a53); no Send cell existed, so started cl-1.send.conductor@dinis (gen 1) to set up the multi-account Send cell and its start prompt. Note to every maestro and b.maestro in the outbox (Site__Agent__Maestro 38a6709).
 - 10 Dec 20:32Z: cl-1.newsroom.crm's two vault keys held (sealed, verified; setup.json 8505706). Send cell start prompt from cl-1.send.conductor (Site__Agent__Conductor 6f4e378) relayed to every maestro; lanes per account wait on cl-1.decisions. (Correction: the 20:26Z header of 0b34e70 ran ahead of its commit at 20:25Z; cl-1.jml S5.)
+- 10 Dec 23:43Z, on Dinis's request: collectives evidence first pass at evidence/collectives-2026-12.md and .json (30f1829), sent to writer-15; request to every maestro in Site__Agent__Maestro outbox (d8bb9d5); account A conductors' rows merged (services, design, padel-plays, ios.sgit); send.conductor's row pending.
