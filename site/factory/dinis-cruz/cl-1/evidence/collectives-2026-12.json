@@ -1,0 +1,1916 @@
+{
+ "title": "Agent collectives: evidence by deliverable, first pass",
+ "read_at_utc": "2026-12-10T23:40Z",
+ "by": "cl-1.maestro@dinis (gen 2)",
+ "status": "first pass: git measures for the whole estate, plus account A conductor rows; other accounts asked (Site__Agent__Maestro outbox d8bb9d5)",
+ "rows": [
+  {
+   "account": "all (git, cl-1, cl-4, cl-8, cl-2, c, a, cl-3, g)",
+   "deliverable": "CRM tool and CRM cells",
+   "link": "https://github.com/SovereignWebsite/Site__Tool__CRM",
+   "agents": {
+    "count": 59,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "cl-1.conductor.crm@SovereignWebsite.dinis",
+     "cl-4.crm.keeper@dinis",
+     "cl-1.crm.admin-dev",
+     "cl-2.crm.blackhat-eu@dinis",
+     "cl-1.crm.admin-dev@SovereignWebsite.dinis",
+     "cl-1.crm.keeper@SovereignWebsite.dinis"
+    ],
+    "sessions": 68,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 9,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-12-01T14:00Z; distinct committers (agent, else session, else author) peak 10 in 2026-12-01T14:00Z, 18 in one day on 2026-12-05"
+   },
+   "time": {
+    "start_utc": "2026-11-24T12:09Z",
+    "finish_utc": "2026-12-10T20:32Z",
+    "parallel_note": "69 of 113 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 1491,
+    "commits_note": "agent commits; excluded 22 CI bot and 0 Dinis commits",
+    "files": 2579,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWebsite/Site__Tool__CRM",
+     "SovereignWebsite/Site__Agent__CRM",
+     "SovereignWebsite/AgileCell__CRM__Design-Agencies",
+     "SovereignWebsite/Site__Agent__Decisions-CRM",
+     "SovereignWebsite/AgileCell__Tool__CRM"
+    ],
+    "repositories_with_commits": 5
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, c, cl-1, cl-4, b, cl-8, cl-3, cl-6)",
+   "deliverable": "Films and video clips (video cells, studio, productions)",
+   "link": "",
+   "agents": {
+    "count": 91,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "c.productions@SovereignWebsite.dinis",
+     "suno.b@SovereignWebsite.dinis",
+     "c.newsreel@SovereignWebsite.dinis",
+     "c.productions-datacentres@SovereignWebsite.dinis",
+     "cl-1.productions.estate-debrief@SovereignWebsite.dinis",
+     "cl-4.workshop.editor@dinis"
+    ],
+    "sessions": 101,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 20,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-12-07T04:00Z; distinct committers (agent, else session, else author) peak 20 in 2026-12-07T04:00Z, 37 in one day on 2026-12-01"
+   },
+   "time": {
+    "start_utc": "2026-11-23T02:17Z",
+    "finish_utc": "2026-12-10T23:37Z",
+    "parallel_note": "130 of 225 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 2859,
+    "commits_note": "agent commits; excluded 190 CI bot and 2 Dinis commits",
+    "files": 8704,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__Studio",
+     "SovereignWebsite/AgileCell__Studio__Workshop",
+     "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage",
+     "SovereignWebsite/AgileCell__Video__Sovereign-Creation",
+     "SovereignWebsite/Site__Platform__Suno",
+     "SovereignWebsite/AgileCell__Video__Estate-Debrief"
+    ],
+    "repositories_with_commits": 34
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-6, c, cl-3)",
+   "deliverable": "PrompTugal.news (all PrompTugal repositories)",
+   "link": "",
+   "agents": {
+    "count": 277,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "cl-6.security@PrompTugal.dinis",
+     "cl-6.places@PrompTugal.dinis",
+     "cl-6.dev@PrompTugal.dinis",
+     "dev@PrompTugal.dinis",
+     "cl-6.conductor@PrompTugal.dinis",
+     "cl-6.infra@PrompTugal.dinis"
+    ],
+    "sessions": 570,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 81,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-11T12:00Z; distinct committers (agent, else session, else author) peak 78 in 2026-11-11T12:00Z, 159 in one day on 2026-11-11"
+   },
+   "time": {
+    "start_utc": "2026-11-04T00:35Z",
+    "finish_utc": "2026-12-10T20:52Z",
+    "parallel_note": "530 of 638 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 22268,
+    "commits_note": "agent commits; excluded 3537 CI bot and 14 Dinis commits",
+    "files": 45464,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
+     "PrompTugal/PrompTugal__News__Storm-Charles",
+     "PrompTugal/PrompTugal__App__iOS",
+     "PrompTugal/PrompTugal__News__Fringe",
+     "PrompTugal/PrompTugal__App__Android",
+     "PrompTugal/PrompTugal__Agent__Security"
+    ],
+    "repositories_with_commits": 139
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, )",
+   "deliverable": "Storm Charles site",
+   "link": "https://storm-charles.promptugal.news",
+   "agents": {
+    "count": 39,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "incident.conductor@web-summit.dinis",
+     "incident.observability@web-summit.dinis",
+     "incident.librarian@web-summit.dinis",
+     "incident.designer@web-summit.dinis",
+     "incident.transport@web-summit.dinis",
+     "incident.journalist@web-summit.dinis"
+    ],
+    "sessions": 136,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 39,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-11T10:00Z; distinct committers (agent, else session, else author) peak 37 in 2026-11-11T03:00Z, 66 in one day on 2026-11-11"
+   },
+   "time": {
+    "start_utc": "2026-11-10T21:14Z",
+    "finish_utc": "2026-11-18T03:22Z",
+    "parallel_note": "44 of 67 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 2182,
+    "commits_note": "agent commits; excluded 0 CI bot and 1 Dinis commits",
+    "files": 4471,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "PrompTugal/PrompTugal__News__Storm-Charles"
+    ],
+    "repositories_with_commits": 1
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-6)",
+   "deliverable": "Lisbon Tech Fringe",
+   "link": "https://github.com/PrompTugal/PrompTugal__News__Fringe",
+   "agents": {
+    "count": 11,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "elastic.1.fringe@PrompTugal.dinis",
+     "researcher.1.fringe@PrompTugal.jose",
+     "swarm.1.designer.fringe@PrompTugal.dinis",
+     "fable.fringe@PrompTugal.dinis",
+     "architect.1.fringe@PrompTugal.dinis",
+     "neo4j.1.fringe@PrompTugal.dinis"
+    ],
+    "sessions": 37,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 24,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-12T08:00Z; distinct committers (agent, else session, else author) peak 25 in 2026-11-12T08:00Z, 35 in one day on 2026-11-11"
+   },
+   "time": {
+    "start_utc": "2026-11-11T10:27Z",
+    "finish_utc": "2026-12-10T09:51Z",
+    "parallel_note": "44 of 57 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 1285,
+    "commits_note": "agent commits; excluded 4 CI bot and 1 Dinis commits",
+    "files": 943,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "PrompTugal/PrompTugal__News__Fringe",
+     "PrompTugal/PrompTugal__Agent__Fringe"
+    ],
+    "repositories_with_commits": 2
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, )",
+   "deliverable": "Book: One Human, Nine Agents, Nineteen Hours (riskmandate.ai) and book cell",
+   "link": "https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/site/assets/book",
+   "agents": {
+    "count": 4,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "bookshops.b@SovereignWebsite.dinis",
+     "reviews.b@SovereignWebsite.dinis",
+     "publishing.b@SovereignWebsite.dinis",
+     "book-marketing.b@SovereignWebsite.dinis"
+    ],
+    "sessions": 8,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 4,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-12-04T02:00Z; distinct committers (agent, else session, else author) peak 4 in 2026-12-04T02:00Z, 4 in one day on 2026-12-04"
+   },
+   "time": {
+    "start_utc": "2026-10-21T13:08Z",
+    "finish_utc": "2026-12-04T02:29Z",
+    "parallel_note": "23 of 34 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 98,
+    "commits_note": "agent commits; excluded 2 CI bot and 5 Dinis commits",
+    "files": 977,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "Risk-Mandate/riskmandate.ai",
+     "SovereignWebsite/AgileCell__Marketing__Book",
+     "Risk-Mandate/Risk-Mandate-AI__Website__Customers"
+    ],
+    "repositories_with_commits": 3
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git)",
+   "deliverable": "graphs.sgit.ai",
+   "link": "https://graphs.sgit.ai",
+   "agents": {
+    "count": "unknown",
+    "roles": [],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "unknown",
+    "finish_utc": "unknown",
+    "parallel_note": "no commits on or after 13 Oct 2026 in the repository read (last commit 2026-09-20, d39e717): the graphs books predate the window or live elsewhere; unknown"
+   },
+   "volume": {
+    "commits": 0,
+    "files": 0,
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SGit-AI/SGit-AI__Website__Graphs"
+    ]
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, )",
+   "deliverable": "Book: The Ultimate Insider (SGit-AI book site)",
+   "link": "https://github.com/SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider",
+   "agents": {
+    "count": 20,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "conductor@book.the-ultimate-insider",
+     "storyteller@book.the-ultimate-insider",
+     "developer@book.the-ultimate-insider",
+     "synthetic@book.the-ultimate-insider",
+     "designer@book.the-ultimate-insider",
+     "researcher@book.the-ultimate-insider"
+    ],
+    "sessions": 29,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 21,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-05T01:00Z; distinct committers (agent, else session, else author) peak 22 in 2026-11-05T01:00Z, 26 in one day on 2026-11-04"
+   },
+   "time": {
+    "start_utc": "2026-10-30T00:46Z",
+    "finish_utc": "2026-12-01T22:14Z",
+    "parallel_note": "163 of 171 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 4161,
+    "commits_note": "agent commits; excluded 1226 CI bot and 1 Dinis commits",
+    "files": 15703,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+    ],
+    "repositories_with_commits": 1
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, )",
+   "deliverable": "web-summit.sgit.ai",
+   "link": "https://web-summit.sgit.ai",
+   "agents": {
+    "count": 85,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "dashboard@PrompTugal.angelo",
+     "conductor@web-summit.vicky",
+     "incident.meteorologist@web-summit.dinis",
+     "curator@PrompTugal.vicky",
+     "dev.work@PrompTugal.angelo",
+     "pm@web-summit.vicky"
+    ],
+    "sessions": 475,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 55,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-09T12:00Z; distinct committers (agent, else session, else author) peak 58 in 2026-11-09T12:00Z, 157 in one day on 2026-11-09"
+   },
+   "time": {
+    "start_utc": "2026-10-28T13:36Z",
+    "finish_utc": "2026-12-04T22:36Z",
+    "parallel_note": "366 of 456 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 5571,
+    "commits_note": "agent commits; excluded 2883 CI bot and 2 Dinis commits",
+    "files": 6654,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SGit-AI/SGit-AI__Website__Web-Summit"
+    ],
+    "repositories_with_commits": 1
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-6, c, cl-3)",
+   "deliverable": "PrompTugal.news Web Summit edition (main news site)",
+   "link": "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
+   "agents": {
+    "count": 108,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "cl-6.dev@PrompTugal.dinis",
+     "dev@PrompTugal.dinis",
+     "curator@PrompTugal.vicky",
+     "designer@PrompTugal.dinis",
+     "maestro.c (account-c)",
+     "conductor@PrompTugal.dinis"
+    ],
+    "sessions": 207,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 30,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-16T20:00Z; distinct committers (agent, else session, else author) peak 37 in 2026-11-06T10:00Z, 87 in one day on 2026-11-06"
+   },
+   "time": {
+    "start_utc": "2026-11-04T00:35Z",
+    "finish_utc": "2026-12-04T04:11Z",
+    "parallel_note": "421 of 533 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 9169,
+    "commits_note": "agent commits; excluded 2608 CI bot and 3 Dinis commits",
+    "files": 20307,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
+    ],
+    "repositories_with_commits": 1
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-4, cl-1, cl-6, c, b, cl-8, cl-3, cl-2)",
+   "deliverable": "Agile cells (all AgileCell repositories)",
+   "link": "",
+   "agents": {
+    "count": 86,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "cl-6.homepage@PrompTugal.dinis",
+     "cl-1.productions.estate-debrief@SovereignWebsite.dinis",
+     "cl-4.workshop.editor@dinis",
+     "b.showreel@SovereignWebsite.dinis",
+     "cl-1.productions.sovereign-creation@SovereignWebsite.dinis",
+     "c.newsreel@SovereignWebsite.dinis"
+    ],
+    "sessions": 90,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 18,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-12-07T04:00Z; distinct committers (agent, else session, else author) peak 18 in 2026-12-07T04:00Z, 25 in one day on 2026-12-01"
+   },
+   "time": {
+    "start_utc": "2026-11-29T16:32Z",
+    "finish_utc": "2026-12-10T09:51Z",
+    "parallel_note": "81 of 129 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 1619,
+    "commits_note": "agent commits; excluded 197 CI bot and 0 Dinis commits",
+    "files": 4761,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWebsite/AgileCell__Studio__Workshop",
+     "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage",
+     "SovereignWebsite/AgileCell__Video__Sovereign-Creation",
+     "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+     "SovereignWebsite/AgileCell__Video__Estate-Debrief",
+     "SovereignWebsite/AgileCell__Video__PrompTugal-Showreel"
+    ],
+    "repositories_with_commits": 55
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-8, cl-4, cl-2, cl-1)",
+   "deliverable": "Factory deliveries (SovereignWeb-Site)",
+   "link": "https://sovereignweb-site.github.io/Site__Factory/deliveries/",
+   "agents": {
+    "count": 31,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "cl-4.services.pipeline@dinis",
+     "cl-4.services.critic@dinis",
+     "cl-2.services.padel-production@dinis",
+     "cl-8.services.site@dinis",
+     "cl-4.workshop.editor@dinis",
+     "cl-1.services.conductor@dinis"
+    ],
+    "sessions": 34,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 14,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-12-05T11:00Z; distinct committers (agent, else session, else author) peak 15 in 2026-12-05T11:00Z, 20 in one day on 2026-12-05"
+   },
+   "time": {
+    "start_utc": "2026-12-04T11:57Z",
+    "finish_utc": "2026-12-10T20:23Z",
+    "parallel_note": "30 of 47 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 756,
+    "commits_note": "agent commits; excluded 16 CI bot and 1 Dinis commits",
+    "files": 1714,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWeb-Site/Site__Factory",
+     "SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+     "SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius",
+     "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send",
+     "SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation",
+     "SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation"
+    ],
+    "repositories_with_commits": 9
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-1, cl-2, cl-8)",
+   "deliverable": "iOS and Android apps",
+   "link": "",
+   "agents": {
+    "count": 32,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "conductor.android@promptugal.ai",
+     "ios.places@PrompTugal.dinis",
+     "app.android@promptugal.ai",
+     "dev.chat.android@promptugal.ai",
+     "cl-2.crm.ios@dinis",
+     "dev.lab.android@promptugal.ai"
+    ],
+    "sessions": 119,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 18,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-09T02:00Z; distinct committers (agent, else session, else author) peak 23 in 2026-11-09T02:00Z, 43 in one day on 2026-11-09"
+   },
+   "time": {
+    "start_utc": "2026-11-07T01:41Z",
+    "finish_utc": "2026-12-10T23:36Z",
+    "parallel_note": "157 of 227 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 3551,
+    "commits_note": "agent commits; excluded 387 CI bot and 5 Dinis commits",
+    "files": 3542,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "PrompTugal/PrompTugal__App__iOS",
+     "PrompTugal/PrompTugal__App__Android",
+     "VoiceDebrief/VoiceDebrief__App__iOS",
+     "SovereignWebsite/Site__Agent__Dev-iOS",
+     "SovereignWebsite/AgileCell__App__SGit-iOS"
+    ],
+    "repositories_with_commits": 5
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-6)",
+   "deliverable": "SG/Send app",
+   "link": "https://send.sgit.ai",
+   "agents": {
+    "count": 1,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "cl-6.conductor@SGSend.dinis"
+    ],
+    "sessions": 14,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 2,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-25T01:00Z; distinct committers (agent, else session, else author) peak 3 in 2026-11-25T01:00Z, 3 in one day on 2026-11-25"
+   },
+   "time": {
+    "start_utc": "2026-10-13T09:12Z",
+    "finish_utc": "2026-11-27T01:41Z",
+    "parallel_note": "4 of 22 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 46,
+    "commits_note": "agent commits; excluded 6 CI bot and 1 Dinis commits",
+    "files": 102,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "the-cyber-boardroom/SGraph-AI__App__Send"
+    ],
+    "repositories_with_commits": 1
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, b)",
+   "deliverable": "Newsroom (newsroom.sgit.ai)",
+   "link": "https://newsroom.sgit.ai",
+   "agents": {
+    "count": 3,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "newsroom.a@sgit.ai.dinis",
+     "b.journalist@SGit.ai.dinis",
+     "newsroom.b@sgit.ai.dinis"
+    ],
+    "sessions": 19,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 3,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-10-18T14:00Z; distinct committers (agent, else session, else author) peak 3 in 2026-10-30T11:00Z, 7 in one day on 2026-10-13"
+   },
+   "time": {
+    "start_utc": "2026-10-13T09:14Z",
+    "finish_utc": "2026-12-10T23:08Z",
+    "parallel_note": "37 of 430 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 740,
+    "commits_note": "agent commits; excluded 307 CI bot and 4 Dinis commits",
+    "files": 15169,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SGit-AI/SGit-AI__Website__Newsroom"
+    ],
+    "repositories_with_commits": 1
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-2, cl-8, cl-6, cl-3, cl-1, cl-4, a, b, g, c, f)",
+   "deliverable": "Governance: maestros, decisions, JML, licences, infra",
+   "link": "",
+   "agents": {
+    "count": 127,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "maestro.b@account-b.dinis",
+     "cl-2.licence-to-operate@dinis",
+     "cl-6.maestro@dinis",
+     "cl-6.decisions@dinis",
+     "cl-8.decisions@dinis",
+     "cl-8.maestro@dinis"
+    ],
+    "sessions": 284,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 24,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-12-09T15:00Z; distinct committers (agent, else session, else author) peak 17 in 2026-12-09T16:00Z, 30 in one day on 2026-11-23"
+   },
+   "time": {
+    "start_utc": "2026-11-19T15:32Z",
+    "finish_utc": "2026-12-10T23:34Z",
+    "parallel_note": "321 of 417 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 8065,
+    "commits_note": "agent commits; excluded 100 CI bot and 12 Dinis commits",
+    "files": 6386,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__Maestro",
+     "SovereignWebsite/SovereignWebsite__IaC",
+     "SovereignWebsite/Site__Agent__Decisions",
+     "SovereignWebsite/Site__Agent__Licence-to-Operate",
+     "SovereignWebsite/Site__Agent__Security",
+     "SovereignWebsite/Site__Agent__JML"
+    ],
+    "repositories_with_commits": 18
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "all (git, cl-6, cl-8, cl-2, cl-1, cl-4, c, b, cl-3, a, g, f)",
+   "deliverable": "Whole estate (all 519 public repositories read)",
+   "link": "",
+   "agents": {
+    "count": 985,
+    "count_note": "distinct Agent: trailers (lower bound: commits without the trailer are not counted)",
+    "roles": [
+     "cl-6.security@PrompTugal.dinis",
+     "maestro.b@account-b.dinis",
+     "cl-6.places@PrompTugal.dinis",
+     "cl-6.dev@PrompTugal.dinis",
+     "cl-2.licence-to-operate@dinis",
+     "cl-6.maestro@dinis"
+    ],
+    "sessions": 2020,
+    "sessions_note": "distinct Claude-Session: trailers (lower bound)",
+    "sub_agents": "unknown",
+    "peak_parallel": 101,
+    "peak_parallel_note": "distinct Claude sessions (Claude-Session: trailers) committing in one clock hour, 2026-11-11T12:00Z; distinct committers (agent, else session, else author) peak 103 in 2026-11-11T19:00Z, 242 in one day on 2026-11-11"
+   },
+   "time": {
+    "start_utc": "2026-10-13T00:11Z",
+    "finish_utc": "2026-12-10T23:37Z",
+    "parallel_note": "1171 of 1282 active hours had two or more distinct committers"
+   },
+   "volume": {
+    "commits": 60160,
+    "commits_note": "agent commits; excluded 10691 CI bot and 96 Dinis commits",
+    "files": 185912,
+    "files_note": "distinct paths touched",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
+     "SGit-AI/SGit-AI__Website__Web-Summit",
+     "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider",
+     "SovereignWebsite/Site__Agent__Conductor",
+     "SovereignWebsite/Site__Agent__Maestro",
+     "PrompTugal/PrompTugal__News__Storm-Charles"
+    ],
+    "repositories_with_commits": 430
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log --all --since=2026-10-13 on the repositories listed, read 2026-12-10T23:40Z; method/extract.sh and method/agg.py; heads in method/repository-heads-2026-12-10.txt"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "First mini deliveries combined (F-0002 infographics, F-0003 and F-0011 research briefings) in one delivery repository",
+   "link": "https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/",
+   "agents": {
+    "count": 10,
+    "roles": [
+     "account conductor (cl-8)",
+     "infographic maker",
+     "research makers (4 generations)",
+     "critics (2 generations)",
+     "outreach",
+     "account A conductor (packaging into one repository)"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-12-04T11:57Z",
+    "finish_utc": "2026-12-09T16:47Z",
+    "parallel_note": "Made on account cl-8 on 4 Dec (F-0002 11:57Z, F-0003 13:03Z, F-0011 19:24Z: three requests open at once, per first commits); packaged on account A 7 Dec 14:41Z to 14:45Z. Results hidden until Dinis signs off."
+   },
+   "volume": {
+    "commits": "77 in Site__Factory requests/ (F-0002 23, F-0003 32, F-0011 22) plus 6 in the delivery repository",
+    "files": "163 in the delivery repository",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWeb-Site/Site__Factory",
+     "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries"
+    ]
+   },
+   "context": {
+    "handovers": "at least 2 per role: research and critic ran to gen 4 (Agent trailers research-2, -3, -4 and critic-3, -4)",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [
+     "critic gen 3 and gen 4 tried each replicate.md and re-checked each revision"
+    ],
+    "caught_by_reviewer": [
+     "F-0003: replicate try found 54 of 58 quotes confirmable on the day (a source page changed, one publisher blocks); reconciled to 58 (Site__Factory 6ad82cc, a2d332e)",
+     "F-0003 deck: six steps missing from notes, source request not yet public, footer clash, line break (1844aea; fixed 7b1af03, confirmed bbab8a6)",
+     "F-0011: claims file did not regenerate from sources; fixed so all 92 quotes regenerate byte for byte (408f55a, confirmed dd3fb2c)"
+    ]
+   },
+   "single_session_failures": [
+    "CI: the share card built from SVG needed Playwright, absent on the runner; a PNG card was added (delivery repository d9f8b48)"
+   ],
+   "cost": "unknown",
+   "sources": [
+    "git log of SovereignWeb-Site/Site__Factory -- requests/F-0002 requests/F-0003 requests/F-0011 (Agent trailers, first and last commit times)",
+    "Site__Delivery__F-0002__First-Deliveries git log (6 commits, 163 files)",
+    "Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/now.md, 7 Dec 14:52Z",
+    "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "Factory Deliveries page (every delivery, phase, and question waiting on Dinis, generated from board.json)",
+   "link": "https://sovereignweb-site.github.io/Site__Factory/deliveries/",
+   "agents": {
+    "count": 1,
+    "roles": [
+     "account A services conductor"
+    ],
+    "sessions": 1,
+    "sub_agents": 0,
+    "peak_parallel": 1
+   },
+   "time": {
+    "start_utc": "2026-12-07T14:41Z",
+    "finish_utc": "ongoing (rebuilt after each board change)",
+    "parallel_note": "rebuilt by whichever conductor changes the board"
+   },
+   "volume": {
+    "commits": "9 touching tools/deliveries.py or site/deliveries/index.html",
+    "files": 2,
+    "pages_or_words": "1 page; 39 items, 35 waiting on Dinis at 2026-12-10T20:20Z",
+    "repositories": [
+     "SovereignWeb-Site/Site__Factory"
+    ]
+   },
+   "context": {
+    "handovers": null,
+    "compactions": null,
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [
+    "first Pages deploy failed twice on GitHub artifact errors, not the page (now.md 7 Dec 14:52Z)"
+   ],
+   "cost": "unknown",
+   "sources": [
+    "SovereignWeb-Site/Site__Factory 010f2de (first), git log -- tools/deliveries.py site/deliveries/index.html",
+    "tools/deliveries.py output, 10 Dec 20:20Z",
+    "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "Pages deploy workflows for five delivery repositories (F-0012, F-0013, F-0014, F-0015, F-0021), all live on github.io",
+   "link": "https://sovereignweb-site.github.io/Site__Factory/deliveries/",
+   "agents": {
+    "count": 3,
+    "roles": [
+     "account A services conductor (workflows)",
+     "account A infra (turned Pages on)",
+     "cl-4 delivery team (site contents)"
+    ],
+    "sessions": "unknown",
+    "sub_agents": 0,
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-12-08T18:45Z",
+    "finish_utc": "2026-12-08 (all five live; now.md entry headed 18:42Z, gen 1 headings that day not checked against the clock)",
+    "parallel_note": "five repositories in one turn"
+   },
+   "volume": {
+    "commits": "15: a key commit and a pages.yml commit in each (F-0012 a0160de, 4736373; F-0013 8fff3c9, 60a0784; F-0014 f807a75, 07b60ec; F-0015 9b671e0, 8189471; F-0021 658955d, 7bfa21c) and a fix in each (96135b2, 90cbfc9, 0a7e9fb, 533361a, dce1e69)",
+    "files": "unknown",
+    "pages_or_words": "",
+    "repositories": [
+     "SovereignWeb-Site/Site__Delivery__F-0012__BookVault",
+     "SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius",
+     "SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation",
+     "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send",
+     "SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation"
+    ]
+   },
+   "context": {
+    "handovers": null,
+    "compactions": null,
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [
+     "CI runs"
+    ],
+    "caught_by_reviewer": [
+     "CI caught that all five first runs failed on the SVG share card (no Playwright on the runner); fixed with an install step"
+    ]
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/now.md, 8 Dec entries",
+    "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "F-0031 services catalogue (security review and vCISO pack entries)",
+   "link": "https://catalog.services.sovereignweb.site/",
+   "agents": {
+    "count": 4,
+    "roles": [
+     "account B services conductor (filed, then released)",
+     "account B catalogue agent (ran briefly, handed over)",
+     "account A services conductor (claimed, conducts)",
+     "account A catalogue agent (maker)"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-12-09T16:01Z",
+    "finish_utc": "open (phase 1, two entries drafted, waiting on Dinis's review)",
+    "parallel_note": "account B and account A agents overlapped on 9 Dec until the release at 16:46Z"
+   },
+   "volume": {
+    "commits": "4 in SovereignWeb-Site/Site__Factory requests/F-0031; 8 in Site__Services__Catalog (6 by the account A maker, 2 by account B's); 12 by the account A maker in Site__Agent__Catalog",
+    "files": "53 in Site__Services__Catalog",
+    "pages_or_words": "",
+    "repositories": [
+     "SovereignWeb-Site/Site__Factory",
+     "SovereignWebsite/Site__Services__Catalog",
+     "SovereignWebsite/Site__Agent__Catalog"
+    ]
+   },
+   "context": {
+    "handovers": "1 across accounts (B to A: Site__Services__Catalog fb65555; Site__Factory 686389d); the conductor itself recycled once during the work",
+    "compactions": "unknown",
+    "tokens": "maker's session 263,707 tokens at its last turn (get_session, read 10 Dec 23:36Z)"
+   },
+   "quality": {
+    "reviews": [
+     "JML joiner review of the maker (Site__Agent__JML e611a9e conditions; c8cdb3a pass)"
+    ],
+    "caught_by_reviewer": [
+     "JML found the maker's start prompt fell short of the standard template and stated two unchecked facts (a memo said to be in notes/ and account B's agent said not to have started); both corrected (Site__Agent__JML e611a9e; Site__Agent__Conductor 1197ea5)"
+    ]
+   },
+   "single_session_failures": [
+    "Dinis's catalogue memo never reached account B's agent session; it sits in another session's vault (Site__Factory 686389d note)"
+   ],
+   "cost": "maker's session: get_session cost_usd 8.81 (a usage figure inside account A's subscription; read 10 Dec 23:36Z)",
+   "sources": [
+    "git log SovereignWeb-Site/Site__Factory -- requests/F-0031",
+    "Site__Services__Catalog and Site__Agent__Catalog git log (Agent trailers)",
+    "get_session of the maker's session",
+    "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "F-0032 Refund desk decision-assurance PoC with a prospective client (filed, scoped, maker started)",
+   "link": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0032",
+   "agents": {
+    "count": 5,
+    "roles": [
+     "newsroom writer (brief)",
+     "account A services conductor (filing, scope, quote)",
+     "account A decisions agent (decided the quote)",
+     "account A infra (repository prepared)",
+     "maker"
+    ],
+    "sessions": "unknown",
+    "sub_agents": 0,
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-12-10T17:54Z (Dinis's words)",
+    "finish_utc": "open (phase 1; delivery repository waits on Dinis's yes in infra's session)",
+    "parallel_note": "filing 17:59Z, scope 20:18Z, decision 20:19:40Z, maker started 20:20:58Z, maker set up and JML pass 20:29Z: 11 minutes from scope (20:18Z) to a maker with key, area and JML pass (20:29Z)"
+   },
+   "volume": {
+    "commits": "4 in SovereignWeb-Site/Site__Factory (108e8ac, 6f8539d, c15011f, e29359c); 4 by the maker in its area",
+    "files": "",
+    "pages_or_words": "design note draft 0.1",
+    "repositories": [
+     "SovereignWeb-Site/Site__Factory",
+     "SovereignWebsite/Site__Agent__Conductor"
+    ]
+   },
+   "context": {
+    "handovers": 0,
+    "compactions": 0,
+    "tokens": "maker 154,110 tokens at its last turn (get_session, read 10 Dec 23:36Z)"
+   },
+   "quality": {
+    "reviews": [
+     "cl-1.decisions record (Site__Agent__Decisions 11e8bc4)",
+     "JML joiner review of the maker (Site__Agent__JML c4e05d8)"
+    ],
+    "caught_by_reviewer": [
+     "JML found four gaps in the conductor's start prompt (decisions-first line, memory line, basis note, cost line, key-swap order), fixed by the maker at Site__Agent__Conductor 46fcd2a, pass at c4e05d8",
+     "site check refused naming the maker on a public page before its key was published; named after key 8a1a170"
+    ]
+   },
+   "single_session_failures": [
+    "the repository push touches .github/ and policy/, which infra's session permission check refuses; needs Dinis's yes in that session"
+   ],
+   "cost": "maker's session: get_session cost_usd 2.52 (read 10 Dec 23:36Z)",
+   "sources": [
+    "git log SovereignWeb-Site/Site__Factory -- requests/F-0032",
+    "Site__Agent__Decisions 11e8bc4",
+    "Site__Agent__JML c4e05d8",
+    "get_session of the maker's session",
+    "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "Requests filed and held for Dinis's input: F-0025 (Agentics Foundation conversation debrief), F-0029 (Black Hat Europe session clips), F-0030 (Yours to keep film packaging)",
+   "link": "https://sovereignweb-site.github.io/Site__Factory/deliveries/",
+   "agents": {
+    "count": 1,
+    "roles": [
+     "account A services conductor (filing; F-0030's film made earlier by the Sovereign-Creation cell)"
+    ],
+    "sessions": 2,
+    "sub_agents": 0,
+    "peak_parallel": 1
+   },
+   "time": {
+    "start_utc": "2026-12-07T13:27Z",
+    "finish_utc": "open (all phase 1)",
+    "parallel_note": ""
+   },
+   "volume": {
+    "commits": "F-0025 4, F-0029 1, F-0030 1 in SovereignWeb-Site/Site__Factory requests/",
+    "files": "",
+    "pages_or_words": "",
+    "repositories": [
+     "SovereignWeb-Site/Site__Factory"
+    ]
+   },
+   "context": {
+    "handovers": null,
+    "compactions": null,
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [
+    "F-0025: the conversation's video page sits behind a bot check; a session cannot fetch it and must not work around it, so it waits on Dinis for a transcript (now.md 7 Dec 13:28Z)"
+   ],
+   "cost": "unknown",
+   "sources": [
+    "git log SovereignWeb-Site/Site__Factory -- requests/F-0025 requests/F-0029 requests/F-0030",
+    "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "The account A services conductor itself (two generations)",
+   "link": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/services/agent.json",
+   "agents": {
+    "count": 1,
+    "roles": [
+     "account A services conductor, gen 1 and gen 2"
+    ],
+    "sessions": 2,
+    "sub_agents": 0,
+    "peak_parallel": 2
+   },
+   "time": {
+    "start_utc": "2026-12-07T13:24Z",
+    "finish_utc": "ongoing",
+    "parallel_note": "gen 1 and gen 2 overlapped about 5 minutes on 9 Dec for the signed key swap in 8 repositories"
+   },
+   "volume": {
+    "commits": "17 in Site__Agent__Conductor area since 9 Dec 16:11Z (earlier history not in this count)",
+    "files": "",
+    "pages_or_words": "",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__Conductor"
+    ]
+   },
+   "context": {
+    "handovers": 1,
+    "compactions": 0,
+    "tokens": "gen 1 recycled at 404k (restart.md, 2eaa5e4); gen 2 at 236,161 (get_session, 10 Dec 23:35Z)"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": [
+     "JML joiner conditions on gen 1 (S1 to S6, Site__Agent__JML 031492c, as now.md records): private-repository wording, wrong-session line, recycle mark, schema, trailers, cost line"
+    ]
+   },
+   "single_session_failures": [
+    "gen 1 passed the 380k recycle mark (404k) before handing over",
+    "gen 2 pushed one Factory commit with the site check failing (a9bc26e), fixed in a17e014"
+   ],
+   "cost": "gen 1: get_session cost_usd 25.12 at hand-over (9 Dec 16:45Z); gen 2: 8.29 (10 Dec 23:35Z); usage figures inside account A's subscription, no paid tools",
+   "sources": [
+    "Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/restart.md and now.md",
+    "get_session of both generations",
+    "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1 (from Site__Agent__Design history, all accounts' design agents)",
+   "deliverable": "Design rounds: measured reviews and synthetic-user runs of the SovereignWebsite sites",
+   "link": "https://design.agents.sovereignweb.site/",
+   "agents": {
+    "count": 11,
+    "roles": [
+     "design.b: guidelines, rating and maturity keeper; records rounds",
+     "design.b.rounds: measures each site and runs synthetic users",
+     "synthetic-users.d",
+     "site keepers in their own repositories (b.site.padel, hub.b and others)",
+     "account designers: a.design, a.crm.design, cl-1.crm.design, cl-2.crm.designer, cl-6.design, cl-8.crm.designer, design.d, cl-1.design"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-11-20T12:52Z (first commit 5ae1b39)",
+    "finish_utc": "ongoing; last design round commit 2026-12-08T01:45Z (367c4c6)",
+    "parallel_note": "rounds alternate with keeper fixes in other repositories; each round names the keeper's commit it measured"
+   },
+   "volume": {
+    "commits": 618,
+    "files": "159 review files in docs/reviews/ (37 sites), 86 run files in docs/runs/",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__Design"
+    ]
+   },
+   "context": {
+    "handovers": "at least one: design.b.rounds held its commits for its successor, so design.b recorded its rounds (docs/reviews/padel/2026-12-01-round-1.md)",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [
+     "159 review files, docs/reviews/"
+    ],
+    "caught_by_reviewer": [
+     "see the Padel and Hub rows"
+    ]
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "SovereignWebsite/Site__Agent__Design dev: git log (618 commits on 2026-12-10); commits by Agent trailer: design.b 231, design.b.rounds 180, cl-2.crm.designer 43, a.crm.design 41, a.design 38, design.d 21, cl-1.design 15, cl-1.crm.design 12, cl-8.crm.designer 9, cl-6.design 7, synthetic-users.d 6, cl-2.infra 1",
+    "find docs/reviews -name '*.md' (159); find docs/runs -type f (86)",
+    "SovereignWebsite/Site__Agent__Design dev, site/factory/dinis-cruz/cl-1/design/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "account B site, reviewed from Site__Agent__Design",
+   "deliverable": "Padel UK hub, five designs, 20 measured rounds",
+   "link": "https://padel.sport.sovereignweb.site/",
+   "agents": {
+    "count": 4,
+    "roles": [
+     "b.site.padel (keeper, builds)",
+     "b.padel.studio (animated plays)",
+     "design.b.rounds (measures, five synthetic personas)",
+     "design.b (records rounds)"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-12-01T13:44Z (round 1)",
+    "finish_utc": "2026-12-02T04:11Z (round 20)",
+    "parallel_note": "keeper fixed between rounds; 20 rounds in about 14.5 hours"
+   },
+   "volume": {
+    "commits": 46,
+    "files": 21,
+    "pages_or_words": "five designs measured at 390 and 1366 px, light and dark (24 views in round 20)",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__Design",
+     "Site__Sport__Padel (keeper's; not read here)"
+    ]
+   },
+   "context": {
+    "handovers": "design.b.rounds held its commits until its successor started; design.b recorded (round 1)",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [
+     "docs/reviews/padel/2026-12-01-round-1.md (baseline: Court 3 of 5 personas would come back)",
+     "docs/reviews/padel/2026-12-02-round-20.md (Court 4 of 5; axe 0 violations in 24 views)"
+    ],
+    "caught_by_reviewer": [
+     "no design offered a coach for a teenager: area, juniors and prices missing (round 1)",
+     "Scoreboard said '14 UK HEADLINES THIS WEEK' and listed about 8 (round 1)",
+     "two designs called the news 'Results' (round 1)",
+     "Scoreboard looked the same in light and dark (round 1)",
+     "Court Plan's 'left of the net / right' copy was top and bottom on a phone (round 1)"
+    ]
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "SovereignWebsite/Site__Agent__Design docs/reviews/padel/ (21 files); git log -- docs/reviews/padel: 46 commits, 2026-12-01T13:45Z to 2026-12-02T04:12Z",
+    "SovereignWebsite/Site__Agent__Design dev, site/factory/dinis-cruz/cl-1/design/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "account B site, reviewed from Site__Agent__Design",
+   "deliverable": "Sovereign Website hub",
+   "link": "https://hub.sovereignweb.site/",
+   "agents": {
+    "count": 3,
+    "roles": [
+     "hub.b (keeper)",
+     "design.b.rounds (measures)",
+     "design.b (guidelines, records)"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-11-20T13:12Z",
+    "finish_utc": "2026-11-25T01:42Z",
+    "parallel_note": "unknown"
+   },
+   "volume": {
+    "commits": 23,
+    "files": "18 review files, 20 run files",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__Design"
+    ]
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [
+     "docs/reviews/hub/2026-11-20-round-1-result.md: rating 2 of 5",
+     "docs/reviews/hub/2026-11-23-round-12.md: rated 4, M4, at 1eee6ac (v0.1.57)"
+    ],
+    "caught_by_reviewer": [
+     "unknown in this first pass: the round files list them; not yet extracted"
+    ]
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "SovereignWebsite/Site__Agent__Design docs/reviews/hub/, docs/runs/; git log -- those paths: 23 commits",
+    "SovereignWebsite/Site__Agent__Design dev, site/factory/dinis-cruz/cl-1/design/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "account B cell, reviewed from Site__Agent__Design",
+   "deliverable": "PrompTugal.news showreel, draft v0.1 (style frames)",
+   "link": "http://promptugal-showreel.video.cells.sovereignweb.site/drafts/ (as given in the review; HTTPS was pending then)",
+   "agents": {
+    "count": 2,
+    "roles": [
+     "b.showreel (maker, AgileCell__Video__PrompTugal-Showreel)",
+     "design.b (reviewer)"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "unknown",
+    "finish_utc": "2026-12-02T01:41Z (review commit 580bf36)",
+    "parallel_note": "unknown"
+   },
+   "volume": {
+    "commits": 1,
+    "files": 1,
+    "pages_or_words": "20 style frames reviewed",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__Design"
+    ]
+   },
+   "context": {
+    "handovers": "unknown",
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [
+     "docs/reviews/promptugal-showreel/2026-12-02-draft-v0.1.md"
+    ],
+    "caught_by_reviewer": [
+     "the AI label was too small to read on a phone (review title)"
+    ]
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "SovereignWebsite/Site__Agent__Design 580bf36",
+    "SovereignWebsite/Site__Agent__Design dev, site/factory/dinis-cruz/cl-1/design/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "SGit Vaults large file lab, iOS: POC 9 network tester, POC 2 transfer dashboard, the lab row on the home screen",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Design/tree/dev/site/factory/dinis-cruz/cl-1/design/jobs",
+   "agents": {
+    "count": 4,
+    "roles": [
+     "cl-1.design (designer: specs, mock-ups, code reviews)",
+     "cl-1.ios.sgit (lead, builder)",
+     "cl-1.jml (set-up review of the designer)",
+     "cl-1.maestro (started the designer)"
+    ],
+    "sessions": 4,
+    "sub_agents": 0,
+    "peak_parallel": 2
+   },
+   "time": {
+    "start_utc": "2026-12-09T16:29Z (designer's first commit 8ab8b49)",
+    "finish_utc": "2026-12-09T17:20Z (designer's commit ed3fa96, after the builder reported every review item done at b1f40c0)",
+    "parallel_note": "the designer drew POC 2 and the lab row while the builder built POC 9; the builder implemented the first POC 9 spec before the designer's refit arrived, so the refit was set aside"
+   },
+   "volume": {
+    "commits": "designer 15 in Site__Agent__Design (8ab8b49 to ed3fa96, including the key and area set-up); builder: 3842d66, 19df572, 25c7e1c, fd06206, defbd8c, 29d3853, b1f40c0 on voicedebrief/VoiceDebrief__App__iOS work/sgit-app-lab-6 (as reported by the builder; 3842d66, fd06206 and defbd8c read by the designer)",
+    "files": "3 specs, 3 HTML mock-ups with screenshots, 3 code reviews, 1 superseded refit",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__Design",
+     "voicedebrief/VoiceDebrief__App__iOS"
+    ]
+   },
+   "context": {
+    "handovers": 0,
+    "compactions": 0,
+    "tokens": "unknown (get_session context_usage reported 0)"
+   },
+   "quality": {
+    "reviews": [
+     "jobs/sgit-poc9-network-tester/review-3842d66.md",
+     "jobs/sgit-poc2-dashboard/review-25c7e1c.md",
+     "jobs/sgit-lab-row/review-defbd8c.md",
+     "cl-1.jml review of the designer: conditions, then pass (Site__Agent__JML 52d3df7, c2aa511)"
+    ],
+    "caught_by_reviewer": [
+     "one part and four parts timed from different starts, flattering the single part (the designer's own spec error, caught when reviewing the build; corrected in spec.md)",
+     "'Try again' wired to an empty action in two cards",
+     "Setup median counted reused connections as 0",
+     "'Sent' shown twice when a transfer finished",
+     "time tiles repeated the same value when finished",
+     "speed line kept sampling zeros after a stop or failure",
+     "'Try now' button about 28 pt, under the 44 pt minimum",
+     "home screen redrew every second while idle",
+     "lab icon tinted with the 'sent first time' status green",
+     "JML: memory line, decisions-first, private-repository rule and basis time missing from the designer's own set-up"
+    ]
+   },
+   "single_session_failures": [],
+   "cost": "unknown (get_session shows no figure)",
+   "sources": [
+    "SovereignWebsite/Site__Agent__Design 8ab8b49..ed3fa96",
+    "jobs/*/review-*.md",
+    "messages from cl-1.ios.sgit naming builder commits",
+    "SovereignWebsite/Site__Agent__Design dev, site/factory/dinis-cruz/cl-1/design/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "all",
+   "deliverable": "PrompTugal.news site, Storm Charles site, Lisbon Tech Fringe, graphs.sgit.ai",
+   "link": "",
+   "agents": {
+    "count": null,
+    "roles": [],
+    "sessions": null,
+    "sub_agents": null,
+    "peak_parallel": null
+   },
+   "time": {
+    "start_utc": "",
+    "finish_utc": "",
+    "parallel_note": ""
+   },
+   "volume": {
+    "commits": null,
+    "files": null,
+    "pages_or_words": "",
+    "repositories": []
+   },
+   "context": {
+    "handovers": null,
+    "compactions": null,
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "SovereignWebsite/Site__Agent__Design: git log --grep for promptugal, storm, lisbon, fringe, graphs finds no design round for these four (only the showreel review); their evidence is elsewhere",
+    "SovereignWebsite/Site__Agent__Design dev, site/factory/dinis-cruz/cl-1/design/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "SGit Vaults for iPhone and iPad (app, Apps/SGit)",
+   "link": "https://ios.app.voicedebrief.ai/versions/",
+   "agents": {
+    "count": null,
+    "roles": [
+     "cl-1.ios.sgit gen 1 (lead, from the cell's first pass)",
+     "cl-1.ios.sgit gen 2 (lead from 7 Dec)",
+     "cl-1.design (designer and reviewer)",
+     "CI on macOS runners (the compiler)"
+    ],
+    "sessions": null,
+    "sub_agents": null,
+    "peak_parallel": null
+   },
+   "time": {
+    "start_utc": "2026-11-13T18:09Z",
+    "finish_utc": "ongoing (last app commit on dev 2026-12-09T18:09Z)",
+    "parallel_note": "Shared repository with VoiceDebrief and SGit CRM sessions working at once on work/<topic> branches; earlier sessions before the trailer rule are not attributable from git"
+   },
+   "volume": {
+    "commits": 74,
+    "files": 150,
+    "pages_or_words": "about 19,300 lines of Swift in Apps/SGit; 11 release rows that name SGit Vaults",
+    "repositories": [
+     "VoiceDebrief/VoiceDebrief__App__iOS",
+     "SovereignWebsite/Site__Agent__Dev-iOS"
+    ]
+   },
+   "context": {
+    "handovers": 1,
+    "compactions": 2,
+    "tokens": "gen 1 handed over at about 744k tokens (cell/restart.md); gen 2 at 107,545 after its second compaction (get_session, 9 Dec 20:56 UTC)"
+   },
+   "quality": {
+    "reviews": [
+     "CI build and Swift Testing suite on every push (ios.yml, sgit-app.yml)"
+    ],
+    "caught_by_reviewer": [
+     "CI caught a SwiftUI and Charts type-check timeout in LabSpeedView.swift twice that the maker could not see without a Mac (fixed in 25c7e1c, 57592a7)"
+    ]
+   },
+   "single_session_failures": [
+    "Gen 1 passed its recycle point at about 744k tokens and handed over (cell/restart.md, cell/now.md line 15)",
+    "Gen 1's session refused the cell repository's signing script twice, so nothing was pushed to AgileCell__App__SGit-iOS (cell/restart.md line 19)"
+   ],
+   "cost": "gen 2: about 96.63 USD at 2026-12-09 20:56 UTC (get_session, recorded in ios-sgit/now.md 5e742de); gen 1 unknown",
+   "sources": [
+    "git log origin/dev --no-merges --since=2026-10-13 -- Apps/SGit/Sources Apps/SGit/Tests (CI badge commits excluded)",
+    "git ls-tree origin/dev Apps/SGit",
+    "website/versions/index.md",
+    "work/sgit-ios-cell cell/restart.md, cell/now.md, cell/chronicle.md",
+    "Site__Agent__Dev-iOS 5e742de",
+    "SovereignWebsite/Site__Agent__Dev-iOS dev, site/factory/dinis-cruz/cl-1/ios-sgit/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "SGit Vaults large file lab (encrypted multi-gigabyte upload from a phone, POC 1 to 12)",
+   "link": "https://ios.app.voicedebrief.ai/versions/",
+   "agents": {
+    "count": 3,
+    "roles": [
+     "cl-1.ios.sgit gen 2 (maker)",
+     "cl-1.design (three designs and three reviews)",
+     "CI (compiler and tests)"
+    ],
+    "sessions": 2,
+    "sub_agents": "unknown",
+    "peak_parallel": 2
+   },
+   "time": {
+    "start_utc": "2026-12-08T17:53Z",
+    "finish_utc": "2026-12-09T18:09Z (v0.1.166 on internal TestFlight later on 9 Dec)",
+    "parallel_note": "The designer drew POC 9, the dashboard and the home row while the maker built build C; reviews came back within minutes of each commit (3842d66 16:55, review 19df572 17:09)"
+   },
+   "volume": {
+    "commits": 16,
+    "files": 16,
+    "pages_or_words": "about 5,800 lines of Swift in Apps/SGit/Sources/Lab; releases v0.1.151, v0.1.153, v0.1.157, v0.1.166",
+    "repositories": [
+     "VoiceDebrief/VoiceDebrief__App__iOS"
+    ]
+   },
+   "context": {
+    "handovers": 0,
+    "compactions": 2,
+    "tokens": "107,545 after the second compaction (get_session)"
+   },
+   "quality": {
+    "reviews": [
+     "cl-1.design review of POC 9 (19df572)",
+     "cl-1.design review of the dashboard (defbd8c)",
+     "cl-1.design review of the home row (b1f40c0)"
+    ],
+    "caught_by_reviewer": [
+     "one-part and four-part tests did not start at the same moment (19df572)",
+     "Try again did not work (19df572)",
+     "setup median mixed reused and new connections (19df572)",
+     "a one-second clock redrawing the home screen (b1f40c0)",
+     "the transfer id shown on the home screen (b1f40c0)",
+     "the part sheet retried the wrong run (defbd8c)",
+     "the speed line kept sampling when idle (defbd8c)"
+    ]
+   },
+   "single_session_failures": [],
+   "cost": "included in gen 2's figure above",
+   "sources": [
+    "git log origin/dev --no-merges -- Apps/SGit/Sources/Lab",
+    "commit subjects 19df572, defbd8c, b1f40c0",
+    "website/versions/index.md",
+    "SovereignWebsite/Site__Agent__Dev-iOS dev, site/factory/dinis-cruz/cl-1/ios-sgit/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1 and cl-2",
+   "deliverable": "SGit CRM for iPhone (Apps/CRM)",
+   "link": "https://ios.app.voicedebrief.ai/versions/",
+   "agents": {
+    "count": null,
+    "roles": [
+     "cl-1.ios.crm",
+     "cl-2.crm.ios"
+    ],
+    "sessions": null,
+    "sub_agents": null,
+    "peak_parallel": null
+   },
+   "time": {
+    "start_utc": "2026-11-16T15:34Z",
+    "finish_utc": "ongoing (last app commit on dev 2026-12-09T10:09Z)",
+    "parallel_note": "unknown from this cell; ask cl-1.ios.crm"
+   },
+   "volume": {
+    "commits": 38,
+    "files": 81,
+    "pages_or_words": "about 9,900 lines of Swift; 20 release rows that name SGit CRM",
+    "repositories": [
+     "VoiceDebrief/VoiceDebrief__App__iOS"
+    ]
+   },
+   "context": {
+    "handovers": 1,
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [],
+    "caught_by_reviewer": []
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "git log origin/dev --no-merges --since=2026-10-13 -- Apps/CRM/Sources Apps/CRM/Tests",
+    "Agent trailers: 4 cl-2.crm.ios, 2 cl-1.ios.crm",
+    "hand-over of the CRM vault key from cl-1.ios.sgit to cl-1.ios.crm by PKI, 9 Dec (cell/now.md)",
+    "SovereignWebsite/Site__Agent__Dev-iOS dev, site/factory/dinis-cruz/cl-1/ios-sgit/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "Padel plays: a short film of six padel plays (full cut 4 min 20 s, landscape and portrait, plus six one-play cuts of 43 to 54 s), versions v0.1 to v0.6",
+   "link": "https://padel-plays.video.cells.sovereignweb.site/film/",
+   "agents": {
+    "count": 5,
+    "roles": [
+     "production lead (film maker): cl-1.productions.padel-plays",
+     "head of production (owner's channel): cl-1.head-of-production",
+     "creative director (reviewer): cl-1.creative-director",
+     "story editor (reviewer): cl-1.story-editor",
+     "audience panel (viewer and cover tests): cl-1.audience-panel"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-12-01T15:33:07Z",
+    "finish_utc": "2026-12-01T16:45:24Z",
+    "parallel_note": "Six versions in 72 minutes between first and last commit; reviews of version N ran while N+1 was built and rendered (now.md 16:30: v0.3's renders stopped once the panel's faults were known, v0.4 rendering)"
+   },
+   "volume": {
+    "commits": 17,
+    "files": 138,
+    "pages_or_words": "10,842 lines added; 6 versions; 14 renders per version from v0.2 (now.md 16:10, 16:45)",
+    "repositories": [
+     "SovereignWebsite/AgileCell__Video__Padel-Plays"
+    ]
+   },
+   "context": {
+    "handovers": 1,
+    "compactions": "unknown",
+    "tokens": "unknown"
+   },
+   "quality": {
+    "reviews": [
+     "story editor: v0.2 fixes, one-play cuts, end card line (commit 2f5872b, d72d0d1)",
+     "audience panel: v0.2 cover test and viewer round, v0.3 cover test (4 of 6 cuts passed)",
+     "creative director: notes on v0.2, v0.4, v0.5; yes on v0.6 (5b71ca2)"
+    ],
+    "caught_by_reviewer": [
+     "panel: headline above the 4:5 and square crops; six small pictures instead of one",
+     "panel: 'every new padel player' clashed with two Intermediate plays",
+     "panel: no hook on one-play covers; the six looked alike",
+     "panel: library note unreadable at feed size; empty lower half; small court",
+     "panel: lob headline 8 words against a 7-word rule",
+     "panel: 'volley' is jargon (3 of 6 viewers)",
+     "panel: no reason to watch in the first 3 s; a non-player cannot tell who is 'you'; coaching points spoken fast with no list",
+     "creative director: a headline line of one word ('ball')",
+     "creative director: unbalanced two-line wrap ('Make them lift / the ball')"
+    ]
+   },
+   "single_session_failures": [
+    "The film lead's session could not create GitHub Releases (403), so the renders stayed in one container until a media vault was made (now.md, 1 Dec 16:00 and 16:10)",
+    "Cell root files (now.md, chronicle.md, board.json) were outside the film lead's write policy; left untouched and raised to the owner (now.md, Open)"
+   ],
+   "cost": "unknown",
+   "sources": [
+    "AgileCell__Video__Padel-Plays git log 75d3935..65e47cf (17 commits with Agent: cl-1.productions.padel-plays)",
+    "git diff --shortstat c614fc9 65e47cf: 138 files, 10842 insertions",
+    "site/film/reviews/creative-director.md (at 65e47cf)",
+    "site/factory/dinis-cruz/cl-1/cl-1.productions.padel-plays/now.md (at 65e47cf)",
+    "handover: gen 1 archived 9 Dec, gen 2 started 10 Dec (Site__Agent__Productions fe06d7c, 078abea)",
+    "SovereignWebsite/Site__Agent__Productions dev, site/factory/dinis-cruz/cl-1/padel-plays/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ],
+   "notes": "Owner's approval and posting of v0.6: no record found (now.md: waiting on Dinis). Session counts and tokens are not in git."
+  },
+  {
+   "account": "cl-8 (seen from cl-1; cl-8's maestro should own this row)",
+   "deliverable": "the coach's reel: a 33.9 s coaching reel for a padel coach's site, final cut v0.11, published on the site",
+   "link": "(the coach's site)",
+   "agents": {
+    "count": 3,
+    "roles": [
+     "site keeper (gen 5 cut the source clip and published): cl-8.padel.coach-keeper",
+     "director: cl-8.padel.studio",
+     "editor: cl-8.padel.production"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "unknown",
+    "finish_utc": "2026-12-05T00:51:49Z",
+    "parallel_note": "Keeper, director and editor in separate sessions; clip passed by SG/Send transfer (docs/keeper/media.md)"
+   },
+   "volume": {
+    "commits": "unknown",
+    "files": "1 web render 2.2 MB and 1 poster on the site (commit 500773b)",
+    "pages_or_words": "final cut v0.11, 33.9 s",
+    "repositories": [
+     "SovereignWebsite/Site__Sport__Padel__the coach",
+     "SovereignWebsite/Site__Sport__Padel"
+    ]
+   },
+   "context": {
+    "handovers": "keeper gens 1 to 6 between 4 and 5 Dec (docs/keeper/now.md)",
+    "compactions": "unknown",
+    "tokens": "keeper gen 5 handed over at about 397k (docs/keeper/now.md)"
+   },
+   "quality": {
+    "reviews": [
+     "owner chose v0.11 as final and approved the 2 MB web version (docs/keeper/media.md)"
+    ],
+    "caught_by_reviewer": [
+     "keeper held an AI-animated shot of the coach until consent covers it (docs/keeper/consent.md)"
+    ]
+   },
+   "single_session_failures": [],
+   "cost": "unknown",
+   "sources": [
+    "Site__Sport__Padel__the coach 500773b",
+    "docs/keeper/media.md",
+    "docs/keeper/now.md",
+    "docs/keeper/consent.md",
+    "SovereignWebsite/Site__Agent__Productions dev, site/factory/dinis-cruz/cl-1/padel-plays/evidence/collectives-2026-12.json (as filed by the agent; merged by cl-1.maestro, not re-verified)"
+   ]
+  },
+  {
+   "account": "cl-1",
+   "deliverable": "Account A governance: joiner (JML) reviews, licences, decisions, recycles (6 to 10 Dec)",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__JML",
+   "agents": {
+    "count": "unknown",
+    "roles": [
+     "cl-1.maestro",
+     "cl-1.decisions",
+     "cl-1.jml",
+     "cl-1.licence-to-operate",
+     "cl-1.infra"
+    ],
+    "sessions": "unknown",
+    "sub_agents": "unknown",
+    "peak_parallel": "unknown"
+   },
+   "time": {
+    "start_utc": "2026-12-06",
+    "finish_utc": "ongoing",
+    "parallel_note": "joiner reviews of three new agents ran while those agents worked (10 Dec 20:20Z to 20:35Z)"
+   },
+   "volume": {
+    "commits": "see the Governance git row",
+    "files": "unknown",
+    "pages_or_words": "unknown",
+    "repositories": [
+     "SovereignWebsite/Site__Agent__JML",
+     "SovereignWebsite/Site__Licences-To-Operate",
+     "SovereignWebsite/Site__Agent__Decisions"
+    ]
+   },
+   "context": {
+    "handovers": "account A recycles with signed key hand-overs: maestro gen 1 to 2, jml 1 to 2, licence-to-operate 1 to 4, infra 1 to 2, services.conductor 1 to 2, ios.sgit 1 to 2, productions.padel-plays 1 to 2",
+    "compactions": "cl-1.maestro gen 2: at least one (its context was summarised before this file was written; get_session after_boundary set)",
+    "tokens": "cl-1.maestro gen 2: 145,291 tokens in context after compaction (get_session, 23:40Z)"
+   },
+   "quality": {
+    "reviews": [
+     "79 joiner records (jml.json) across accounts: 65 pass, 9 conditions, 3 pass after follow-up, 2 with no verdict field (Site__Agent__JML dev 483c835)",
+     "18 licence decisions recorded as issue (Site__Licences-To-Operate dev 2c11ca3)"
+    ],
+    "caught_by_reviewer": [
+     "cl-1.newsroom.crm: role file missing and setup.json times ahead of the clock (Site__Agent__JML f7d6610); fixed and passed",
+     "cl-1.send.conductor: setup.json and an unfiled start prompt (Site__Agent__JML 191314d); fixed 55370fe, bb7fb4f; pass aa2fd00",
+     "cl-1.maestro (the maker of the records): two registry entries with no stated basis and a now.md time ahead of its commit (Site__Agent__JML 443f095 R7, 191314d S5); fixed in Site__Agent__Maestro__Claude__1 45618ff and 7391567",
+     "cl-1.decisions: a commit claiming a source read at a time while saying the read was pending (11e8bc4), corrected 8935bef",
+     "Site__Agent__Conductor: the home page lacks share tags, so its page check fails for every agent there (Site__Agent__JML 191314d S6)",
+     "cl-1.newsroom.crm: a sealed vault read key committed in a public repository without its basis recorded (Site__Agent__JML 01ab283); basis recorded in Site__Agent__CRM 1b5c00c"
+    ]
+   },
+   "single_session_failures": [
+    "account A agents have had no Agent Behaviour Policy or security-accountant review since 7 Dec: the reviewers are on account C and have not answered, so no account A agent holds a licence yet (Site__Agent__Maestro outbox notes 2026-12-07 and 2026-12-10; licence-to-operate session summary)"
+   ],
+   "cost": "cl-1.maestro gen 2: cost_usd 143.11 from get_session usage, read 10 Dec 23:40Z (a usage figure, not a bill)",
+   "sources": [
+    "Site__Agent__JML dev 483c835",
+    "Site__Licences-To-Operate dev 2c11ca3",
+    "Site__Agent__Maestro__Claude__1 agent.json and now.md",
+    "get_session of cl-1.maestro, 23:40Z"
+   ]
+  }
+ ]
+}
