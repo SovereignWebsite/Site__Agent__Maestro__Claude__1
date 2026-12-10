@@ -112,6 +112,15 @@
       "home": "SovereignWebsite/Site__Agent__CRM",
       "work": "SGit-AI/SGit-AI__Website__Newsroom (and the newsletter vault)",
       "started": "2026-12-10T20:17Z"
+    },
+    {
+      "name": "cl-1.send.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+      "home": "SovereignWebsite/Site__Agent__Conductor",
+      "work": "the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API",
+      "started": "2026-12-10T20:23Z",
+      "note": "Send cell conductor; charter, backlog and the 'start the send cell' prompt for every account"
     }
   ],
   "waiting_on": [
@@ -145,7 +154,7 @@
   "recycle": {
     "mark": 700000,
     "recycle_by": 784000,
-    "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents \u267b\ufe0f at 380k; maestros \u267b\ufe0f and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
+    "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents ♻️ at 380k; maestros ♻️ and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
   },
   "updated": "2026-12-10T20:17Z",
   "known_agents": [

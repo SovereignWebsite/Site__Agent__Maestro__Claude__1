@@ -1,6 +1,6 @@
 # cl-1.maestro@dinis (gen 2): now
 
-Updated 2026-12-10T20:17Z.
+Updated 2026-12-10T20:26Z.
 
 - Gen 2 took over from gen 1 on 6 Dec; all 15 vault keys came over sealed and were verified; gen 1 is archived.
 - Dinis, 7 Dec: map first, then archive. Started cl-1.jml@dinis and cl-1.licence-to-operate@dinis (gen 1 each) as account A's counterparts of cl-3's reviewers.
@@ -23,3 +23,4 @@ Updated 2026-12-10T20:17Z.
 - 9 Dec 16:49Z: services conductor recycled to gen 2 (gen 1 archived after key swaps in 8 repositories); F-0031 claimed for account A. Started cl-1.security.semgrep (Dinis's word and pasted request); Site__Platform__Semgrep, Site__Agent__Reporter, the reports repository and F-0030 wait on Dinis's word in cl-1.infra's session.
 - 10 Dec 18:01Z, on Dinis's word: started cl-1.productions.padel-plays gen 2, which starts the Richard site agent. F-0032 (Summit Cognitive PoC) filed by the services conductor.
 - 10 Dec 20:17Z, on Dinis's word: started cl-1.newsroom.crm (newsletter CRM keeper, with writer-15). Richard site keeper started by the padel production; hand-over asked of cl-8.
+- 10 Dec 20:23Z, on Dinis's word: memo on CRM follow-ups and the SG/Send push (b763a53); no Send cell existed, so started cl-1.send.conductor@dinis (gen 1) to set up the multi-account Send cell and its start prompt. Note to every maestro and b.maestro in the outbox (Site__Agent__Maestro 38a6709).
