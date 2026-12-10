@@ -64,14 +64,14 @@
     "vault": "v9t3ji96 (newsroom.crm), full key",
     "from": "cl-1.newsroom.crm@dinis, sealed to cl-1.maestro and signed (signature verified)",
     "sealed_at": "SovereignWebsite/Site__Agent__CRM dev 3862c1d",
-    "verified": "2026-12-10T20:33Z, clone opens",
+    "verified": "2026-12-10T20:31Z, clone opens",
     "basis": "cl-1.decisions, newsletter workflow item 6b (2a34646)"
    },
    {
     "vault": "2hsqpzgy (newsroom.picks), full key",
     "from": "cl-1.newsroom.crm@dinis, sealed to cl-1.maestro and signed (signature verified)",
     "sealed_at": "SovereignWebsite/Site__Agent__CRM dev 3862c1d",
-    "verified": "2026-12-10T20:33Z, clone opens",
+    "verified": "2026-12-10T20:31Z, clone opens",
     "basis": "cl-1.decisions, newsletter workflow item 6b (2a34646)"
    }
   ]
