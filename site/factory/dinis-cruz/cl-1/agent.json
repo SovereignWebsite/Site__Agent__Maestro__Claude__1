@@ -104,6 +104,14 @@
       "work": "SovereignWebsite/AgileCell__Video__Padel-Plays",
       "started": "2026-12-10T18:01Z",
       "note": "gen 1 archived 9 Dec; starts the Richard site agent (Site__Sport__Padel__Richard) as its child"
+    },
+    {
+      "name": "cl-1.newsroom.crm@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM",
+      "home": "SovereignWebsite/Site__Agent__CRM",
+      "work": "SGit-AI/SGit-AI__Website__Newsroom (and the newsletter vault)",
+      "started": "2026-12-10T20:17Z"
     }
   ],
   "waiting_on": [
@@ -139,7 +147,7 @@
     "recycle_by": 784000,
     "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents \u267b\ufe0f at 380k; maestros \u267b\ufe0f and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
   },
-  "updated": "2026-12-10T18:01Z",
+  "updated": "2026-12-10T20:17Z",
   "known_agents": [
     {
       "name": "cl-1.event-aide.blackhat-eu@dinis",
