@@ -197,7 +197,8 @@
       "home": "SovereignWebsite/Site__Agent__Conductor (interim)",
       "work": "Site__Delivery__F-0032__Refund-Desk (to be created by cl-1.infra)",
       "started": "2026-12-10",
-      "note": "F-0032 Summit Cognitive PoC; made-up data only, no outreach"
+      "note": "F-0032 Summit Cognitive PoC; made-up data only, no outreach",
+      "basis": "started by its parent on cl-1.decisions decision a) (F-0032), which rests on Dinis's words in the decisions session at 17:54Z on 10 Dec; that they cover starting the maker is cl-1.decisions's reading (cl-1.jml R7, Site__Agent__JML 443f095)"
     }
   ]
 }
