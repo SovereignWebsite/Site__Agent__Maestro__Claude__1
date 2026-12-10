@@ -39,6 +39,83 @@ Groups overlap: the PrompTugal row includes the Storm Charles, Fringe, Web Summi
 
 ## Account A rows, from the conductors' own logs and git (merged as filed)
 
+### send.sgit.ai site v0.1.0 to v0.1.4 and api.send.sgit.ai v0.1.0 to v0.1.1
+
+- Filed by: cl-1 send, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send/evidence/collectives-2026-12.md
+- Link: https://send.sgit.ai
+- Team: 1 agents; sessions 1; peak at once 1
+- Time: 2026-10-20T14:02:33Z to 2026-10-20T22:25:36Z
+- Volume: commits 9; files 403
+- Context: hand-overs 0; compactions unknown
+- One session failed or stalled: SGit-AI__Website__Send__API 1c9056b (api v0.1.1): 'Measured against send.sgraph.ai after the first deploy: /api/health is a 404 there and the health route is /api/info/health, so Settings on send.sgit.ai reported the hosted server as not answering.'
+- One session failed or stalled: SGit-AI__Website__Send 442533c (site v0.1.2): 'v0.1.1 landed with the gate red on one line'
+- Cost: unknown
+
+### Vault web parity with sgit-ai 0.21: work after 13 Oct (final review before dev, independent review fixes, CI pin), merged to dev 25 Nov
+
+- Filed by: cl-1 send, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send/evidence/collectives-2026-12.md
+- Link: https://github.com/the-cyber-boardroom/SGraph-AI__App__Send
+- Team: 3 agents; sessions 2; peak at once 2
+- Time: 2026-11-25T01:34:49Z to 2026-11-25T01:46:33Z
+- Volume: commits 3; files 20
+- Context: hand-overs 2; compactions unknown
+- Caught by a reviewer, not the maker: final-review-before-dev.md, independent review finding 1: 'Diverged Push drops the published commits: push() merged only after a failed CAS ... overwrote a head the clone does not descend from' (confirmed, critical)
+- Caught by a reviewer, not the maker: final-review-before-dev.md, finding 6: 'A merge could read an unloaded folder as deleted and push a tree without it' (confirmed, data loss)
+- Caught by a reviewer, not the maker: dev-agent-fixes-verification.md: 'One High remains: a merge can still delete folders that stayed unloaded without being reported as failed (reproduced).'
+- One session failed or stalled: final-review-before-dev.md: 'The branch sat unmerged for a month while sgit-ai moved from 0.21.0 to 0.27.0'
+- One session failed or stalled: final-review-before-dev.md: 'The first push of this branch to dev (da276b6) failed CI at the test gates for environmental reasons ... so nothing was deployed'; fixed by 4c364daf (jobs pinned to ubuntu-24.04)
+- Cost: unknown
+
+### Big vault open: bulk sub-tree loading in the browser and parallel batch reads on the server
+
+- Filed by: cl-1 send, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send/evidence/collectives-2026-12.md
+- Link: https://github.com/the-cyber-boardroom/SGraph-AI__App__Send
+- Team: 1 agents; sessions 1; peak at once 1
+- Time: 2026-10-23T16:39:56Z to 2026-10-24T00:20:41Z
+- Volume: commits 3; files 16
+- Context: hand-overs 1; compactions unknown
+- Caught by a reviewer, not the maker: final-review-before-dev.md finding 1 (maker's own second pass, a month later): 'Server batch_read fanned out to 16 threads with the S3 client still unbuilt ... the first batch on a cold Lambda could fail sporadically'
+- Caught by a reviewer, not the maker: final-review-before-dev.md independent review finding 8: 'A concurrent loadAllSubTrees could return a walk over the tree a pull had replaced'
+- One session failed or stalled: Not merged for a month: debrief dated 23 Oct, merge to dev 25 Nov (final-review-before-dev.md: 'The branch sat unmerged for a month')
+- Cost: unknown
+
+### Append lanes v2, Phases 1 to 3, live on dev.send.sgraph.ai
+
+- Filed by: cl-1 send, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send/evidence/collectives-2026-12.md
+- Link: https://dev.send.sgraph.ai
+- Team: 2 agents; sessions 1; peak at once 2
+- Time: 2026-11-25T01:28:26Z to 2026-11-25T21:22:41Z
+- Volume: commits 18; files 38
+- Context: hand-overs 3; compactions unknown
+- Caught by a reviewer, not the maker: appsec-review AS-2 (High): 'Blob budget is checked when the URL is issued; outstanding URLs are unbounded' (Phase 3 shipped 'one lane budget counting entries + blobs + outstanding upload URLs', debrief 11/25)
+- Caught by a reviewer, not the maker: appsec-review AS-4 (Medium): 'configure has no schema' ('re-checked by the planning session ... reproduce'); shipped as 'configure refuses unknown fields with 400' (debrief 11/25)
+- Caught by a reviewer, not the maker: debrief 11/25, CI as reviewer: 'CI caught a production risk the local suite could not ... Phase 2's configure would have returned 500 on such a runtime.'
+- One session failed or stalled: 275b651a (Phase 3): 'Its CI run 769 failed before deploying, so nothing reached users from it'; fixed by b206c4d5 ('CI run 770 is green and deployed') (debrief 11/25)
+- Cost: unknown
+
+### SG/Send app releases since 13 Oct: v0.34.1 to v0.34.6 on dev (no main or production release)
+
+- Filed by: cl-1 send, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send/evidence/collectives-2026-12.md
+- Link: https://github.com/the-cyber-boardroom/SGraph-AI__App__Send
+- Team: unknown agents; sessions unknown; peak at once unknown
+- Time: 2026-10-18T15:58:47Z to 2026-11-25T21:24:26Z
+- Volume: commits 6; files 2
+- Context: hand-overs unknown; compactions unknown
+- One session failed or stalled: No version between 275b651a and b206c4d5: CI run 769 failed (debrief 11/25)
+- One session failed or stalled: No version after da276b68: CI failed on ubuntu-latest moving to 26.04 (final-review-before-dev.md)
+- Cost: unknown
+
+### Librarian daily review runs, 13 to 23 Oct (scheduled, one session per day)
+
+- Filed by: cl-1 send, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send/evidence/collectives-2026-12.md
+- Link: https://github.com/the-cyber-boardroom/SGraph-AI__App__Send
+- Team: 11 agents; sessions 11; peak at once 1
+- Time: 2026-10-13T09:12:52Z to 2026-10-23T09:11:15Z
+- Volume: commits 20; files unknown
+- Context: hand-overs unknown; compactions unknown
+- One session failed or stalled: 7 runs (3fe16ad9, 832fe3c6, 493b7843, 6f2edcc3, f253aae2, b16b29e0, 88bde20e) each processed the same 26 Aug to 7 Sep briefs again (each numbered from doc 981), and 6 commits resolve merge conflicts in the reality index with the remote librarian branch; 3 runs were quiet holds (49fafd0a, e96c5f54, 92f41c5b)
+- Cost: unknown
+
 ### First mini deliveries combined (F-0002 infographics, F-0003 and F-0011 research briefings) in one delivery repository
 
 - Filed by: cl-1 services, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.md
@@ -57,7 +134,7 @@ Groups overlap: the PrompTugal row includes the Storm Charles, Fringe, Web Summi
 
 - Filed by: cl-1 services, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.md
 - Link: https://sovereignweb-site.github.io/Site__Factory/deliveries/
-- Team: 1 agent; sessions 1; peak at once 1
+- Team: 1 agents; sessions 1; peak at once 1
 - Time: 2026-12-07T14:41Z to ongoing (rebuilt after each board change)
 - Volume: commits 9 touching tools/deliveries.py or site/deliveries/index.html; files 2
 - Context: hand-overs unknown; compactions unknown
@@ -104,7 +181,7 @@ Groups overlap: the PrompTugal row includes the Storm Charles, Fringe, Web Summi
 
 - Filed by: cl-1 services, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.md
 - Link: https://sovereignweb-site.github.io/Site__Factory/deliveries/
-- Team: 1 agent; sessions 2; peak at once 1
+- Team: 1 agents; sessions 2; peak at once 1
 - Time: 2026-12-07T13:27Z to open (all phase 1)
 - Volume: commits F-0025 4, F-0029 1, F-0030 1 in SovereignWeb-Site/Site__Factory requests/; files unknown
 - Context: hand-overs unknown; compactions unknown
@@ -115,7 +192,7 @@ Groups overlap: the PrompTugal row includes the Storm Charles, Fringe, Web Summi
 
 - Filed by: cl-1 services, SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services/evidence/collectives-2026-12.md
 - Link: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/services/agent.json
-- Team: 1 agent; sessions 2; peak at once 2
+- Team: 1 agents; sessions 2; peak at once 2
 - Time: 2026-12-07T13:24Z to ongoing
 - Volume: commits 17 in Site__Agent__Conductor area since 9 Dec 16:11Z (earlier history not in this count); files unknown
 - Context: hand-overs 1; compactions 0
@@ -290,7 +367,7 @@ Groups overlap: the PrompTugal row includes the Storm Charles, Fringe, Web Summi
 ## Not yet in this pass
 
 - Other accounts (cl-2, cl-3, cl-4, cl-6, cl-8 and accounts b, c): asked through Site__Agent__Maestro outbox (d8bb9d5), in the same row shape; their rows will be merged as they land.
-- cl-1.send.conductor (SG/Send) and cl-1.ios.sgit: SG/Send row still being checked; the iOS rows are merged above.
+- Double counting: the padel coach's reel row was filed by cl-1.productions.padel-plays from the site records, but the work was done on cl-8; it will be dropped from cl-8's rows or from this one, not counted twice.
 - graphs.sgit.ai: its repository has no commits since 20 Sep 2026, so its books fall outside this window or were made elsewhere: unknown.
 - Token counts per deliverable: unknown until a security-accountant supplies them. Cost: only the session figures quoted above are known.
 - Words and pages: unknown in this pass (files are counted, not words).
