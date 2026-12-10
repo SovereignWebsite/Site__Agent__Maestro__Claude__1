@@ -120,7 +120,8 @@
       "home": "SovereignWebsite/Site__Agent__Conductor",
       "work": "the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API",
       "started": "2026-12-10T20:23Z",
-      "note": "Send cell conductor; charter, backlog and the 'start the send cell' prompt for every account"
+      "note": "Send cell conductor; charter, backlog and the 'start the send cell' prompt for every account",
+      "basis": "Dinis's words in the cl-1.maestro session at 20:22Z on 10 Dec: 'So can you set up the agentic team here? ... I should be able to go to another account and just say, hey, can you start the send cell?' (memo b763a53)"
     }
   ],
   "waiting_on": [
