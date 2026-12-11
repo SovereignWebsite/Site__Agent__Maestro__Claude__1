@@ -122,6 +122,16 @@
       "started": "2026-12-10T20:23Z",
       "note": "Send cell conductor; charter, backlog and the 'start the send cell' prompt for every account",
       "basis": "Dinis's words in the cl-1.maestro session at 20:22Z on 10 Dec: 'So can you set up the agentic team here? ... I should be able to go to another account and just say, hey, can you start the send cell?' (memo b763a53)"
+    },
+    {
+      "name": "cl-1.gcp@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+      "home": "SovereignWebsite/Site__Agent__GCP (cl-1/gcp/)",
+      "work": "Google Cloud guidance for account A cells (OAuth clients, domains, sign-in verification)",
+      "started": "2026-12-11T13:01Z",
+      "basis": "Dinis in the cl-1.maestro session, 11 Dec: 'Do we have a GCP agent here? Or if not, can you start one?'",
+      "note": "twin of cl-2.gcp@dinis (account B, gen 1 archived 8 Dec)"
     }
   ],
   "waiting_on": [
