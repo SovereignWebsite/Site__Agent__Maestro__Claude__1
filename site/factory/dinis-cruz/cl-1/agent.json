@@ -188,7 +188,8 @@
       "home": "PrompTugal/PrompTugal__Agent__Editor (cl-1/promptugal-editor/)",
       "work": "PrompTugal.news editorial desk for Dinis: read view and signed decision lane; cl-6.editor stays publisher",
       "started": "2026-12-11T22:01Z",
-      "basis": "Dinis in the cl-1.maestro session ~22:00Z 11 Dec: 'Have we started the prompt to go editor here on this account?', answering the plan from his request in writer-15's session ~21:10Z"
+      "basis": "Dinis's request typed in writer-15's session 11 Dec 21:10:56Z (event 5a1e238b), relayed by writer-15; his word in the cl-1.maestro session 22:00:47Z (event a93de7f8): 'Have we started the prompt to go editor here on this account?', a question that cl-1.maestro took as yes",
+      "home_note": "home chosen by cl-1.maestro beside cl-6.editor's area; cl-6.maestro told and its consent asked (Site__Agent__Maestro outbox d14e4ba); move on a mover review if cl-6 or Dinis prefers another home"
     }
   ],
   "waiting_on": [
