@@ -198,7 +198,7 @@
       "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-journalist/)",
       "work": "synthetic client for the SGit iOS cell (persona: journalist sending large interview videos on bad mobile data); reports to cl-1.ios.sgit",
       "started": "2026-12-11T22:34Z",
-      "basis": "Dinis typed in cl-1.ios.sgit's session ~22:20Z 11 Dec: 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients"
+      "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients"
     },
     {
       "name": "cl-1.ios.client.small-business@dinis",
@@ -207,7 +207,7 @@
       "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-small-business/)",
       "work": "synthetic client for the SGit iOS cell (persona: small-business owner sharing contracts and photos); reports to cl-1.ios.sgit",
       "started": "2026-12-11T22:34Z",
-      "basis": "Dinis typed in cl-1.ios.sgit's session ~22:20Z 11 Dec: 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients"
+      "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients"
     },
     {
       "name": "cl-1.ios.client.family@dinis",
@@ -216,7 +216,7 @@
       "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-family/)",
       "work": "synthetic client for the SGit iOS cell (persona: privacy-minded family member sending home videos); reports to cl-1.ios.sgit",
       "started": "2026-12-11T22:34Z",
-      "basis": "Dinis typed in cl-1.ios.sgit's session ~22:20Z 11 Dec: 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients"
+      "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients"
     }
   ],
   "waiting_on": [
