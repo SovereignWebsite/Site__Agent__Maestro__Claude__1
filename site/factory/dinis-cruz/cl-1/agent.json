@@ -189,7 +189,7 @@
       "work": "PrompTugal.news editorial desk for Dinis: read view and signed decision lane; cl-6.editor stays publisher",
       "started": "2026-12-11T22:01Z",
       "basis": "Dinis's request typed in writer-15's session 11 Dec 21:10:56Z (event 5a1e238b), relayed by writer-15; his word in the cl-1.maestro session 22:00:47Z (event a93de7f8): 'Have we started the prompt to go editor here on this account?', a question that cl-1.maestro took as yes",
-      "home_note": "beside cl-6.editor's area in PrompTugal/PrompTugal__Agent__Editor: confirmed by Dinis in the cl-1.maestro session ~23:10Z 11 Dec ('the prompt2gal editor is beside the CL6 editor. It's different'); cl-6.maestro told (outbox d14e4ba). Compact hook: with cl-6."
+      "home_note": "beside cl-6.editor's area in PrompTugal/PrompTugal__Agent__Editor: confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('the prompt2gal editor is beside the CL6 editor. It's different'); cl-6.maestro told (outbox d14e4ba). Compact hook: with cl-6."
     },
     {
       "name": "cl-1.ios.client.journalist@dinis",
@@ -199,7 +199,7 @@
       "work": "synthetic client for the SGit iOS cell (persona: journalist sending large interview videos on bad mobile data); reports to cl-1.ios.sgit",
       "started": "2026-12-11T22:34Z",
       "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
-      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session ~23:10Z 11 Dec ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
+      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
     },
     {
       "name": "cl-1.ios.client.small-business@dinis",
@@ -209,7 +209,7 @@
       "work": "synthetic client for the SGit iOS cell (persona: small-business owner sharing contracts and photos); reports to cl-1.ios.sgit",
       "started": "2026-12-11T22:34Z",
       "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
-      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session ~23:10Z 11 Dec ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
+      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
     },
     {
       "name": "cl-1.ios.client.family@dinis",
@@ -219,7 +219,7 @@
       "work": "synthetic client for the SGit iOS cell (persona: privacy-minded family member sending home videos); reports to cl-1.ios.sgit",
       "started": "2026-12-11T22:34Z",
       "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
-      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session ~23:10Z 11 Dec ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
+      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
     },
     {
       "name": "cl-1.ios.ux-research@dinis",
@@ -228,7 +228,7 @@
       "home": "SovereignWebsite/Site__Agent__UX (cl-1/ios-ux-research/)",
       "work": "UX researcher, SGit iOS cell (file-sharing UI flows and information architecture); reports to cl-1.ios.sgit",
       "started": "2026-12-11T23:12Z",
-      "basis": "Dinis in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be) 'Yes bring them in , each in its own session', and in the cl-1.maestro session ~23:10Z 'Yes, start researcher UX' (first start refused by the permission check at 22:34Z)"
+      "basis": "Dinis in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be) 'Yes bring them in , each in its own session', and in the cl-1.maestro session 23:12:04Z (event 8f5d2474) 'Yes, start researcher UX' (first start refused by the permission check at 22:34Z)"
     }
   ],
   "waiting_on": [
