@@ -151,6 +151,15 @@
       "work": "keeper of gmail, calendar, chat, drive, contacts and appdata .google.tool.sovereignweb.site (Site__Tool__Google__*; Contacts and AppData repositories and DNS to be created by cl-1.infra)",
       "started": "2026-12-11T14:22Z",
       "basis": "Dinis in the cl-1.maestro session ~14:22Z 11 Dec: 'yes start the google conductor and tools agents' (plan from his words in cl-1.gcp's session ~13:08Z, ~13:19Z, ~14:05Z)"
+    },
+    {
+      "name": "cl-1.google.dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPsZrxKuvhqhMJP5po",
+      "home": "SovereignWebsite/Site__Agent__Dev (cl-1/google-dev/)",
+      "work": "Google platform cell developer: Google APIs, in the /api/latest and /api/vX/vX.Y/vX.Y.Z layout",
+      "started": "2026-12-11T14:29Z",
+      "basis": "Dinis in the cl-1.maestro session ~14:29Z 11 Dec: 'yes we also need to a dedicated dev agent to that cell (focused on google and its APIs)'"
     }
   ],
   "waiting_on": [
