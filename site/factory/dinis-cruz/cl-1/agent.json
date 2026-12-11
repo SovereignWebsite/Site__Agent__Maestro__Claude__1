@@ -170,7 +170,7 @@
       "home": "SovereignWebsite/Site__Agent__Conductor (interim, cl-1/devrel/); Site__Agent__DevRel requested from cl-1.infra",
       "work": "developer relations and community: every public repository well maintained, documented and easy to use",
       "started": "2026-12-11T18:04Z",
-      "basis": "Dinis in the cl-1.maestro session 11 Dec: ~14:34Z (the role), ~16:10Z 'Yes go with DevRel', 18:04Z 'do we have the DevRel agent here so I can have a conversation with it?'"
+      "basis": "Dinis in the cl-1.maestro session 11 Dec: 14:34:25Z (event 26e5cad9, the role), 16:13:05Z (event 7f1dd40a, 'Yes go with DevRel'), 18:04:19Z (event 26a0ba85, 'do we have the DevRel agent here so I can have a conversation with it?')"
     }
   ],
   "waiting_on": [
