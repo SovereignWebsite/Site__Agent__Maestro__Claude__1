@@ -130,7 +130,7 @@
       "home": "SovereignWebsite/Site__Agent__GCP (cl-1/gcp/)",
       "work": "Google Cloud guidance for account A cells (OAuth clients, domains, sign-in verification)",
       "started": "2026-12-11T13:01Z",
-      "basis": "Dinis in the cl-1.maestro session, 11 Dec: 'Do we have a GCP agent here? Or if not, can you start one?'",
+      "basis": "Dinis in the cl-1.maestro session, 11 Dec 13:01Z: 'Do we have a GCP agent here? Or if not, can you start one?' (the start prompt said 'morning'; corrected per cl-1.jml P7, Site__Agent__JML ff8700e)",
       "note": "twin of cl-2.gcp@dinis (account B, gen 1 archived 8 Dec)"
     }
   ],
