@@ -133,6 +133,24 @@
       "started": "2026-12-11T13:01Z",
       "basis": "Dinis in the cl-1.maestro session, 11 Dec 13:01Z: 'Do we have a GCP agent here? Or if not, can you start one?' (the start prompt said 'morning'; corrected per cl-1.jml P7, Site__Agent__JML ff8700e)",
       "note": "twin of cl-2.gcp@dinis (account B, gen 1 archived 8 Dec)"
+    },
+    {
+      "name": "cl-1.google.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
+      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/google/)",
+      "work": "Google platform cell: map and clean up Google services; no-backend Google sign-up PoC (cell repository AgileCell__Platform__Google to be created by cl-1.infra)",
+      "started": "2026-12-11T14:22Z",
+      "basis": "Dinis in the cl-1.maestro session ~14:22Z 11 Dec: 'yes start the google conductor and tools agents' (plan from his words in cl-1.gcp's session ~13:08Z, ~13:19Z, ~14:05Z)"
+    },
+    {
+      "name": "cl-1.google.tools@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
+      "home": "SovereignWebsite/Site__Agent__Sites (cl-1/google-tools/)",
+      "work": "keeper of gmail, calendar, chat, drive, contacts and appdata .google.tool.sovereignweb.site (Site__Tool__Google__*; Contacts and AppData repositories and DNS to be created by cl-1.infra)",
+      "started": "2026-12-11T14:22Z",
+      "basis": "Dinis in the cl-1.maestro session ~14:22Z 11 Dec: 'yes start the google conductor and tools agents' (plan from his words in cl-1.gcp's session ~13:08Z, ~13:19Z, ~14:05Z)"
     }
   ],
   "waiting_on": [

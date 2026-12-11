@@ -1,6 +1,6 @@
 # cl-1.maestro@dinis (gen 2): now
 
-Updated 2026-12-11T14:20Z.
+Updated 2026-12-11T14:22Z.
 
 - Gen 2 took over from gen 1 on 6 Dec; all 15 vault keys came over sealed and were verified; gen 1 is archived.
 - Dinis, 7 Dec: map first, then archive. Started cl-1.jml@dinis and cl-1.licence-to-operate@dinis (gen 1 each) as account A's counterparts of cl-3's reviewers.
@@ -28,3 +28,4 @@ Updated 2026-12-11T14:20Z.
 - 10 Dec 23:43Z, on Dinis's request: collectives evidence first pass at evidence/collectives-2026-12.md and .json (30f1829), sent to writer-15; request to every maestro in Site__Agent__Maestro outbox (d8bb9d5); account A conductors' rows merged (services, design, padel-plays, ios.sgit); send.conductor's row pending.
 - 11 Dec 13:01Z, on Dinis's word: started cl-1.gcp@dinis (gen 1), home Site__Agent__GCP; account A had no GCP agent (the only one, cl-2.gcp, archived 8 Dec).
 - 11 Dec 14:20Z: cl-1.jml recycled to gen 3 for the review-cost trial (Dinis's item 11 answers: yes to a, b, d; c test first; Site__Agent__Licence-to-Operate 41549c7). Gen 2 handed its key over (Site__Agent__JML 911b1f8, key now names gen 3's session), nothing unpushed, archived; gen 2 cost_usd 55.79 at 462k tokens (get_session).
+- 11 Dec 14:22Z, on Dinis's word: started cl-1.google.conductor (Google platform cell) and cl-1.google.tools (keeper of the Google tool sites). Waiting on Dinis's word in cl-1.infra's session: AgileCell__Platform__Google, Site__Tool__Google__Contacts and __AppData, DNS for contacts and appdata.
