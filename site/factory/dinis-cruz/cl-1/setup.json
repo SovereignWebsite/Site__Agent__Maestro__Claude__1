@@ -54,7 +54,7 @@
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro (itself)",
   "autocompact": "enabled by the platform (threshold 784k); recycle happens well before it",
-  "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents \u267b\ufe0f at 380k; maestros \u267b\ufe0f and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
+  "note": "Site__Agent__Maestro CLAUDE.md e2afb83 (Dinis, 11 Dec 10:44 UTC): agents recycle at 600k, not before, with the SessionStart compact hook in every home; maestros keep 700k (successor before the 784k autocompact). Agents Dinis works with directly let compaction happen (8 Dec). Was 380k (7 Dec)."
  },
  "vault_keys": {
   "held": 18,
