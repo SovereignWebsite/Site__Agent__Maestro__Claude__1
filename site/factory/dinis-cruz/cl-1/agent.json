@@ -86,8 +86,10 @@
       "name": "cl-1.reporter.blackhat-eu@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs",
-      "home": "SovereignWebsite/Site__Agent__Reporter (to be created by cl-1.infra)",
-      "started": "2026-12-09T16:28Z"
+      "home": "SovereignWebsite/Site__Agent__Reporter (cl-1/; key 2c78ae1, area 8611617)",
+      "started": "2026-12-09T16:28Z",
+      "work": "SovereignWebsite/Site__Reports__BlackHat-EU-2026",
+      "basis": "Dinis in the cl-1.maestro session 9 Dec 16:27:07Z (event 841c2463): 'Yes start the designer' with b.maestro's pasted request naming the reporter"
     },
     {
       "name": "cl-1.security.semgrep@dinis",
@@ -141,7 +143,7 @@
       "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/google/)",
       "work": "Google platform cell: map and clean up Google services; no-backend Google sign-up PoC (cell repository AgileCell__Platform__Google to be created by cl-1.infra)",
       "started": "2026-12-11T14:22Z",
-      "basis": "Dinis in the cl-1.maestro session ~14:22Z 11 Dec: 'yes start the google conductor and tools agents' (plan from his words in cl-1.gcp's session ~13:08Z, ~13:19Z, ~14:05Z)"
+      "basis": "Dinis in the cl-1.maestro session 11 Dec 14:22:00Z (event ce8ecce9): 'yes start the google conductor and tools agents'; plan from his words in cl-1.gcp's session 13:07:22Z (event f209b02b) and 14:17:01Z (appdata, event a82c6dce)"
     },
     {
       "name": "cl-1.google.tools@dinis",
@@ -150,7 +152,7 @@
       "home": "SovereignWebsite/Site__Agent__Sites (cl-1/google-tools/)",
       "work": "keeper of gmail, calendar, chat, drive, contacts and appdata .google.tool.sovereignweb.site (Site__Tool__Google__*; Contacts and AppData repositories and DNS to be created by cl-1.infra)",
       "started": "2026-12-11T14:22Z",
-      "basis": "Dinis in the cl-1.maestro session ~14:22Z 11 Dec: 'yes start the google conductor and tools agents' (plan from his words in cl-1.gcp's session ~13:08Z, ~13:19Z, ~14:05Z)"
+      "basis": "Dinis in the cl-1.maestro session 11 Dec 14:22:00Z (event ce8ecce9): 'yes start the google conductor and tools agents'; plan from his words in cl-1.gcp's session 13:07:22Z (event f209b02b) and 14:17:01Z (appdata, event a82c6dce). Earlier keepers told: Site__Agent__Maestro outbox b7cecf5"
     },
     {
       "name": "cl-1.google.dev@dinis",
