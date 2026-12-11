@@ -12,12 +12,12 @@
   "children": [
     {
       "name": "cl-1.jml@dinis",
-      "generation": 6,
-      "session": "https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr",
+      "generation": 7,
+      "session": "https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN",
       "home": "SovereignWebsite/Site__Agent__JML",
       "area": "site/factory/dinis-cruz/cl-1/",
-      "started": "2026-12-11T21:17Z",
-      "note": "gen 5 recycled at 200k (8.31 USD); archive after key hand-over; trial option 1 continues"
+      "started": "2026-12-11T22:46Z",
+      "note": "gen 6 recycled at 216k (8.22 USD); archive after key hand-over; trial option 1 continues"
     },
     {
       "name": "cl-1.licence-to-operate@dinis",
