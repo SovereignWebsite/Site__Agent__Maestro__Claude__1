@@ -167,10 +167,19 @@
       "name": "cl-1.devrel@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_018yvwtNfHttat7nehVHyve6",
-      "home": "SovereignWebsite/Site__Agent__Conductor (interim, cl-1/devrel/); Site__Agent__DevRel requested from cl-1.infra",
+      "home": "SovereignWebsite/Site__Agent__DevRel (dev 1c58713; moving from interim Site__Agent__Conductor cl-1/devrel/)",
       "work": "developer relations and community: every public repository well maintained, documented and easy to use",
       "started": "2026-12-11T18:04Z",
       "basis": "Dinis in the cl-1.maestro session 11 Dec: 14:34:25Z (event 26e5cad9, the role), 16:13:05Z (event 7f1dd40a, 'Yes go with DevRel'), 18:04:19Z (event 26a0ba85, 'do we have the DevRel agent here so I can have a conversation with it?')"
+    },
+    {
+      "name": "cl-1.appsec.threat-modeling@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPKp9kGPvw3W6SHJ2t",
+      "home": "SovereignWebsite/Site__Agent__AppSec-Threat-Modeling (cl-1/appsec-threat-modeling/)",
+      "work": "threat models checked against code; first subjects likely the Google cell and the health check",
+      "started": "2026-12-11T21:10Z",
+      "basis": "Dinis in the cl-1.maestro session 11 Dec 14:34:25Z (event 26e5cad9): 'can you ask for the start (or creation) of the Site__Agent__AppSec__Threat-Modeling agent'; home created on his 'Yes create those repos' in cl-1.infra's session (IaC 7903fcc)"
     }
   ],
   "waiting_on": [
