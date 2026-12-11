@@ -20,10 +20,14 @@ Captured by cl-1.maestro@dinis (gen 2) from Dinis Cruz's voice note in its sessi
 ## Points to settle before real data
 
 - Health data is special-category personal data. Until Dinis says otherwise: synthetic answers only (the summit accounts can act as synthetic users), no real patient data, and a plain notice on the site that it is a template and not medical advice.
-- OAuth scopes: drive.appdata and a Sheets scope will trigger Google's verification for an External client; cl-1.gcp to advise.
+- OAuth scopes (corrected after cl-1.google.conductor's note): per cl-1.gcp's assessment (Site__Agent__GCP 2508dfd), drive.appdata and drive.file are non-sensitive; only the broad spreadsheets scope is sensitive. Whether the already verified app needs re-verification is unchecked (cell backlog G4); cl-1.gcp to advise.
 - Tokens in browser memory only; no analytics or third-party scripts.
 
 ## Proposed owner and repository (for Dinis to confirm)
 
 - Owner: cl-1.google.conductor's cell, as its first product; built by cl-1.google.dev, site kept by cl-1.google.tools, reviewed by cl-1.security.semgrep (security case study) and later cl-1.appsec.threat-modeling.
 - Repository: one new public repository holding the site, its tests and its versioned client code, created by cl-1.infra on Dinis's word. Name to be chosen by Dinis.
+
+## Status
+
+- 11 Dec: added to the Google platform cell as product line P1 (backlog G21), draft plan in AgileCell__Platform__Google dev 1d869dc, docs/product-health-check.md (steps P1.1 repository to P1.6 demo). Open for Dinis: repository name; its own OAuth client or the PoC's (cell rule: one client per origin); if and when real data.
