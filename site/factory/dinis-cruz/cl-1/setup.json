@@ -57,7 +57,7 @@
   "note": "Site__Agent__Maestro CLAUDE.md e2afb83 (Dinis, 11 Dec 10:44 UTC): agents recycle at 600k, not before, with the SessionStart compact hook in every home; maestros keep 700k (successor before the 784k autocompact). Agents Dinis works with directly let compaction happen (8 Dec). Was 380k (7 Dec)."
  },
  "vault_keys": {
-  "held": 18,
+  "held": 19,
   "where": "session-local, 0600, never committed; sealed hand-over from gen 1 verified 6 Dec",
   "added": [
    {
@@ -73,6 +73,13 @@
     "sealed_at": "SovereignWebsite/Site__Agent__CRM dev 3862c1d",
     "verified": "2026-12-10T20:31Z, clone opens",
     "basis": "cl-1.decisions, newsletter workflow item 6b (2a34646)"
+   },
+   {
+    "vault": "F-0035 opinion vault (unsigned opinionated view, section 13), vault and read keys",
+    "from": "cl-1.services.industry-review@dinis, sealed to cl-1.maestro and signed (signature verified)",
+    "sealed_at": "SovereignWebsite/Site__Agent__Conductor dev 0cd9bed",
+    "verified": "2026-12-11T16:48Z, clone opens",
+    "basis": "cl-1.decisions decision a) (Site__Agent__Decisions ae69f9a)"
    }
   ]
  },
