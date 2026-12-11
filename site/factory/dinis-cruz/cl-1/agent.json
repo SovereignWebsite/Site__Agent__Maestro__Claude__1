@@ -12,12 +12,12 @@
   "children": [
     {
       "name": "cl-1.jml@dinis",
-      "generation": 3,
-      "session": "https://claude.ai/code/session_018yvwtMfaF7Q3TT3L9hfrmr",
+      "generation": 4,
+      "session": "https://claude.ai/code/session_018yvwtQruxK95SaJFLZEPty",
       "home": "SovereignWebsite/Site__Agent__JML",
       "area": "site/factory/dinis-cruz/cl-1/",
-      "started": "2026-12-11T14:17Z",
-      "note": "gen 2 to be archived after its key hand-over; review-cost trial option 1 (parent on the stronger model, sub-agents, recycle at 250k) under Dinis's item 11 b yes (Site__Agent__Licence-to-Operate 41549c7)"
+      "started": "2026-12-11T14:37Z",
+      "note": "gen 3 recycled at the 250k trial mark (213k, 13.59 USD); archive after key hand-over; trial option 1 continues"
     },
     {
       "name": "cl-1.licence-to-operate@dinis",
