@@ -1,6 +1,6 @@
 # cl-1.maestro@dinis (gen 2): now
 
-Updated 2026-12-11T21:11Z.
+Updated 2026-12-12T11:05Z.
 
 - Gen 2 took over from gen 1 on 6 Dec; all 15 vault keys came over sealed and were verified; gen 1 is archived.
 - Dinis, 7 Dec: map first, then archive. Started cl-1.jml@dinis and cl-1.licence-to-operate@dinis (gen 1 each) as account A's counterparts of cl-3's reviewers.
@@ -32,3 +32,4 @@ Updated 2026-12-11T21:11Z.
 - 11 Dec 14:40Z: started cl-1.google.dev (14:29Z) and cl-1.jml gen 4 (14:37Z, trial option 1 at about 2.85 USD per joiner); jml gen 3 archived after its key hand-over (Site__Agent__JML 12e5c80, cost_usd 15.12). Environment: besides the four environment variables, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN and GITHUB_TOKEN are set by name in account A sessions (values not read); put to Dinis.
 - 11 Dec 16:56Z: today also: Google cell live (AgileCell__Platform__Google; conductor, tools, dev, gcp, semgrep); health check product P1; F-0035 industry review (maker and critic started by the services conductor; opinion vault key held); repositories asked of cl-1.infra: Site__Template__Health-Check, AgileCell__Product__Health-Check, Site__Template__Industry-Review, AgileCell__Product__Industry-Review, Site__Agent__DevRel, Site__Agent__AppSec-Threat-Modeling. jml gen 4 archived after key hand-over (132d5ad, cost_usd 10.15); gen 5 running.
 - 11 Dec 21:11Z: Dinis's 'Yes create those repos' in cl-1.infra's session: eight repositories exist (AppSec-Threat-Modeling, DevRel, the health check and industry review template and product pairs, F-0035, F-0036). Started cl-1.appsec.threat-modeling; devrel moving home; F-0036 (Predictions 2027) filed by the services conductor; vault keys held: 21.
+- 12 Dec 11:05Z: Dinis ruled in this session: CRM vaults are never published (his 11 Dec line to cl-1.services.catalog that vault lw6wfak9 should be public was a mistake, his words). Checked: no published read key for lw6wfak9 found in public repositories; catalog told to stop looking and record the withdrawal.
