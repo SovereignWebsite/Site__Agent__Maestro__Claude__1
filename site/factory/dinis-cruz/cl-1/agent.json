@@ -38,12 +38,13 @@
     },
     {
       "name": "cl-1.services.conductor@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+      "generation": 3,
+      "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
       "home": "SovereignWebsite/Site__Agent__Conductor",
       "area": "site/factory/dinis-cruz/cl-1/services/",
-      "started": "2026-12-09T16:45Z",
-      "previous": "gen 1 archived 9 Dec after swapping its key in 8 repositories"
+      "started": "2026-12-12T04:00Z",
+      "previous": "gen 1 archived 9 Dec after swapping its key in 8 repositories",
+      "note": "gen 2 recycled at 602k on Dinis's request in its session (03:59:53Z, event e314e04b); archive after key hand-over"
     },
     {
       "name": "cl-1.ios.sgit@dinis",
