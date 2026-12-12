@@ -1,342 +1,344 @@
 {
-  "name": "cl-1.maestro@dinis",
-  "generation": 2,
-  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
-  "role": "maestro for Claude account A (cl-1)",
-  "key": {
-    "file": "site/keys/cl-1.maestro.json",
-    "fingerprint": "sha256:1f20cd34302e8a74",
-    "signing_fingerprint": "sha256:8809a187b8d55205"
+ "name": "cl-1.maestro@dinis",
+ "generation": 2,
+ "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+ "role": "maestro for Claude account A (cl-1)",
+ "key": {
+  "file": "site/keys/cl-1.maestro.json",
+  "fingerprint": "sha256:1f20cd34302e8a74",
+  "signing_fingerprint": "sha256:8809a187b8d55205"
+ },
+ "state": "working: mapping the services factory and observability by delivery; then archiving on account A",
+ "children": [
+  {
+   "name": "cl-1.jml@dinis",
+   "generation": 7,
+   "session": "https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN",
+   "home": "SovereignWebsite/Site__Agent__JML",
+   "area": "site/factory/dinis-cruz/cl-1/",
+   "started": "2026-12-11T22:46Z",
+   "note": "gen 6 recycled at 216k (8.22 USD); archive after key hand-over; trial option 1 continues"
   },
-  "state": "working: mapping the services factory and observability by delivery; then archiving on account A",
-  "children": [
-    {
-      "name": "cl-1.jml@dinis",
-      "generation": 7,
-      "session": "https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN",
-      "home": "SovereignWebsite/Site__Agent__JML",
-      "area": "site/factory/dinis-cruz/cl-1/",
-      "started": "2026-12-11T22:46Z",
-      "note": "gen 6 recycled at 216k (8.22 USD); archive after key hand-over; trial option 1 continues"
-    },
-    {
-      "name": "cl-1.licence-to-operate@dinis",
-      "generation": 4,
-      "session": "https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6",
-      "home": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-      "area": "site/factory/dinis-cruz/cl-1/licence-to-operate/",
-      "started": "2026-12-09T16:52Z",
-      "previous": "gen 3 archived 9 Dec after signing gen 4's key (b0d23b2, 6be43ba)"
-    },
-    {
-      "name": "cl-1.infra@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K",
-      "home": "SovereignWebsite/Site__Agent__Infra",
-      "area": "site/factory/dinis-cruz/cl-1/",
-      "started": "2026-12-08T11:07Z"
-    },
-    {
-      "name": "cl-1.services.conductor@dinis",
-      "generation": 3,
-      "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
-      "home": "SovereignWebsite/Site__Agent__Conductor",
-      "area": "site/factory/dinis-cruz/cl-1/services/",
-      "started": "2026-12-12T04:00Z",
-      "previous": "gen 1 archived 9 Dec after swapping its key in 8 repositories",
-      "note": "gen 2 recycled at 602k on Dinis's request in its session (03:59:53Z, event e314e04b); archive after key hand-over"
-    },
-    {
-      "name": "cl-1.ios.sgit@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
-      "home": "SovereignWebsite/Site__Agent__Dev-iOS",
-      "started": "2026-12-07T14:50Z",
-      "recycle": "never: Dinis, 8 Dec, in its session: don't recycle or archive this session; it relies on compaction (state in cell/ on work/sgit-ios-cell, 424c659)",
-      "area": "site/factory/dinis-cruz/cl-1/ios-sgit/",
-      "key": "7fc7fe7"
-    },
-    {
-      "name": "cl-1.decisions@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
-      "home": "SovereignWebsite/Site__Agent__Decisions",
-      "area": "site/factory/dinis-cruz/cl-1/",
-      "started": "2026-12-08T18:23Z"
-    },
-    {
-      "name": "cl-1.ios.crm@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtQBEF4tvf3EULWrZhc",
-      "home": "SovereignWebsite/Site__Agent__Dev-iOS",
-      "area": "site/factory/dinis-cruz/cl-1/ios-crm/",
-      "cell": "AgileCell__App__SGit-iOS (lead cl-1.ios.sgit)",
-      "started": "2026-12-09T09:38Z",
-      "renamed": "from cl-1.crm.ios by Dinis, 9 Dec ~09:52 UTC (key 044ecd0)"
-    },
-    {
-      "name": "cl-1.design@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtQYcry6HugnkXPUoMn",
-      "home": "SovereignWebsite/Site__Agent__Design",
-      "area": "site/factory/dinis-cruz/cl-1/design/",
-      "started": "2026-12-09T16:28Z",
-      "key": "8ab8b49"
-    },
-    {
-      "name": "cl-1.reporter.blackhat-eu@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs",
-      "home": "SovereignWebsite/Site__Agent__Reporter (cl-1/; key 2c78ae1, area 8611617)",
-      "started": "2026-12-09T16:28Z",
-      "work": "SovereignWebsite/Site__Reports__BlackHat-EU-2026",
-      "basis": "Dinis in the cl-1.maestro session 9 Dec 16:27:07Z (event 841c2463): 'Yes start the designer' with b.maestro's pasted request naming the reporter"
-    },
-    {
-      "name": "cl-1.security.semgrep@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
-      "home": "SovereignWebsite/Site__Agent__Security",
-      "work": "SovereignWebsite/Site__Platform__Semgrep (to be created by cl-1.infra)",
-      "started": "2026-12-09T16:49Z"
-    },
-    {
-      "name": "cl-1.productions.padel-plays@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr",
-      "home": "SovereignWebsite/Site__Agent__Productions",
-      "work": "SovereignWebsite/AgileCell__Video__Padel-Plays",
-      "started": "2026-12-10T18:01Z",
-      "note": "gen 1 archived 9 Dec; starts the Richard site agent (Site__Sport__Padel__Richard) as its child"
-    },
-    {
-      "name": "cl-1.newsroom.crm@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM",
-      "home": "SovereignWebsite/Site__Agent__CRM",
-      "work": "SGit-AI/SGit-AI__Website__Newsroom (and the newsletter vault)",
-      "started": "2026-12-10T20:17Z"
-    },
-    {
-      "name": "cl-1.send.conductor@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
-      "home": "SovereignWebsite/Site__Agent__Conductor",
-      "work": "the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API",
-      "started": "2026-12-10T20:23Z",
-      "note": "Send cell conductor; charter, backlog and the 'start the send cell' prompt for every account",
-      "basis": "Dinis's words in the cl-1.maestro session at 20:22Z on 10 Dec: 'So can you set up the agentic team here? ... I should be able to go to another account and just say, hey, can you start the send cell?' (memo b763a53)"
-    },
-    {
-      "name": "cl-1.gcp@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
-      "home": "SovereignWebsite/Site__Agent__GCP (cl-1/gcp/)",
-      "work": "Google Cloud guidance for account A cells (OAuth clients, domains, sign-in verification)",
-      "started": "2026-12-11T13:01Z",
-      "basis": "Dinis in the cl-1.maestro session, 11 Dec 13:01Z: 'Do we have a GCP agent here? Or if not, can you start one?' (the start prompt said 'morning'; corrected per cl-1.jml P7, Site__Agent__JML ff8700e)",
-      "note": "twin of cl-2.gcp@dinis (account B, gen 1 archived 8 Dec)"
-    },
-    {
-      "name": "cl-1.google.conductor@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
-      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/google/)",
-      "work": "Google platform cell: map and clean up Google services; no-backend Google sign-up PoC (cell repository AgileCell__Platform__Google to be created by cl-1.infra)",
-      "started": "2026-12-11T14:22Z",
-      "basis": "Dinis in the cl-1.maestro session 11 Dec 14:22:00Z (event ce8ecce9): 'yes start the google conductor and tools agents'; plan from his words in cl-1.gcp's session 13:07:22Z (event f209b02b) and 14:17:01Z (appdata, event a82c6dce)"
-    },
-    {
-      "name": "cl-1.google.tools@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
-      "home": "SovereignWebsite/Site__Agent__Sites (cl-1/google-tools/)",
-      "work": "keeper of gmail, calendar, chat, drive, contacts and appdata .google.tool.sovereignweb.site (Site__Tool__Google__*; Contacts and AppData repositories and DNS to be created by cl-1.infra)",
-      "started": "2026-12-11T14:22Z",
-      "basis": "Dinis in the cl-1.maestro session 11 Dec 14:22:00Z (event ce8ecce9): 'yes start the google conductor and tools agents'; plan from his words in cl-1.gcp's session 13:07:22Z (event f209b02b) and 14:17:01Z (appdata, event a82c6dce). Earlier keepers told: Site__Agent__Maestro outbox b7cecf5"
-    },
-    {
-      "name": "cl-1.google.dev@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtPsZrxKuvhqhMJP5po",
-      "home": "SovereignWebsite/Site__Agent__Dev (cl-1/google-dev/)",
-      "work": "Google platform cell developer: Google APIs, in the /api/latest and /api/vX/vX.Y/vX.Y.Z layout",
-      "started": "2026-12-11T14:29Z",
-      "basis": "Dinis in the cl-1.maestro session 11 Dec 14:26:06Z (event 86532779): 'yes we also need to a dedicated dev agent to that cell (focused on google and its APIs)'"
-    },
-    {
-      "name": "cl-1.devrel@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtNfHttat7nehVHyve6",
-      "home": "SovereignWebsite/Site__Agent__DevRel (dev 1c58713; moving from interim Site__Agent__Conductor cl-1/devrel/)",
-      "work": "developer relations and community: every public repository well maintained, documented and easy to use",
-      "started": "2026-12-11T18:04Z",
-      "basis": "Dinis in the cl-1.maestro session 11 Dec: 14:34:25Z (event 26e5cad9, the role), 16:13:05Z (event 7f1dd40a, 'Yes go with DevRel'), 18:04:19Z (event 26a0ba85, 'do we have the DevRel agent here so I can have a conversation with it?')"
-    },
-    {
-      "name": "cl-1.appsec.threat-modeling@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtPKp9kGPvw3W6SHJ2t",
-      "home": "SovereignWebsite/Site__Agent__AppSec-Threat-Modeling (cl-1/appsec-threat-modeling/)",
-      "work": "threat models checked against code; first subjects likely the Google cell and the health check",
-      "started": "2026-12-11T21:10Z",
-      "basis": "Dinis in the cl-1.maestro session 11 Dec 14:34:25Z (event 26e5cad9): 'can you ask for the start (or creation) of the Site__Agent__AppSec__Threat-Modeling agent'; home created on his 'Yes create those repos' in cl-1.infra's session (SovereignWebsite__IaC 9e1d4f8)"
-    },
-    {
-      "name": "cl-1.promptugal.editor@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtPEr1Jz6EBjz4eRES9",
-      "home": "PrompTugal/PrompTugal__Agent__Editor (cl-1/promptugal-editor/)",
-      "work": "PrompTugal.news editorial desk for Dinis: read view and signed decision lane; cl-6.editor stays publisher",
-      "started": "2026-12-11T22:01Z",
-      "basis": "Dinis's request typed in writer-15's session 11 Dec 21:10:56Z (event 5a1e238b), relayed by writer-15; his word in the cl-1.maestro session 22:00:47Z (event a93de7f8): 'Have we started the prompt to go editor here on this account?', a question that cl-1.maestro took as yes",
-      "home_note": "beside cl-6.editor's area in PrompTugal/PrompTugal__Agent__Editor: confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('the prompt2gal editor is beside the CL6 editor. It's different'); cl-6.maestro told (outbox d14e4ba). Compact hook: with cl-6."
-    },
-    {
-      "name": "cl-1.ios.client.journalist@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtPemvJKDSKQoUEVQtN",
-      "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-journalist/)",
-      "work": "synthetic client for the SGit iOS cell (persona: journalist sending large interview videos on bad mobile data); reports to cl-1.ios.sgit",
-      "started": "2026-12-11T22:34Z",
-      "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
-      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
-    },
-    {
-      "name": "cl-1.ios.client.small-business@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtM444UiY3gTdaT5LkD",
-      "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-small-business/)",
-      "work": "synthetic client for the SGit iOS cell (persona: small-business owner sharing contracts and photos); reports to cl-1.ios.sgit",
-      "started": "2026-12-11T22:34Z",
-      "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
-      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
-    },
-    {
-      "name": "cl-1.ios.client.family@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtN7icNbN88KcE5sc9J",
-      "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-family/)",
-      "work": "synthetic client for the SGit iOS cell (persona: privacy-minded family member sending home videos); reports to cl-1.ios.sgit",
-      "started": "2026-12-11T22:34Z",
-      "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
-      "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
-    },
-    {
-      "name": "cl-1.ios.ux-research@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtM111issxgv9HYize4",
-      "home": "SovereignWebsite/Site__Agent__UX (cl-1/ios-ux-research/)",
-      "work": "UX researcher, SGit iOS cell (file-sharing UI flows and information architecture); reports to cl-1.ios.sgit",
-      "started": "2026-12-11T23:12Z",
-      "basis": "Dinis in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be) 'Yes bring them in , each in its own session', and in the cl-1.maestro session 23:12:04Z (event 8f5d2474) 'Yes, start researcher UX' (first start refused by the permission check at 22:34Z)"
-    },
-    {
-      "name": "cl-1.security.incident@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtNa2tmfZFabDk5HqxW",
-      "home": "SovereignWebsite/Site__Agent__Security (cl-1/security-incident/)",
-      "work": "security incident: inventory by reference and rotation triage of HashiCorp-related secrets across repositories; findings in a sealed vault; Dinis rotates",
-      "started": "2026-12-12T02:01Z",
-      "basis": "Dinis in the cl-1.maestro session 02:01:28Z 12 Dec (event 98743dbe): 'can you start an security.incident agent here to help me tomorrow to manage some hashicorp secrets I have in a number of repos that need to be handled and see which ones we need to rotate'"
-    }
-  ],
-  "waiting_on": [
-    {
-      "what": "key and area commits from cl-1.infra and cl-1.services.conductor",
-      "who": "those agents",
-      "since": "2026-12-07T13:24Z"
-    },
-    {
-      "what": "licenses-to-operate site repo and push for account A licence records",
-      "who": "cl-1.infra",
-      "since": "2026-12-07T13:24Z"
-    },
-    {
-      "what": "first Factory delivery (Agentics Foundation debrief)",
-      "who": "cl-1.services.conductor",
-      "since": "2026-12-07T13:24Z"
-    },
-    {
-      "what": "consent to name the Yours to keep requester; unpushed-work check before archiving",
-      "who": "Dinis; cl-1.maestro",
-      "since": "2026-12-07T13:24Z"
-    }
-  ],
-  "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
-    "working": [
-      "SovereignWebsite/Site__Agent__Maestro"
-    ]
+  {
+   "name": "cl-1.licence-to-operate@dinis",
+   "generation": 4,
+   "session": "https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6",
+   "home": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "area": "site/factory/dinis-cruz/cl-1/licence-to-operate/",
+   "started": "2026-12-09T16:52Z",
+   "previous": "gen 3 archived 9 Dec after signing gen 4's key (b0d23b2, 6be43ba)"
   },
-  "recycle": {
-    "mark": 700000,
-    "recycle_by": 784000,
-    "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents ♻️ at 380k; maestros ♻️ and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
+  {
+   "name": "cl-1.infra@dinis",
+   "generation": 2,
+   "session": "https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K",
+   "home": "SovereignWebsite/Site__Agent__Infra",
+   "area": "site/factory/dinis-cruz/cl-1/",
+   "started": "2026-12-08T11:07Z"
   },
-  "updated": "2026-12-10T20:17Z",
-  "known_agents": [
-    {
-      "name": "cl-1.event-aide.blackhat-eu@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtPdVmmJPxRSrcyFrsT",
-      "home": "SovereignWebsite/Site__Agent__Event-Aide",
-      "area": "site/factory/dinis-cruz/cl-1/event-aide/",
-      "parent": "newsroom.writer@dinis (parent_session_id per get_session); not started by cl-1.maestro",
-      "recycle": "works actively with Dinis: lets compaction happen (Site__Agent__Maestro CLAUDE.md, 8 Dec), no successor unless Dinis asks",
-      "note": "was bh-eu.aide@dinis"
-    }
-  ],
-  "grandchildren": [
-    {
-      "name": "cl-1.services.catalog@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
-      "parent": "cl-1.services.conductor@dinis",
-      "home": "SovereignWebsite/Site__Agent__Catalog",
-      "work": "SovereignWebsite/Site__Services__Catalog",
-      "started": "2026-12-09"
-    },
-    {
-      "name": "cl-1.site.padel-richard@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtQT8TzJf8SKTfsm9wN",
-      "parent": "cl-1.productions.padel-plays@dinis gen 2",
-      "home": "SovereignWebsite/Site__Agent__Sites (cl-1/padel-richard/)",
-      "work": "SovereignWebsite/Site__Sport__Padel__Richard",
-      "started": "2026-12-10T18:41Z",
-      "note": "keeper hand-over from cl-8 asked (outbox 3ad651a)"
-    },
-    {
-      "name": "cl-1.services.refund-desk@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
-      "parent": "cl-1.services.conductor@dinis gen 2",
-      "home": "SovereignWebsite/Site__Agent__Conductor (interim)",
-      "work": "Site__Delivery__F-0032__Refund-Desk (to be created by cl-1.infra)",
-      "started": "2026-12-10",
-      "note": "F-0032 Summit Cognitive PoC; made-up data only, no outreach",
-      "basis": "started by its parent on cl-1.decisions decision a) (F-0032), which rests on Dinis's words in the decisions session at 17:54Z on 10 Dec; that they cover starting the maker is cl-1.decisions's reading (cl-1.jml R7, Site__Agent__JML 443f095)"
-    },
-    {
-      "name": "cl-1.services.industry-review@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtNCLv1tjfEi4hpoUh8",
-      "parent": "cl-1.services.conductor@dinis gen 2",
-      "home": "SovereignWebsite/Site__Agent__Conductor (start prompt bedc572)",
-      "work": "F-0035 industry review, secure file transfer (Site__Delivery__F-0035__Secure-File-Transfer requested from cl-1.infra)",
-      "started": "2026-12-11T16:32Z",
-      "basis": "cl-1.decisions decision b) on F-0035 (Site__Agent__Decisions 191e813), on Dinis's words in the cl-1.maestro session 16:28:34Z 11 Dec (event 40893cc4)"
-    },
-    {
-      "name": "cl-1.services.critic@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtQveRxxXEzX1Mxe5RQ",
-      "parent": "cl-1.services.conductor@dinis gen 2",
-      "home": "SovereignWebsite/Site__Agent__Conductor (key e45ed05, area af224ff)",
-      "work": "F-0035 independent critic, read-only",
-      "started": "2026-12-11T16:44:49Z",
-      "basis": "F-0035 plan (maker plus independent critic): cl-1.decisions decision b) (Site__Agent__Decisions 191e813) on Dinis's words in the cl-1.maestro session 11 Dec 16:28:34Z (event 40893cc4)"
-    }
+  {
+   "name": "cl-1.services.conductor@dinis",
+   "generation": 3,
+   "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
+   "home": "SovereignWebsite/Site__Agent__Conductor",
+   "area": "site/factory/dinis-cruz/cl-1/services/",
+   "started": "2026-12-12T04:00Z",
+   "previous": "gen 1 archived 9 Dec after swapping its key in 8 repositories",
+   "note": "gen 2 recycled at 602k on Dinis's request in its session (03:59:53Z, event e314e04b); archive after key hand-over"
+  },
+  {
+   "name": "cl-1.ios.sgit@dinis",
+   "generation": 2,
+   "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+   "home": "SovereignWebsite/Site__Agent__Dev-iOS",
+   "started": "2026-12-07T14:50Z",
+   "recycle": "never: Dinis, 8 Dec, in its session: don't recycle or archive this session; it relies on compaction (state in cell/ on work/sgit-ios-cell, 424c659)",
+   "area": "site/factory/dinis-cruz/cl-1/ios-sgit/",
+   "key": "7fc7fe7"
+  },
+  {
+   "name": "cl-1.decisions@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+   "home": "SovereignWebsite/Site__Agent__Decisions",
+   "area": "site/factory/dinis-cruz/cl-1/",
+   "started": "2026-12-08T18:23Z"
+  },
+  {
+   "name": "cl-1.ios.crm@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQBEF4tvf3EULWrZhc",
+   "home": "SovereignWebsite/Site__Agent__Dev-iOS",
+   "area": "site/factory/dinis-cruz/cl-1/ios-crm/",
+   "cell": "AgileCell__App__SGit-iOS (lead cl-1.ios.sgit)",
+   "started": "2026-12-09T09:38Z",
+   "renamed": "from cl-1.crm.ios by Dinis, 9 Dec ~09:52 UTC (key 044ecd0)"
+  },
+  {
+   "name": "cl-1.design@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQYcry6HugnkXPUoMn",
+   "home": "SovereignWebsite/Site__Agent__Design",
+   "area": "site/factory/dinis-cruz/cl-1/design/",
+   "started": "2026-12-09T16:28Z",
+   "key": "8ab8b49"
+  },
+  {
+   "name": "cl-1.reporter.blackhat-eu@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs",
+   "home": "SovereignWebsite/Site__Agent__Reporter (cl-1/; key 2c78ae1, area 8611617)",
+   "started": "2026-12-09T16:28Z",
+   "work": "SovereignWebsite/Site__Reports__BlackHat-EU-2026",
+   "basis": "Dinis in the cl-1.maestro session 9 Dec 16:27:07Z (event 841c2463): 'Yes start the designer' with b.maestro's pasted request naming the reporter"
+  },
+  {
+   "name": "cl-1.security.semgrep@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
+   "home": "SovereignWebsite/Site__Agent__Security",
+   "work": "SovereignWebsite/Site__Platform__Semgrep (to be created by cl-1.infra)",
+   "started": "2026-12-09T16:49Z"
+  },
+  {
+   "name": "cl-1.productions.padel-plays@dinis",
+   "generation": 2,
+   "session": "https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr",
+   "home": "SovereignWebsite/Site__Agent__Productions",
+   "work": "SovereignWebsite/AgileCell__Video__Padel-Plays",
+   "started": "2026-12-10T18:01Z",
+   "note": "gen 1 archived 9 Dec; starts the Richard site agent (Site__Sport__Padel__Richard) as its child"
+  },
+  {
+   "name": "cl-1.newsroom.crm@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM",
+   "home": "SovereignWebsite/Site__Agent__CRM",
+   "work": "SGit-AI/SGit-AI__Website__Newsroom (and the newsletter vault)",
+   "started": "2026-12-10T20:17Z"
+  },
+  {
+   "name": "cl-1.send.conductor@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+   "home": "SovereignWebsite/Site__Agent__Conductor",
+   "work": "the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API",
+   "started": "2026-12-10T20:23Z",
+   "note": "Send cell conductor; charter, backlog and the 'start the send cell' prompt for every account",
+   "basis": "Dinis's words in the cl-1.maestro session at 20:22Z on 10 Dec: 'So can you set up the agentic team here? ... I should be able to go to another account and just say, hey, can you start the send cell?' (memo b763a53)"
+  },
+  {
+   "name": "cl-1.gcp@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+   "home": "SovereignWebsite/Site__Agent__GCP (cl-1/gcp/)",
+   "work": "Google Cloud guidance for account A cells (OAuth clients, domains, sign-in verification)",
+   "started": "2026-12-11T13:01Z",
+   "basis": "Dinis in the cl-1.maestro session, 11 Dec 13:01Z: 'Do we have a GCP agent here? Or if not, can you start one?' (the start prompt said 'morning'; corrected per cl-1.jml P7, Site__Agent__JML ff8700e)",
+   "note": "twin of cl-2.gcp@dinis (account B, gen 1 archived 8 Dec)"
+  },
+  {
+   "name": "cl-1.google.conductor@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
+   "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/google/)",
+   "work": "Google platform cell: map and clean up Google services; no-backend Google sign-up PoC (cell repository AgileCell__Platform__Google to be created by cl-1.infra)",
+   "started": "2026-12-11T14:22Z",
+   "basis": "Dinis in the cl-1.maestro session 11 Dec 14:22:00Z (event ce8ecce9): 'yes start the google conductor and tools agents'; plan from his words in cl-1.gcp's session 13:07:22Z (event f209b02b) and 14:17:01Z (appdata, event a82c6dce)"
+  },
+  {
+   "name": "cl-1.google.tools@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
+   "home": "SovereignWebsite/Site__Agent__Sites (cl-1/google-tools/)",
+   "work": "keeper of gmail, calendar, chat, drive, contacts and appdata .google.tool.sovereignweb.site (Site__Tool__Google__*; Contacts and AppData repositories and DNS to be created by cl-1.infra)",
+   "started": "2026-12-11T14:22Z",
+   "basis": "Dinis in the cl-1.maestro session 11 Dec 14:22:00Z (event ce8ecce9): 'yes start the google conductor and tools agents'; plan from his words in cl-1.gcp's session 13:07:22Z (event f209b02b) and 14:17:01Z (appdata, event a82c6dce). Earlier keepers told: Site__Agent__Maestro outbox b7cecf5"
+  },
+  {
+   "name": "cl-1.google.dev@dinis",
+   "generation": 2,
+   "session": "https://claude.ai/code/session_018yvwtMNQdHpUoU6rdcdxXZ",
+   "home": "SovereignWebsite/Site__Agent__Dev (cl-1/google-dev/)",
+   "work": "Google platform cell developer: Google APIs, in the /api/latest and /api/vX/vX.Y/vX.Y.Z layout",
+   "started": "2026-12-11T14:29Z",
+   "basis": "Dinis in the cl-1.maestro session 11 Dec 14:26:06Z (event 86532779): 'yes we also need to a dedicated dev agent to that cell (focused on google and its APIs)'",
+   "started_gen2": "2026-12-12T22:22:57Z",
+   "basis_gen2": "Dinis in gen 1's session 12 Dec 22:20:50Z (event 8f37d76d): 'I think you need to create a new generation session. So you clean and fresh, and then we start developing that Gmail connector, the Gmail pages there.' Gen 1 at 626k; gen 1 (session_018yvwtPsZrxKuvhqhMJP5po) archived after key hand-over"
+  },
+  {
+   "name": "cl-1.devrel@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtNfHttat7nehVHyve6",
+   "home": "SovereignWebsite/Site__Agent__DevRel (dev 1c58713; moving from interim Site__Agent__Conductor cl-1/devrel/)",
+   "work": "developer relations and community: every public repository well maintained, documented and easy to use",
+   "started": "2026-12-11T18:04Z",
+   "basis": "Dinis in the cl-1.maestro session 11 Dec: 14:34:25Z (event 26e5cad9, the role), 16:13:05Z (event 7f1dd40a, 'Yes go with DevRel'), 18:04:19Z (event 26a0ba85, 'do we have the DevRel agent here so I can have a conversation with it?')"
+  },
+  {
+   "name": "cl-1.appsec.threat-modeling@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtPKp9kGPvw3W6SHJ2t",
+   "home": "SovereignWebsite/Site__Agent__AppSec-Threat-Modeling (cl-1/appsec-threat-modeling/)",
+   "work": "threat models checked against code; first subjects likely the Google cell and the health check",
+   "started": "2026-12-11T21:10Z",
+   "basis": "Dinis in the cl-1.maestro session 11 Dec 14:34:25Z (event 26e5cad9): 'can you ask for the start (or creation) of the Site__Agent__AppSec__Threat-Modeling agent'; home created on his 'Yes create those repos' in cl-1.infra's session (SovereignWebsite__IaC 9e1d4f8)"
+  },
+  {
+   "name": "cl-1.promptugal.editor@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtPEr1Jz6EBjz4eRES9",
+   "home": "PrompTugal/PrompTugal__Agent__Editor (cl-1/promptugal-editor/)",
+   "work": "PrompTugal.news editorial desk for Dinis: read view and signed decision lane; cl-6.editor stays publisher",
+   "started": "2026-12-11T22:01Z",
+   "basis": "Dinis's request typed in writer-15's session 11 Dec 21:10:56Z (event 5a1e238b), relayed by writer-15; his word in the cl-1.maestro session 22:00:47Z (event a93de7f8): 'Have we started the prompt to go editor here on this account?', a question that cl-1.maestro took as yes",
+   "home_note": "beside cl-6.editor's area in PrompTugal/PrompTugal__Agent__Editor: confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('the prompt2gal editor is beside the CL6 editor. It's different'); cl-6.maestro told (outbox d14e4ba). Compact hook: with cl-6."
+  },
+  {
+   "name": "cl-1.ios.client.journalist@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtPemvJKDSKQoUEVQtN",
+   "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-journalist/)",
+   "work": "synthetic client for the SGit iOS cell (persona: journalist sending large interview videos on bad mobile data); reports to cl-1.ios.sgit",
+   "started": "2026-12-11T22:34Z",
+   "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
+   "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
+  },
+  {
+   "name": "cl-1.ios.client.small-business@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtM444UiY3gTdaT5LkD",
+   "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-small-business/)",
+   "work": "synthetic client for the SGit iOS cell (persona: small-business owner sharing contracts and photos); reports to cl-1.ios.sgit",
+   "started": "2026-12-11T22:34Z",
+   "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
+   "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
+  },
+  {
+   "name": "cl-1.ios.client.family@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtN7icNbN88KcE5sc9J",
+   "home": "SovereignWebsite/Site__Agent__Audience-Panel (cl-1/ios-client-family/)",
+   "work": "synthetic client for the SGit iOS cell (persona: privacy-minded family member sending home videos); reports to cl-1.ios.sgit",
+   "started": "2026-12-11T22:34Z",
+   "basis": "Dinis typed in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be): 'Yes bring them in , each in its own session' (relayed verbatim by cl-1.ios.sgit), answering the plan for a UX researcher and three synthetic clients",
+   "home_note": "Site__Agent__Audience-Panel (cl-1.audience-panel's seat, archived 1 Dec): confirmed by Dinis in the cl-1.maestro session 23:12:04Z 11 Dec (event 8f5d2474) ('yes, site agents, audience panel'). Compact hook added (IaC ef8f1cb)."
+  },
+  {
+   "name": "cl-1.ios.ux-research@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtM111issxgv9HYize4",
+   "home": "SovereignWebsite/Site__Agent__UX (cl-1/ios-ux-research/)",
+   "work": "UX researcher, SGit iOS cell (file-sharing UI flows and information architecture); reports to cl-1.ios.sgit",
+   "started": "2026-12-11T23:12Z",
+   "basis": "Dinis in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be) 'Yes bring them in , each in its own session', and in the cl-1.maestro session 23:12:04Z (event 8f5d2474) 'Yes, start researcher UX' (first start refused by the permission check at 22:34Z)"
+  },
+  {
+   "name": "cl-1.security.incident@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtNa2tmfZFabDk5HqxW",
+   "home": "SovereignWebsite/Site__Agent__Security (cl-1/security-incident/)",
+   "work": "security incident: inventory by reference and rotation triage of HashiCorp-related secrets across repositories; findings in a sealed vault; Dinis rotates",
+   "started": "2026-12-12T02:01Z",
+   "basis": "Dinis in the cl-1.maestro session 02:01:28Z 12 Dec (event 98743dbe): 'can you start an security.incident agent here to help me tomorrow to manage some hashicorp secrets I have in a number of repos that need to be handled and see which ones we need to rotate'"
+  }
+ ],
+ "waiting_on": [
+  {
+   "what": "key and area commits from cl-1.infra and cl-1.services.conductor",
+   "who": "those agents",
+   "since": "2026-12-07T13:24Z"
+  },
+  {
+   "what": "licenses-to-operate site repo and push for account A licence records",
+   "who": "cl-1.infra",
+   "since": "2026-12-07T13:24Z"
+  },
+  {
+   "what": "first Factory delivery (Agentics Foundation debrief)",
+   "who": "cl-1.services.conductor",
+   "since": "2026-12-07T13:24Z"
+  },
+  {
+   "what": "consent to name the Yours to keep requester; unpushed-work check before archiving",
+   "who": "Dinis; cl-1.maestro",
+   "since": "2026-12-07T13:24Z"
+  }
+ ],
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+  "working": [
+   "SovereignWebsite/Site__Agent__Maestro"
   ]
+ },
+ "recycle": {
+  "mark": 700000,
+  "recycle_by": 784000,
+  "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents ♻️ at 380k; maestros ♻️ and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
+ },
+ "updated": "2026-12-10T20:17Z",
+ "known_agents": [
+  {
+   "name": "cl-1.event-aide.blackhat-eu@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtPdVmmJPxRSrcyFrsT",
+   "home": "SovereignWebsite/Site__Agent__Event-Aide",
+   "area": "site/factory/dinis-cruz/cl-1/event-aide/",
+   "parent": "newsroom.writer@dinis (parent_session_id per get_session); not started by cl-1.maestro",
+   "recycle": "works actively with Dinis: lets compaction happen (Site__Agent__Maestro CLAUDE.md, 8 Dec), no successor unless Dinis asks",
+   "note": "was bh-eu.aide@dinis"
+  }
+ ],
+ "grandchildren": [
+  {
+   "name": "cl-1.services.catalog@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+   "parent": "cl-1.services.conductor@dinis",
+   "home": "SovereignWebsite/Site__Agent__Catalog",
+   "work": "SovereignWebsite/Site__Services__Catalog",
+   "started": "2026-12-09"
+  },
+  {
+   "name": "cl-1.site.padel-richard@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQT8TzJf8SKTfsm9wN",
+   "parent": "cl-1.productions.padel-plays@dinis gen 2",
+   "home": "SovereignWebsite/Site__Agent__Sites (cl-1/padel-richard/)",
+   "work": "SovereignWebsite/Site__Sport__Padel__Richard",
+   "started": "2026-12-10T18:41Z",
+   "note": "keeper hand-over from cl-8 asked (outbox 3ad651a)"
+  },
+  {
+   "name": "cl-1.services.refund-desk@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
+   "parent": "cl-1.services.conductor@dinis gen 2",
+   "home": "SovereignWebsite/Site__Agent__Conductor (interim)",
+   "work": "Site__Delivery__F-0032__Refund-Desk (to be created by cl-1.infra)",
+   "started": "2026-12-10",
+   "note": "F-0032 Summit Cognitive PoC; made-up data only, no outreach",
+   "basis": "started by its parent on cl-1.decisions decision a) (F-0032), which rests on Dinis's words in the decisions session at 17:54Z on 10 Dec; that they cover starting the maker is cl-1.decisions's reading (cl-1.jml R7, Site__Agent__JML 443f095)"
+  },
+  {
+   "name": "cl-1.services.industry-review@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtNCLv1tjfEi4hpoUh8",
+   "parent": "cl-1.services.conductor@dinis gen 2",
+   "home": "SovereignWebsite/Site__Agent__Conductor (start prompt bedc572)",
+   "work": "F-0035 industry review, secure file transfer (Site__Delivery__F-0035__Secure-File-Transfer requested from cl-1.infra)",
+   "started": "2026-12-11T16:32Z",
+   "basis": "cl-1.decisions decision b) on F-0035 (Site__Agent__Decisions 191e813), on Dinis's words in the cl-1.maestro session 16:28:34Z 11 Dec (event 40893cc4)"
+  },
+  {
+   "name": "cl-1.services.critic@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQveRxxXEzX1Mxe5RQ",
+   "parent": "cl-1.services.conductor@dinis gen 2",
+   "home": "SovereignWebsite/Site__Agent__Conductor (key e45ed05, area af224ff)",
+   "work": "F-0035 independent critic, read-only",
+   "started": "2026-12-11T16:44:49Z",
+   "basis": "F-0035 plan (maker plus independent critic): cl-1.decisions decision b) (Site__Agent__Decisions 191e813) on Dinis's words in the cl-1.maestro session 11 Dec 16:28:34Z (event 40893cc4)"
+  }
+ ]
 }
