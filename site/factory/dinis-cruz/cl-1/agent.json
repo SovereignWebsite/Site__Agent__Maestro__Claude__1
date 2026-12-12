@@ -229,6 +229,15 @@
       "work": "UX researcher, SGit iOS cell (file-sharing UI flows and information architecture); reports to cl-1.ios.sgit",
       "started": "2026-12-11T23:12Z",
       "basis": "Dinis in cl-1.ios.sgit's session 22:33:06Z 11 Dec (event 1022c3be) 'Yes bring them in , each in its own session', and in the cl-1.maestro session 23:12:04Z (event 8f5d2474) 'Yes, start researcher UX' (first start refused by the permission check at 22:34Z)"
+    },
+    {
+      "name": "cl-1.security.incident@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNa2tmfZFabDk5HqxW",
+      "home": "SovereignWebsite/Site__Agent__Security (cl-1/security-incident/)",
+      "work": "security incident: inventory by reference and rotation triage of HashiCorp-related secrets across repositories; findings in a sealed vault; Dinis rotates",
+      "started": "2026-12-12T02:01Z",
+      "basis": "Dinis in the cl-1.maestro session ~02:01Z 12 Dec: 'can you start an security.incident agent here to help me tomorrow to manage some hashicorp secrets I have in a number of repos that need to be handled and see which ones we need to rotate'"
     }
   ],
   "waiting_on": [
