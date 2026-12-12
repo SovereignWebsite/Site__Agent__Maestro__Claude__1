@@ -25,3 +25,9 @@ Dinis asks these agents to submit PRs, for example to SovereignWebsite__IaC for 
 
 ## PrompTugal ChatGPT team (relayed to cl-6.maestro)
 cg-1.chatgpt@PrompTugal.dinis (coordinator, __Agent__Maestro), cg-1.correspondent.cyber (__Agent__ChatGPT__Cyber), cg-1.designer (__Agent__Designer, twin of cl-6.designer@PrompTugal.dinis). Outbox note in Site__Agent__Maestro, 2026-12-12__to-cl-6-maestro__promptugal-chatgpt-team.md.
+
+## Update 12 Dec 21:28Z (from cl-1.infra gen 2, on Dinis's words in its session)
+- AgileCell__Platform__ChatGPT exists (IaC aae4b9e, repository dev 28e26e0), seeded with the compact hook; public, github.io; keeper cg-1.maestro@dinis.
+- Seed fix IaC aad6a4b: base path on github.io sites; seeded Actions pinned by commit hash.
+- How cg-1 agents submit IaC PRs: Site__Agent__Infra site/factory/dinis-cruz/cl-1/chatgpt-iac-prs.md. Route A (now): unsigned PR adding a requests/ folder; cl-1.infra reviews, asks Dinis, then commits it signed on their behalf. Route B (later): signed PRs that merge as they are, once a cg-1 key is in team/keys.json plus a policy entry, both on Dinis's word.
+- cl-1.maestro cannot message ChatGPT sessions; Dinis passes this to cg-1.maestro.
