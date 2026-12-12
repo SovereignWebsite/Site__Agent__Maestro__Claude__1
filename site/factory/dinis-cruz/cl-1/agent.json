@@ -167,6 +167,26 @@
    "basis_gen2": "Dinis in gen 1's session 12 Dec 22:20:50Z (event 8f37d76d): 'I think you need to create a new generation session. So you clean and fresh, and then we start developing that Gmail connector, the Gmail pages there.' Gen 1 at 626k; gen 1 (session_018yvwtPsZrxKuvhqhMJP5po) archived after key hand-over"
   },
   {
+   "name": "cl-1.google.gmail@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtMUbSNLx2ynGyC5KES",
+   "home": "SovereignWebsite/Site__Tool__Google__Gmail",
+   "work": "keeper of the Gmail tool site; G8 brief, G28 site side, Email cell parity; pairs with cg-1.google.conductor",
+   "conductor": "cl-1.google.conductor@dinis",
+   "started": "2026-12-12T22:41Z",
+   "basis": "Dinis in cl-1.google.conductor's session 12 Dec 22:40:24Z (event 1cc0ec10): 'So I think we need to have separate sessions for G Drive and for Gmail. So Google.Gmail and Google.G-Drive here, because I think they are independent and I would like to work them independently.' Conductor's request 22:40:54Z; cell log AgileCell__Platform__Google 7bb0cc3"
+  },
+  {
+   "name": "cl-1.google.drive@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQxAy7pDR8MnTgoam1",
+   "home": "SovereignWebsite/Site__Tool__Google__Drive",
+   "work": "keeper of the Drive tool site; G19, G20, standalone Drive workflow; pairs with cg-1.google.conductor",
+   "conductor": "cl-1.google.conductor@dinis",
+   "started": "2026-12-12T22:41Z",
+   "basis": "Dinis in cl-1.google.conductor's session 12 Dec 22:40:24Z (event 1cc0ec10): 'So I think we need to have separate sessions for G Drive and for Gmail. So Google.Gmail and Google.G-Drive here, because I think they are independent and I would like to work them independently.' Conductor's request 22:40:54Z; cell log AgileCell__Platform__Google 7bb0cc3"
+  },
+  {
    "name": "cl-1.devrel@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtNfHttat7nehVHyve6",
