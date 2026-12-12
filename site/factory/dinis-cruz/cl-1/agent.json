@@ -237,7 +237,7 @@
       "home": "SovereignWebsite/Site__Agent__Security (cl-1/security-incident/)",
       "work": "security incident: inventory by reference and rotation triage of HashiCorp-related secrets across repositories; findings in a sealed vault; Dinis rotates",
       "started": "2026-12-12T02:01Z",
-      "basis": "Dinis in the cl-1.maestro session ~02:01Z 12 Dec: 'can you start an security.incident agent here to help me tomorrow to manage some hashicorp secrets I have in a number of repos that need to be handled and see which ones we need to rotate'"
+      "basis": "Dinis in the cl-1.maestro session 02:01:28Z 12 Dec (event 98743dbe): 'can you start an security.incident agent here to help me tomorrow to manage some hashicorp secrets I have in a number of repos that need to be handled and see which ones we need to rotate'"
     }
   ],
   "waiting_on": [
