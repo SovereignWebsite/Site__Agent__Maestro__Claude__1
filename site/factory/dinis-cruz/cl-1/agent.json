@@ -139,12 +139,14 @@
   },
   {
    "name": "cl-1.google.conductor@dinis",
-   "generation": 1,
-   "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
+   "generation": 2,
+   "session": "https://claude.ai/code/session_018yvwtQ1DEkQMk9eSaxSs2n",
    "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/google/)",
    "work": "Google platform cell: map and clean up Google services; no-backend Google sign-up PoC (cell repository AgileCell__Platform__Google to be created by cl-1.infra)",
    "started": "2026-12-11T14:22Z",
-   "basis": "Dinis in the cl-1.maestro session 11 Dec 14:22:00Z (event ce8ecce9): 'yes start the google conductor and tools agents'; plan from his words in cl-1.gcp's session 13:07:22Z (event f209b02b) and 14:17:01Z (appdata, event a82c6dce)"
+   "basis": "Dinis in the cl-1.maestro session 11 Dec 14:22:00Z (event ce8ecce9): 'yes start the google conductor and tools agents'; plan from his words in cl-1.gcp's session 13:07:22Z (event f209b02b) and 14:17:01Z (appdata, event a82c6dce)",
+   "started_gen2": "2026-12-12T22:55:59Z",
+   "basis_gen2": "Dinis in gen 1's session about 22:55Z: 'yes, recycle to gen 2' (relayed by gen 1); gen 1 at about 800k"
   },
   {
    "name": "cl-1.google.tools@dinis",
