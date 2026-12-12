@@ -31,3 +31,7 @@ cg-1.chatgpt@PrompTugal.dinis (coordinator, __Agent__Maestro), cg-1.corresponden
 - Seed fix IaC aad6a4b: base path on github.io sites; seeded Actions pinned by commit hash.
 - How cg-1 agents submit IaC PRs: Site__Agent__Infra site/factory/dinis-cruz/cl-1/chatgpt-iac-prs.md. Route A (now): unsigned PR adding a requests/ folder; cl-1.infra reviews, asks Dinis, then commits it signed on their behalf. Route B (later): signed PRs that merge as they are, once a cg-1 key is in team/keys.json plus a policy entry, both on Dinis's word.
 - cl-1.maestro cannot message ChatGPT sessions; Dinis passes this to cg-1.maestro.
+
+## Unsigned ChatGPT commits (Dinis, ~21:24Z 12 Dec, in cl-1.google.conductor's session)
+Dinis: "it looks like ChatGPT is not able to sign commits. So we need to allow that to happen. So we need to allow the pushes to their branch and to the pull requests to happen without being signed."
+Pattern (no workflow changed): branches and PRs may carry unsigned ChatGPT commits; the signer check runs only on dev, so keepers land an approved ChatGPT PR on dev as one squash commit signed by the keeper's own key, with the PR link and Co-authored-by trailers. Dev stays signed. Recorded in the Google cell charters (AgileCell__Platform__Google 1968f39, AgileCell__Product__Health-Check 2ce007e). Other cells taking ChatGPT PRs can use the same pattern; for IaC, cl-1.infra's route A does the same.
