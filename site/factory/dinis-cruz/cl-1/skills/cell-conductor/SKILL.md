@@ -47,7 +47,7 @@ Pull home and cell repositories; read agent.json and now.md; do the next open it
 
 ## 5. Recycle at 600k (or when Dinis asks)
 
-Write restart.md with a top hand-over block: open items with their sources, children and their sessions, keys and vaults held (by reference), what waits on Dinis. Title ♻️. Ask `{parent}` for gen N+1; hand the key over as in step 1.2; stop when the parent says so. Agents Dinis is actively working with let compaction happen instead.
+Write restart.md with a top hand-over block: open items with their sources, children and their sessions, keys and vaults held (by reference), what waits on Dinis. Title ♻️. Ask `{parent}` for gen N+1; hand the key over as in step 1.2; stop when the parent says so. Agents Dinis is actively working with let compaction happen instead. In every key-swap commit keep the trailer `Agent: <bare name>` (no "(gen N)" after it): the Signers check refused cl-1.google.conductor's four swap commits for that on 12 Dec and Pages failed until a clean signed commit landed on top.
 
 ## 6. Cross-account and vaults
 
