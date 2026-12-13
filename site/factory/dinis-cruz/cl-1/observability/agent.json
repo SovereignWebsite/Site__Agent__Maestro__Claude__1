@@ -1,0 +1,29 @@
+{
+ "name": "cl-1.observability@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo",
+ "parent": "cl-1.maestro@dinis",
+ "role": "keeper of a template site for anonymous site observability that our sites fork (first: newsroom.sgit.ai)",
+ "key": {
+  "file": "site/keys/cl-1.observability.json",
+  "fingerprint": "sha256:ad5dd9fdd6d2fb92",
+  "signing_fingerprint": "sha256:f452aa9e0abea364",
+  "commit": "eb4151e"
+ },
+ "state": "working: building the template (client snippet, lane config, drain, daily report, FORKING.md) in this area",
+ "waiting_on": [
+  {
+   "what": "the repository SovereignWebsite/Site__Template__Observability",
+   "who": "cl-1.infra (on Dinis's yes in its session)",
+   "since": "2026-12-13T23:25Z"
+  }
+ ],
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+  "working": [
+   "SovereignWebsite/Site__Template__Observability (not yet created)"
+  ]
+ },
+ "basis": "start-prompt.md",
+ "updated": "2026-12-13T23:31Z"
+}
