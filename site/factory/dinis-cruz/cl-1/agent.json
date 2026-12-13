@@ -192,6 +192,28 @@
    "basis": "Dinis in cl-1.health.conductor's session 18:33:54Z (event 49799ae3), as relayed by the conductor; not read at source by cl-1.maestro"
   },
   {
+   "name": "cl-1.health.site@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
+   "home": "SovereignWebsite/Site__Health",
+   "work": "keeper of Site__Health, white label of the health check",
+   "conductor": "cl-1.health.conductor@dinis",
+   "started_by": "cl-1.health.conductor@dinis",
+   "started": "2026-12-13T18:46Z",
+   "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor"
+  },
+  {
+   "name": "cl-1.health.metrics@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtPRHZfeQtyZWxqp89e",
+   "home": "SovereignWebsite/Site__Health__Metrics",
+   "work": "keeper of Site__Health__Metrics, personal health data repository (client side, own Drive)",
+   "conductor": "cl-1.health.conductor@dinis",
+   "started_by": "cl-1.health.conductor@dinis",
+   "started": "2026-12-13T18:46Z",
+   "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor"
+  },
+  {
    "name": "cl-1.google.tools@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
