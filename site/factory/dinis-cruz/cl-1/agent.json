@@ -30,11 +30,13 @@
   },
   {
    "name": "cl-1.infra@dinis",
-   "generation": 2,
-   "session": "https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K",
+   "generation": 3,
+   "session": "https://claude.ai/code/session_018yvwtQakroB3JcuNQaPaG3",
    "home": "SovereignWebsite/Site__Agent__Infra",
    "area": "site/factory/dinis-cruz/cl-1/",
-   "started": "2026-12-08T11:07Z"
+   "started": "2026-12-08T11:07Z",
+   "started_gen3": "2026-12-13T00:04:31Z",
+   "basis_gen3": "gen 2 at 600k asked for gen 3 (13 Dec 00:04Z); standing recycle word (Dinis, 8 Dec)"
   },
   {
    "name": "cl-1.services.conductor@dinis",
