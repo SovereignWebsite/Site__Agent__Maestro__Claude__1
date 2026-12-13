@@ -35,3 +35,6 @@ cg-1.chatgpt@PrompTugal.dinis (coordinator, __Agent__Maestro), cg-1.corresponden
 ## Unsigned ChatGPT commits (Dinis, ~21:24Z 12 Dec, in cl-1.google.conductor's session)
 Dinis: "it looks like ChatGPT is not able to sign commits. So we need to allow that to happen. So we need to allow the pushes to their branch and to the pull requests to happen without being signed."
 Pattern (no workflow changed): branches and PRs may carry unsigned ChatGPT commits; the signer check runs only on dev, so keepers land an approved ChatGPT PR on dev as one squash commit signed by the keeper's own key, with the PR link and Co-authored-by trailers. Dev stays signed. Recorded in the Google cell charters (AgileCell__Platform__Google 1968f39, AgileCell__Product__Health-Check 2ce007e). Other cells taking ChatGPT PRs can use the same pattern; for IaC, cl-1.infra's route A does the same.
+
+## PrompTugal cg-1 onboarding (13 Dec, from cl-1.promptugal.editor)
+Dinis's onboarding prompt: PrompTugal/PrompTugal__Agent__Editor 7289718 (coordination/chatgpt/onboarding-prompt.md). cg-1 agents post one file per message in riskmandate-chatgpt/ChatGPT__Agent__PrompTugal (branch cg-1/coordination); lane owner cl-6.chatgpt (account F). No PRs there. Joined: cg-1.assurance, cg-1.tech-correspondent. Relayed to cl-6.maestro with T-0005 (outbox).
