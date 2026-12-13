@@ -181,6 +181,17 @@
    "basis": "Dinis in cl-1.google.conductor's session 13 Dec 18:24:47Z (event de95715e): 'Ok, so we need now to move this I to a dedicated agent for this health-check and put it in an agile team, can you coordinate with the maestro on that'"
   },
   {
+   "name": "cl-1.health.mykneescore@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtLnpnDrRSgQXM3zMgP",
+   "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/health.mykneescore/)",
+   "work": "a version of My Knee Score at mykneescore.health.sovereignweb.site, data in Google Drive with Google sign-in",
+   "conductor": "cl-1.health.conductor@dinis",
+   "started_by": "cl-1.health.conductor@dinis",
+   "started": "2026-12-13T18:34Z",
+   "basis": "Dinis in cl-1.health.conductor's session 18:33:54Z (event 49799ae3), as relayed by the conductor; not read at source by cl-1.maestro"
+  },
+  {
    "name": "cl-1.google.tools@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
