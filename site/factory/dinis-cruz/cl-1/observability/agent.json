@@ -10,12 +10,27 @@
   "signing_fingerprint": "sha256:f452aa9e0abea364",
   "commit": "eb4151e"
  },
- "state": "working: building the template (client snippet, lane config, drain, daily report, FORKING.md) in this area",
+ "state": "template built and tested in template/ here; newsroom.sgit.ai vaults and lanes made; waiting on the repository and Dinis's yes for the workflow",
  "waiting_on": [
   {
    "what": "the repository SovereignWebsite/Site__Template__Observability",
    "who": "cl-1.infra (on Dinis's yes in its session)",
    "since": "2026-12-13T23:25Z"
+  },
+  {
+   "what": "yes to push the workflow .github/workflows/sg-obs.yml (drain and report every three hours)",
+   "who": "Dinis Cruz, in this session",
+   "since": "2026-12-13T23:41Z"
+  },
+  {
+   "what": "the repository secrets OBS_CREDS (and SG_SEND_ACCESS_TOKEN if the vault host needs one on push) on the template repository",
+   "who": "Dinis Cruz or cl-1.infra, once the repository exists",
+   "since": "2026-12-13T23:41Z"
+  },
+  {
+   "what": "a key Dinis published himself, to seal the report read key to him (none in team/keys.json)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-13T23:41Z"
   }
  ],
  "repositories": {
@@ -25,5 +40,15 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-13T23:31Z"
+ "updated": "2026-12-13T23:41Z",
+ "vaults": {
+  "newsroom.sgit.ai": {
+   "data_vault_id": "h8ih7chr",
+   "lanes": 8,
+   "report_vault_id": "0sjlrimv",
+   "drain_key": "sha256:82bd9796e135d483",
+   "made": "2026-12-13",
+   "credentials": "outside every repository; sealed (keeper) to cl-1.maestro"
+  }
+ }
 }
