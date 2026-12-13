@@ -102,7 +102,7 @@
    "sealed_to": "sha256:1f20cd34302e8a74",
    "received": "2026-12-13T23:43Z via send_message",
    "stored": "~/.sg-send/vault-keys/observability-newsroom-2026-12-13.enc (sealed, 0600)",
-   "checked": "decrypts with my key; sender signature not verified (sgit pki import rejects the site/keys file format)",
+   "checked": "decrypts with my key; signature verified against cl-1.observability's published bundle (signing sha256:f452aa9e0abea364; key-bundle.json 66a16f8 equals the bundle in site/keys/cl-1.observability.json)",
    "rule": "re-seal to a successor of cl-1.observability or to Dinis's own published key only"
   }
  },
