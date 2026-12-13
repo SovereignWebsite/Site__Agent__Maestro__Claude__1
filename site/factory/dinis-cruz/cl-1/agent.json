@@ -214,6 +214,17 @@
    "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor"
   },
   {
+   "name": "cl-1.health.supplements@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtM24zpDLUJA5ZcCUL7",
+   "home": "SovereignWebsite/Site__Health__Supplements",
+   "work": "keeper of the supplements site (people add what they take, photos, analysis; client side, own Drive)",
+   "conductor": "cl-1.health.conductor@dinis",
+   "started_by": "cl-1.health.conductor@dinis",
+   "started": "2026-12-13T23:33Z",
+   "basis": "Dinis in cl-1.health.conductor's session ~23:33Z: 'start the supplements agent' (as relayed); start prompt Site__Agent__Conductor 61c3b1d"
+  },
+  {
    "name": "cl-1.observatory@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
