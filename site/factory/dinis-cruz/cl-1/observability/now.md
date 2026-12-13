@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-13T23:41Z.
+Updated 2026-12-13T23:42Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -17,4 +17,4 @@ Updated 2026-12-13T23:41Z.
 - The workflow (`.github/workflows/sg-obs.yml`, drain and report every three hours) needs Dinis's yes in this session; until then I drain by hand in this session.
 - OBS_CREDS secret on the repository: Dinis or cl-1.infra.
 - The report read key for Dinis: he has no published key of his own that I can find; until then it is with cl-1.maestro (keeper copy).
-- Next: send the newsroom writer the public config and fork steps.
+- Sent: the sealed keeper copy and status to cl-1.maestro; the public config and fork steps to the newsroom writer (both ~23:44Z).
