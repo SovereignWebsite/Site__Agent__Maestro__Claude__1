@@ -56,4 +56,4 @@ Updated 2026-12-12T11:05Z.
 - 13 Dec 01:13Z: cl-1.gcp recycled to gen 2 (gen 1 at 596k; hand-over Site__Agent__GCP 6be6915). Live: sovereign-apps (External, Testing; Mail, Drive, Calendar clients), test sign-ins, verification pack.
 - 13 Dec 01:15Z: cl-1.gcp gen 1 archived after key swap (Site__Agent__GCP f53a87b checked); nothing unpushed; cost_usd 46.17 at 608k (get_session).
 - 13 Dec 08:12Z: cl-1.google.conductor recycled to gen 4 (gen 3 at 541k, ~20k per hourly round). Overnight: Site__Template__Health-Check landed to 54a90ce, reviewed and scanned; six improvement rounds; Dinis's morning list in its now.md; ChatGPT Note-CL-10 and -11 open.
-- 13 Dec 08:25Z: cl-1.google.conductor gen 3 archived after key swap (Site__Agent__Conductor 893eb60 checked; Platform 454b860, Product b859064, Template fe44f98; Signers passed); nothing unpushed; cost_usd 99.65 over the overnight loop (get_session).
+- 13 Dec 08:25Z: cl-1.google.conductor gen 3 archived after key swap (Site__Agent__Conductor 893eb60 checked; Platform 454b860, Product b859064, Template fe44f98; Signers passed); nothing unpushed; cost_usd 100.72 at 568k over the overnight loop (get_session at archive).
