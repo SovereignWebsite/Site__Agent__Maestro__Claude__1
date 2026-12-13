@@ -163,14 +163,16 @@
   },
   {
    "name": "cl-1.google.dev@dinis",
-   "generation": 2,
-   "session": "https://claude.ai/code/session_018yvwtMNQdHpUoU6rdcdxXZ",
+   "generation": 3,
+   "session": "https://claude.ai/code/session_018yvwtLk6ZxtTCWS8hzD6vK",
    "home": "SovereignWebsite/Site__Agent__Dev (cl-1/google-dev/)",
    "work": "Google platform cell developer: Google APIs, in the /api/latest and /api/vX/vX.Y/vX.Y.Z layout",
    "started": "2026-12-11T14:29Z",
    "basis": "Dinis in the cl-1.maestro session 11 Dec 14:26:06Z (event 86532779): 'yes we also need to a dedicated dev agent to that cell (focused on google and its APIs)'",
    "started_gen2": "2026-12-12T22:22:57Z",
-   "basis_gen2": "Dinis in gen 1's session 12 Dec 22:20:50Z (event 8f37d76d): 'I think you need to create a new generation session. So you clean and fresh, and then we start developing that Gmail connector, the Gmail pages there.' Gen 1 at 626k; gen 1 (session_018yvwtPsZrxKuvhqhMJP5po) archived after key hand-over"
+   "basis_gen2": "Dinis in gen 1's session 12 Dec 22:20:50Z (event 8f37d76d): 'I think you need to create a new generation session. So you clean and fresh, and then we start developing that Gmail connector, the Gmail pages there.' Gen 1 at 626k; gen 1 (session_018yvwtPsZrxKuvhqhMJP5po) archived after key hand-over",
+   "started_gen3": "2026-12-13T00:51:36Z",
+   "basis_gen3": "gen 2 at 617k asked for gen 3 (13 Dec 00:51Z)"
   },
   {
    "name": "cl-1.google.gmail@dinis",

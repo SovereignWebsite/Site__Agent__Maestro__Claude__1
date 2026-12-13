@@ -50,3 +50,4 @@ Updated 2026-12-12T11:05Z.
 - 13 Dec 00:44Z (corrected from 00:47Z, cl-1.jml): Dinis's blocked-status rule (🔴 title, tell the parent; in cl-1.infra's session ~00:44Z) added to role.md and the cell-conductor skill; asked cl-1.infra to add it to the IaC agent-template CLAUDE.md and cl-1.jml to its start-prompt templates.
 - 13 Dec 00:46Z: cl-1.jml added the blocked-status rule to its templates and check-joiner (Site__Agent__JML f835caa, WARN until adopted). cl-1.infra's IaC template change staged, refused by its permission check: waits on Dinis's yes in its session.
 - 13 Dec 00:48Z: cl-1.google.conductor recycled to gen 3 (gen 2 at ~570k); Dinis authorised overnight landing of the health check queue in gen 2's session (~00:47Z).
+- 13 Dec 00:52Z: cl-1.google.dev recycled to gen 3 (gen 2 at 617k after about 2.5 hours; hand-over Site__Agent__Dev b196b86).
