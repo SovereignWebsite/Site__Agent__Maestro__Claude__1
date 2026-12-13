@@ -214,6 +214,24 @@
    "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor"
   },
   {
+   "name": "cl-1.observatory@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
+   "home": "SovereignWebsite/Site__Agent__Maestro (cl-1/observatory/; page site/observatory/)",
+   "work": "Agent Observatory: daily delta collector, public allowlisted export, maestro.agents.sovereignweb.site/observatory/",
+   "started": "2026-12-13T23:26Z",
+   "basis": "Dinis in cl-1.maestro's session 13 Dec about 23:25Z: 'Yes to 3 observability questions'"
+  },
+  {
+   "name": "cl-1.observability@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo",
+   "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1 (cl-1/observability/) until Site__Template__Observability exists",
+   "work": "anonymous site observability template and vaults that sites fork; first the newsroom",
+   "started": "2026-12-13T23:27Z",
+   "basis": "Dinis in cl-1.maestro's session 13 Dec about 23:25Z: 'Yes to 3 observability questions'; request relayed by the newsroom writer (21:50Z)"
+  },
+  {
    "name": "cl-1.google.tools@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
