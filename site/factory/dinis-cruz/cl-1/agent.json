@@ -143,8 +143,8 @@
   },
   {
    "name": "cl-1.google.conductor@dinis",
-   "generation": 3,
-   "session": "https://claude.ai/code/session_018yvwtPidqe2jCkk93yQXzA",
+   "generation": 4,
+   "session": "https://claude.ai/code/session_018yvwtQGsLPzzFzLvMmsN8D",
    "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/google/)",
    "work": "Google platform cell: map and clean up Google services; no-backend Google sign-up PoC (cell repository AgileCell__Platform__Google to be created by cl-1.infra)",
    "started": "2026-12-11T14:22Z",
@@ -152,7 +152,9 @@
    "started_gen2": "2026-12-12T22:55:59Z",
    "basis_gen2": "Dinis in gen 1's session about 22:55Z: 'yes, recycle to gen 2' (relayed by gen 1); gen 1 at about 800k",
    "started_gen3": "2026-12-13T00:47:25Z",
-   "basis_gen3": "gen 2 at about 570k asked for gen 3 (13 Dec 00:47Z); Dinis authorised overnight landing of the health check queue in gen 2's session (~00:47Z, 'Yes, land all as they pass')"
+   "basis_gen3": "gen 2 at about 570k asked for gen 3 (13 Dec 00:47Z); Dinis authorised overnight landing of the health check queue in gen 2's session (~00:47Z, 'Yes, land all as they pass')",
+   "started_gen4": "2026-12-13T08:11:31Z",
+   "basis_gen4": "gen 3 at 541k asked for gen 4 (13 Dec 08:11Z)"
   },
   {
    "name": "cl-1.google.tools@dinis",
