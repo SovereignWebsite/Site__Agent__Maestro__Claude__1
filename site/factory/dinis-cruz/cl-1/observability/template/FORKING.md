@@ -11,6 +11,7 @@ Two ways. **A (recommended): your site in this repository.** cl-1.observability 
    <script>/* the contents of client/sg-obs.js, unchanged */</script>
    ```
    Drop the `about` key if you like; keep everything else as it is. Pin the snippet in your build checks: its sha256 is listed in `client/SHA256SUMS`; a changed snippet is a new version, reviewed here first.
+   Or, if your site loads its assets by `src` (the newsroom does): serve `sg-obs.js` unchanged as a file on your own host, with its sha256 pinned, and a small same-host script before it that sets `window.SG_OBS_CONFIG = {...}`. Load the config script first and both in the same way (both plain, or both `defer`), so the config is set before sg-obs.js runs. Both are first-party files, so no third-party host is involved.
 3. **Content-Security-Policy**, if your pages have one: `connect-src` must allow `https://dev.send.sgraph.ai` (your subscribe form may already need it); inline scripts need your existing hash or nonce rule to cover the snippet.
 4. **Say so on your pages.** Put the text of `text/disclosure.md` on your meter (or privacy) page and about page, with `<span data-sg-obs-switch></span>` where readers should find the Pause switch.
 5. **Reading tools (optional).** If your pages have the reading strip and meter, keep `"reading"` in the config; the snippet then adds sections read, the share read and meter ratings to the `read` note. Without them, leave `"reading"` out.
