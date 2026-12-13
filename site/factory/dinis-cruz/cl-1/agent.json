@@ -171,6 +171,16 @@
    "basis": "Dinis in cl-1.google.conductor's session 13 Dec 13:05:06Z (event 117abb08, go to market, three sites) and 13:23:11Z (event 1aa00cca): 'can you ask the conductor to start the cell, the agile cell, and start onboarding the agents ... add a fourth one ... based on supplements'"
   },
   {
+   "name": "cl-1.health.template@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ",
+   "home": "SovereignWebsite/Site__Template__Health-Check (keeper area)",
+   "work": "dedicated keeper of the health check app (Site__Template__Health-Check, AgileCell__Product__Health-Check), in the Sovereignty Health cell",
+   "conductor": "cl-1.health.conductor@dinis",
+   "started": "2026-12-13T18:25Z",
+   "basis": "Dinis in cl-1.google.conductor's session 13 Dec 18:24:47Z (event de95715e): 'Ok, so we need now to move this I to a dedicated agent for this health-check and put it in an agile team, can you coordinate with the maestro on that'"
+  },
+  {
    "name": "cl-1.google.tools@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
