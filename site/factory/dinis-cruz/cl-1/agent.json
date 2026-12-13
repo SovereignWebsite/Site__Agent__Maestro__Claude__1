@@ -224,8 +224,8 @@
   },
   {
    "name": "cl-1.google.dev@dinis",
-   "generation": 3,
-   "session": "https://claude.ai/code/session_018yvwtLk6ZxtTCWS8hzD6vK",
+   "generation": 4,
+   "session": "https://claude.ai/code/session_018yvwtP8WGUs4gEnt42WgGQ",
    "home": "SovereignWebsite/Site__Agent__Dev (cl-1/google-dev/)",
    "work": "Google platform cell developer: Google APIs, in the /api/latest and /api/vX/vX.Y/vX.Y.Z layout",
    "started": "2026-12-11T14:29Z",
@@ -233,7 +233,9 @@
    "started_gen2": "2026-12-12T22:22:57Z",
    "basis_gen2": "Dinis in gen 1's session 12 Dec 22:20:50Z (event 8f37d76d): 'I think you need to create a new generation session. So you clean and fresh, and then we start developing that Gmail connector, the Gmail pages there.' Gen 1 at 626k; gen 1 (session_018yvwtPsZrxKuvhqhMJP5po) archived after key hand-over",
    "started_gen3": "2026-12-13T00:51:36Z",
-   "basis_gen3": "gen 2 at 617k asked for gen 3 (13 Dec 00:51Z)"
+   "basis_gen3": "gen 2 at 617k asked for gen 3 (13 Dec 00:51Z)",
+   "started_gen4": "2026-12-13T19:00:08Z",
+   "basis_gen4": "gen 3 at about 707k (13 Dec 18:58Z); hand-over Site__Agent__Dev fc77b92"
   },
   {
    "name": "cl-1.google.gmail@dinis",
