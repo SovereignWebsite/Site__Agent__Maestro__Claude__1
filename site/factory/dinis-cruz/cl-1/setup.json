@@ -39,7 +39,7 @@
   "signing_fingerprint": "sha256:8809a187b8d55205",
   "previous_generations": "gen 1 key superseded in a2b7c6b"
  },
- "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83c\udfbc cl-1.maestro@dinis (gen 2)",
+ "title": "🟢 ▶️ 🎼 cl-1.maestro@dinis (gen 2)",
  "wake": "none yet; woken by Dinis or by messages",
  "budget": {
   "owner": "Dinis Cruz",
@@ -95,7 +95,16 @@
     "verified": "2026-12-11T19:51Z, clone opens",
     "basis": "backup holding by the maestro; first attempt d41dc6c refused (unsigned, not a clone key)"
    }
-  ]
+  ],
+  "observability-newsroom": {
+   "what": "newsroom.sgit.ai observability keeper credentials (data vault h8ih7chr, report vault 0sjlrimv: vault, enum and read keys, lane tokens)",
+   "from": "cl-1.observability@dinis",
+   "sealed_to": "sha256:1f20cd34302e8a74",
+   "received": "2026-12-13T23:43Z via send_message",
+   "stored": "~/.sg-send/vault-keys/observability-newsroom-2026-12-13.enc (sealed, 0600)",
+   "checked": "decrypts with my key; sender signature not verified (sgit pki import rejects the site/keys file format)",
+   "rule": "re-seal to a successor of cl-1.observability or to Dinis's own published key only"
+  }
  },
  "licence": {
   "file": "",
