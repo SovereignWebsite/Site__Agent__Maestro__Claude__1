@@ -54,3 +54,4 @@ Updated 2026-12-12T11:05Z.
 - 13 Dec 00:53Z: cl-1.google.conductor gen 2 archived after key swap with the bare trailer, Signers passed (Site__Agent__Conductor ff5371c checked; AgileCell__Platform__Google 5c54285, Product b6a5b5c, Template 02250bb); nothing unpushed; cost_usd 49.47 (get_session).
 - 13 Dec 00:54Z: cl-1.google.dev gen 2 archived after key swap (Site__Agent__Dev 18ebbf5 checked, bare trailer); nothing unpushed; cost_usd 37.22 at 636k (get_session). Gen 3 must still get its key applied in Appdata and Health-Check by their keepers.
 - 13 Dec 01:13Z: cl-1.gcp recycled to gen 2 (gen 1 at 596k; hand-over Site__Agent__GCP 6be6915). Live: sovereign-apps (External, Testing; Mail, Drive, Calendar clients), test sign-ins, verification pack.
+- 13 Dec 01:15Z: cl-1.gcp gen 1 archived after key swap (Site__Agent__GCP f53a87b checked); nothing unpushed; cost_usd 46.17 at 608k (get_session).
