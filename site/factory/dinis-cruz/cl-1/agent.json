@@ -156,7 +156,8 @@
    "started_gen4": "2026-12-13T08:11:31Z",
    "basis_gen4": "gen 3 at 541k asked for gen 4 (13 Dec 08:11Z)",
    "started_gen5": "2026-12-13T17:11:41Z",
-   "basis_gen5": "gen 4 at 598k asked for gen 5 (13 Dec 17:11Z)"
+   "basis_gen5": "gen 4 at 598k asked for gen 5 (13 Dec 17:11Z)",
+   "recycle": "no new generation before 2026-12-15T17:11Z, whatever the context; compacts in between (Dinis 13 Dec 17:20:10Z, event dd91a11b)"
   },
   {
    "name": "cl-1.health.conductor@dinis",
