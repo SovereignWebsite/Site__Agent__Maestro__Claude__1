@@ -131,13 +131,15 @@
   },
   {
    "name": "cl-1.gcp@dinis",
-   "generation": 1,
-   "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+   "generation": 2,
+   "session": "https://claude.ai/code/session_018yvwtR219hqQ9guepxWCxL",
    "home": "SovereignWebsite/Site__Agent__GCP (cl-1/gcp/)",
    "work": "Google Cloud guidance for account A cells (OAuth clients, domains, sign-in verification)",
    "started": "2026-12-11T13:01Z",
    "basis": "Dinis in the cl-1.maestro session, 11 Dec 13:01Z: 'Do we have a GCP agent here? Or if not, can you start one?' (the start prompt said 'morning'; corrected per cl-1.jml P7, Site__Agent__JML ff8700e)",
-   "note": "twin of cl-2.gcp@dinis (account B, gen 1 archived 8 Dec)"
+   "note": "twin of cl-2.gcp@dinis (account B, gen 1 archived 8 Dec)",
+   "started_gen2": "2026-12-13T01:12:54Z",
+   "basis_gen2": "gen 1 at 596k asked for gen 2 (13 Dec 01:12Z)"
   },
   {
    "name": "cl-1.google.conductor@dinis",
