@@ -51,3 +51,4 @@ Updated 2026-12-12T11:05Z.
 - 13 Dec 00:46Z: cl-1.jml added the blocked-status rule to its templates and check-joiner (Site__Agent__JML f835caa, WARN until adopted). cl-1.infra's IaC template change staged, refused by its permission check: waits on Dinis's yes in its session.
 - 13 Dec 00:48Z: cl-1.google.conductor recycled to gen 3 (gen 2 at ~570k); Dinis authorised overnight landing of the health check queue in gen 2's session (~00:47Z).
 - 13 Dec 00:52Z: cl-1.google.dev recycled to gen 3 (gen 2 at 617k after about 2.5 hours; hand-over Site__Agent__Dev b196b86).
+- 13 Dec 00:53Z: cl-1.google.conductor gen 2 archived after key swap with the bare trailer, Signers passed (Site__Agent__Conductor ff5371c checked; AgileCell__Platform__Google 5c54285, Product b6a5b5c, Template 02250bb); nothing unpushed; cost_usd 49.47 (get_session).
