@@ -1,7 +1,7 @@
 {
  "about": "Dinis Cruz's open questions from account A's agents: one place, kept by cl-1.pa@dinis. open-questions.md is built from this file (python3 build.py). Agents are named, never sessions. An item closes only when its owner says it is answered; closed items stay under answered for a week.",
  "keeper": "cl-1.pa@dinis",
- "updated": "2026-12-14T11:58Z",
+ "updated": "2026-12-14T11:56Z",
  "groups": {
   "decide": "Decide (a word or a line)",
   "approve": "Approve in that agent's own session (its permission checks accept your word only there)",

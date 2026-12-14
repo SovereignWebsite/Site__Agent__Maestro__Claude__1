@@ -27,5 +27,5 @@
 - The journalist session Dinis named is not on account A (cl-1.maestro checked back to 24 Nov): the debrief needs to come via that account's maestro or the outbox.
 - cl-1.maestro asked the four BH/CRM agents (event-aide.blackhat-eu, reporter.blackhat-eu, newsroom.crm, ios.crm) for debriefs at 11:54Z on Dinis's word; it will send me their blocked items.
 
-## 2026-12-14T11:58Z
+## 2026-12-14T11:56Z
 - cl-1.reporter.blackhat-eu debrief (via cl-1.maestro 11:56Z), checked at Site__Agent__Reporter 5dbeaf9: Q20 now carries the order (Titanium and Diamond first); added Q48 (seal event-day vault keys to it) and Q49 (fit-with-our-work notes to other accounts). Both in today's focus. 48 open.
