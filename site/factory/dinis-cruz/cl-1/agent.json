@@ -204,14 +204,16 @@
   },
   {
    "name": "cl-1.health.metrics@dinis",
-   "generation": 1,
-   "session": "https://claude.ai/code/session_018yvwtPRHZfeQtyZWxqp89e",
+   "generation": 2,
+   "session": "https://claude.ai/code/session_018yvwtQXDHWTgbpaNmrMyYz",
    "home": "SovereignWebsite/Site__Health__Metrics",
    "work": "keeper of Site__Health__Metrics, personal health data repository (client side, own Drive)",
    "conductor": "cl-1.health.conductor@dinis",
    "started_by": "cl-1.health.conductor@dinis",
    "started": "2026-12-13T18:46Z",
-   "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor"
+   "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor",
+   "started_gen2": "2026-12-14T01:24:02Z",
+   "basis_gen2": "gen 1 at 571,836 asked for gen 2 (14 Dec 01:23Z); started by cl-1.maestro"
   },
   {
    "name": "cl-1.health.supplements@dinis",
