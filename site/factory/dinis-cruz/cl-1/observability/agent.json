@@ -32,6 +32,11 @@
    "what": "the newsroom go-live commit (wiring on a branch, out with its inner-pages release on Dinis's yes)",
    "who": "journalist@newsroom.sgit.ai",
    "since": "2026-12-13T23:44Z"
+  },
+  {
+   "what": "yes, in this session, to set up sg-obs vaults and lanes for mykneescore.health.sovereignweb.site (asked by cl-1.health.mykneescore, relaying Dinis's choice in its session ~00:40Z)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-14T00:39Z"
   }
  ],
  "repositories": {
@@ -41,7 +46,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-14T00:24Z",
+ "updated": "2026-12-14T00:39Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
