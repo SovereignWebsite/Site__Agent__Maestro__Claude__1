@@ -1,7 +1,7 @@
 {
  "about": "Dinis Cruz's open questions from account A's agents: one place, kept by cl-1.pa@dinis. open-questions.md is built from this file (python3 build.py). Agents are named, never sessions. An item closes only when its owner says it is answered; closed items stay under answered for a week.",
  "keeper": "cl-1.pa@dinis",
- "updated": "2026-12-14T11:58Z",
+ "updated": "2026-12-14T12:44Z",
  "groups": {
   "decide": "Decide (a word or a line)",
   "approve": "Approve in that agent's own session (its permission checks accept your word only there)",
@@ -87,7 +87,8 @@
    "asked_by": "cl-1.google.dev, cl-1.health.template",
    "answer_in": "cl-1.health.template",
    "since": "2026-12-14T06:37Z",
-   "source": "Site__Agent__Dev google-dev/reviews/Site__Template__Health-Check/fc80ebf-b10-questions.md; cl-1.health.template now.md 09:12Z"
+   "source": "Site__Agent__Dev google-dev/reviews/Site__Template__Health-Check/fc80ebf-b10-questions.md; cl-1.health.template now.md 09:12Z",
+   "may_close": "Its adviser suggests encrypting only once the data key is wrapped or moved out of app data; may close by that change."
   },
   {
    "id": "Q10",
@@ -195,7 +196,8 @@
    "asked_by": "cl-1.decisions (item 1)",
    "answer_in": "cl-1.services.conductor (asked of an earlier generation; now gen 3)",
    "since": "2026-12-08T18:27Z",
-   "source": "Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 1"
+   "source": "Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 1",
+   "may_close": "Asked of the services conductor's gen 1; the current generation may no longer need it."
   },
   {
    "id": "Q23",
@@ -231,7 +233,8 @@
    "asked_by": "cl-1.decisions (item 4), cl-1.services.conductor gen 3",
    "answer_in": "cl-1.productions.sovereign-creation (cl-1.decisions) or cl-1.services.conductor (its own record)",
    "since": "2026-12-08T18:27Z",
-   "source": "Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 4(ii); services/agent.json (6228c92)"
+   "source": "Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 4(ii); services/agent.json (6228c92)",
+   "may_close": "Two agents list the same tag push (cl-1.decisions and cl-1.services.conductor); one push answers both."
   },
   {
    "id": "Q27",
@@ -402,7 +405,8 @@
    "asked_by": "cl-1.promptugal.editor",
    "answer_in": "cl-1.promptugal.editor",
    "since": "2026-12-13T17:07Z",
-   "source": "PrompTugal__Agent__Editor promptugal-editor/now.md and status/index.html (c4a09c7); Site__Agent__Conductor services/now.md (6228c92)"
+   "source": "PrompTugal__Agent__Editor promptugal-editor/now.md and status/index.html (c4a09c7); Site__Agent__Conductor services/now.md (6228c92)",
+   "may_close": "Probably already answered for the vault quote part: the services conductor records \"Dinis keeps the quotes\" (12 Dec); s36 stays open."
   },
   {
    "id": "Q46",
@@ -474,7 +478,8 @@
    "asked_by": "cl-1.newsroom.crm",
    "answer_in": "cl-1.newsroom.crm",
    "since": "2026-12-14T11:56Z",
-   "source": "Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09)"
+   "source": "Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09)",
+   "may_close": "Moot unless you want Black Hat contacts in the newsletter."
   },
   {
    "id": "Q54",
@@ -572,5 +577,14 @@
    "Not processed in lw6wfak9: day 1's rebuilt map never pushed; day 1, 23 of 31 people without a draft; day 2, 5 without a draft, 10 with no email; day 3, 8 unsent drafts. Any agent doing this needs that vault key sealed to it and your yes (cl-1.newsroom.crm debrief, P5 and P6).",
    "Event-day notes vault 491abuv8 (bhe26-notes) covers 8 Dec only; cl-1.maestro holds its key (checked). F-0029 (posts and videos on your session recording) is on hold by you until the CRM flow is in place, and also needs the recording."
   ]
+ },
+ "today": {
+  "ids": [
+   "Q50",
+   "Q01",
+   "Q06",
+   "Q07"
+  ],
+  "note": "Suggested by cl-1.pa from your focus words, most urgent first; change it with one line. Q50 has a deadline (15 Dec 23:59Z); Q01 is one word and restarts cl-1.health.template's paused hourly work; Q06 and Q07 are My Knee Score."
  }
 }

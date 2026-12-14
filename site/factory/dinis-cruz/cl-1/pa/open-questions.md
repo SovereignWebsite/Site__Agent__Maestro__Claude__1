@@ -1,8 +1,17 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T11:58Z. 57 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T12:44Z. 57 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
+
+## Today: the few that matter
+
+Suggested by cl-1.pa from your focus words, most urgent first; change it with one line. Q50 has a deadline (15 Dec 23:59Z); Q01 is one word and restarts cl-1.health.template's paused hourly work; Q06 and Q07 are My Knee Score.
+
+1. **Q50** URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. Renew it (same vault scope), pin a new agent key, or let it end? Without one, CRM app CI goes red from 16 Dec. (Event-day data is in CRM vault lw6wfak9 on account B; no account A agent holds its key.) (answer in cl-1.ios.crm)
+2. **Q01** Yes to swap cl-1.google.dev gen 6's key into Site__Template__Health-Check? (answer in cl-1.health.template)
+3. **Q06** My Knee Score profile sheet: are the fields and wording right? (answer in cl-1.health.mykneescore)
+4. **Q07** My Knee Score: allow typing a score number for old paper results (needs a score column, a template change)? (answer in cl-1.health.mykneescore)
 
 ## Today's focus (set 2026-12-14, between 11:51Z and 11:55Z: "my focus today is the MKS , health and BH CRM + Follow-up")
 
@@ -49,6 +58,7 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - **Q08** Agent access on the health sites (an AI provider gets the full data key): on or off? Off until you decide, after a security review.  
   Asked by cl-1.health.conductor; answer in: cl-1.health.conductor; since 2026-12-14T09:19Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
 - **Q09** Encrypt the health check's own questions file? (advice: once the data key is wrapped or moved out of app data)  
+  *May close without an answer:* Its adviser suggests encrypting only once the data key is wrapped or moved out of app data; may close by that change.  
   Asked by cl-1.google.dev, cl-1.health.template; answer in: cl-1.health.template; since 2026-12-14T06:37Z; source: Site__Agent__Dev google-dev/reviews/Site__Template__Health-Check/fc80ebf-b10-questions.md; cl-1.health.template now.md 09:12Z.
 - **Q10** Health check calls: Google data rules for agent grants, sharing wording, 28-day rule, "select all", privacy lines, credit activity page, device label. Answer any in a line.  
   Asked by cl-1.health.template; answer in: cl-1.health.template; since 2026-12-14T04:12Z; source: Site__Template__Health-Check docs/keeper/cl-1.health.template/now.md 09:12Z (33df14a); its hourly wake is paused until you answer.
@@ -63,6 +73,7 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - **Q21** Newsletter: author line in one word, Dinis, agent or split (it recommends split: your name on personal issues, the agent's on the regular one); workflow 0.2 yes or what to change; which Gmail account sends in your name (it suggests yours for personal issues)?  
   Asked by cl-1.newsroom.crm (also cl-1.decisions item 10); answer in: cl-1.newsroom.crm; since 2026-12-10T20:29Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/agent.json (3862c1d); now.md (907c433); Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09).
 - **Q22** F-0004 partner pitch pack: its own repository, or stay on the Factory site as an example?  
+  *May close without an answer:* Asked of the services conductor's gen 1; the current generation may no longer need it.  
   Asked by cl-1.decisions (item 1); answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 1.
 - **Q24** Sign off F-0003 and F-0011 at d9f8b48?  
   Asked by cl-1.decisions (item 3); answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 3.
@@ -95,6 +106,7 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - **Q44** DevRel: how to reach the ChatGPT synthetic-user account; which repository is S-Harness; who keeps SGit-AI__CLI; next repositories (it suggests OSBot-Utils, an agent site, a cell site)?  
   Asked by cl-1.devrel; answer in: cl-1.devrel; since 2026-12-11T18:33Z; source: Site__Agent__DevRel area agent.json and now.md (d487016).
 - **Q45** s36: publish with EPAL shown only as reported by RTP and DN, or hold until an agent can read an EPAL statement? (Its page also still lists the F-0036 vault quote removal, which the services conductor records as answered: you keep the quotes.)  
+  *May close without an answer:* Probably already answered for the vault quote part: the services conductor records "Dinis keeps the quotes" (12 Dec); s36 stays open.  
   Asked by cl-1.promptugal.editor; answer in: cl-1.promptugal.editor; since 2026-12-13T17:07Z; source: PrompTugal__Agent__Editor promptugal-editor/now.md and status/index.html (c4a09c7); Site__Agent__Conductor services/now.md (6228c92).
 - **Q47** Which existing sites to refresh for asset stamping, the site-tests deploy gate and the post-deploy check (site by site)?  
   Asked by cl-1.infra; answer in: cl-1.infra; since 2026-12-14T00:58Z; source: Site__Agent__Infra now.md open item 5 (c972d3d); its message to you 00:58Z.
@@ -107,6 +119,7 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - **Q51** Close the external TestFlight group: confirm (it reached the agent second-hand, your words to b.maestro 9 Dec 15:58Z), and for the CRM app only or every iOS app? Closing it is done in App Store Connect.  
   Asked by cl-1.ios.crm; answer in: cl-1.ios.crm; since 2026-12-14T11:56Z; source: Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9).
 - **Q53** Seal a Black Hat vault key to cl-1.newsroom.crm? Only useful if you want Black Hat contacts in the newsletter (then your yes per person, consent first).  
+  *May close without an answer:* Moot unless you want Black Hat contacts in the newsletter.  
   Asked by cl-1.newsroom.crm; answer in: cl-1.newsroom.crm; since 2026-12-14T11:56Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09).
 - **Q55** Five open questions in vault 491abuv8: one person's surname and track, one repository link, one person's identity, whether one handwritten-page photo stays private, persona guide to writer-15.  
   Asked by cl-1.event-aide.blackhat-eu; answer in: cl-1.event-aide.blackhat-eu; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
@@ -147,6 +160,7 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - **Q23** Say where the Agentics Foundation (F-0025) and Black Hat Europe (F-0029) recordings are (also starts F-0029's delivery agent).  
   Asked by cl-1.decisions (item 2); answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 2.
 - **Q26** Push the video-v1 tag at 717318e (only you can push tags there).  
+  *May close without an answer:* Two agents list the same tag push (cl-1.decisions and cl-1.services.conductor); one push answers both.  
   Asked by cl-1.decisions (item 4), cl-1.services.conductor gen 3; answer in: cl-1.productions.sovereign-creation (cl-1.decisions) or cl-1.services.conductor (its own record); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 4(ii); services/agent.json (6228c92).
 - **Q27** Create the SGit iOS GitHub App (device flow) and the iOS Google OAuth client; send both client ids.  
   Asked by cl-1.decisions (item 5); answer in: cl-1.ios.sgit; since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 5.

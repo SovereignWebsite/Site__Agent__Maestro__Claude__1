@@ -41,3 +41,6 @@
 
 ## 2026-12-14T12:00Z
 - cl-1.observatory's summary for Dinis (sent 12:00Z) relayed to him: data as of 11:58Z; the 04:23Z scheduled run did not fire (GitHub skipped the new workflow's first schedule); run by hand 11:56Z (live runs.jsonl shows it, checked 12:00Z) and a full re-read 11:58Z after a decision-date fix (b52c301). It watches tomorrow's 04:23Z run.
+
+## 2026-12-14T12:44Z
+- Dinis shared https://newsroom.sgit.ai/articles/a-pa-for-my-attention.md (read in full). It is about cl-8's personal assistant (cl-8.personal-assistant, started 11 Dec, list attention.json schema pa.attention/0.2), not about me; its ideas apply. Applied now: a "Today: the few that matter" section (four, suggested from his focus words, he changes it) and "may close without an answer" notes on five items. Not yet done, asked of Dinis: a daily report (time?), and aligning my JSON with cl-8's pa.attention/0.2 so the account PAs can work together (via cl-1.maestro, since cl-8 is another account).

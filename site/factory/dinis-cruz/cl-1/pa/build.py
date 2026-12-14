@@ -5,6 +5,12 @@ d = json.load(open(os.path.join(here, "open-questions.json")))
 out = ["# Dinis's open questions (account A)", "",
        f"Kept by {d['keeper']}. Updated {d['updated']}. {len(d['open'])} open. Source of truth: [open-questions.json](open-questions.json).", "",
        "Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.", ""]
+t = d.get("today")
+if t:
+    byid0 = {i["id"]: i for i in d["open"]}
+    out += ["## Today: the few that matter", "", t["note"], ""]
+    out += [f"{n}. **{x}** {byid0[x]['question']} (answer in {byid0[x]['answer_in']})" for n, x in enumerate(t["ids"], 1) if x in byid0]
+    out.append("")
 f = d.get("focus")
 if f:
     byid = {i["id"]: i for i in d["open"]}
@@ -18,6 +24,7 @@ for g, title in d["groups"].items():
     out += [f"## {title}", ""]
     for i in items:
         out.append(f"- **{i['id']}** {i['question']}  ")
+        if i.get("may_close"): out.append(f"  *May close without an answer:* {i['may_close']}  ")
         out.append(f"  Asked by {i['asked_by']}; answer in: {i['answer_in']}; since {i['since']}; source: {i['source']}.")
     out.append("")
 out += ["## Answered (kept a week)", ""]
