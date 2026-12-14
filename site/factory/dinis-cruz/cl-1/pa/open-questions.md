@@ -1,8 +1,25 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T11:52Z. 17 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T12:05Z. 46 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
+
+## Today's focus (set 2026-12-14T11:58Z: "my focus today is the MKS , health and BH CRM + Follow-up")
+
+- Q03: Visit counts on the health sites: yes to set up sg-obs vaults and lanes (My Knee Score asked first), and which pages count? (answer in cl-1.observability)
+- Q06: My Knee Score profile sheet: are the fields and wording right? (answer in cl-1.health.mykneescore)
+- Q07: My Knee Score: allow typing a score number for old paper results (needs a score column, a template change)? (answer in cl-1.health.mykneescore)
+- Q01: Yes to swap cl-1.google.dev gen 6's key into Site__Template__Health-Check? (answer in cl-1.health.template)
+- Q08: Agent access on the health sites (an AI provider gets the full data key): on or off? Off until you decide, after a security review. (answer in cl-1.health.conductor)
+- Q04: Top bar on the health family sites: combined, SovereignWeb plus family, or family only? (answer in cl-1.health.conductor)
+- Q05: Supplement Stack demo product notes: public? (answer in cl-1.health.conductor)
+- Q16: Supplements first sign-in check: open supplements/?check=1 (you or a person you pick). (answer in cl-1.health.conductor)
+- Q17: Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1). (answer in cl-1.health.conductor)
+- Q10: Health check calls: Google data rules for agent grants, sharing wording, 28-day rule, "select all", privacy lines, credit activity page, device label. Answer any in a line. (answer in cl-1.health.template)
+- Q18: Scan a health check grant QR with a phone. (answer in cl-1.health.template)
+- Q09: Encrypt the health check's own questions file? (advice: once the data key is wrapped or moved out of app data) (answer in cl-1.health.template)
+- Q19: Name for the security industry agent: Site__Agent__Security__Industry__Analyst (its suggestion)? (answer in cl-1.reporter.blackhat-eu)
+- Q20: Start the Black Hat Europe company research? (answer in cl-1.reporter.blackhat-eu)
 
 ## Decide (a word or a line)
 
@@ -24,6 +41,48 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.maestro, cl-1.observatory; answer in: cl-1.observatory; since 2026-12-14T01:28Z; source: cl-1.observatory's message to you, 01:28Z; cl-1.maestro's list.
 - **Q12** Observatory (optional): commit log kept all in Git, 3 months then a vault, or daily summaries after 30 days? A proper share card (quote first)? Private repositories stay invisible (its advice)?  
   Asked by cl-1.observatory; answer in: cl-1.observatory; since 2026-12-14T01:28Z; source: cl-1.observatory's message to you, 01:28Z.
+- **Q19** Name for the security industry agent: Site__Agent__Security__Industry__Analyst (its suggestion)?  
+  Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-09T16:44Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); restart.md (75b8e1b).
+- **Q20** Start the Black Hat Europe company research?  
+  Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-09T16:44Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); now.md (059ac55).
+- **Q21** Newsletter: approve workflow 0.2; which Gmail account sends in your name (it suggests yours for personal issues); what goes on the author line (your name on personal issues, the agent's on the regular one)?  
+  Asked by cl-1.newsroom.crm (also cl-1.decisions item 10); answer in: cl-1.newsroom.crm; since 2026-12-10T20:29Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/agent.json (3862c1d); now.md (907c433).
+- **Q22** F-0004 partner pitch pack: its own repository, or stay on the Factory site as an example?  
+  Asked by cl-1.decisions (item 1); answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 1.
+- **Q24** Sign off F-0003 and F-0011 at d9f8b48?  
+  Asked by cl-1.decisions (item 3); answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 3.
+- **Q25** Sign off F-0030 Yours to Keep at f3894b2?  
+  Asked by cl-1.decisions (item 4), cl-1.services.conductor gen 3; answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-11T14:41Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 4(i); Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/now.md (6228c92).
+- **Q29** F-0035 secure file transfer review: sign or amend your opinionated view (pin 1bd804a)?  
+  Asked by cl-1.decisions (item 13), cl-1.services.conductor gen 3; answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-11T16:57Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 13(i); Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/now.md (6228c92).
+- **Q30** Sign off F-0036 Predictions 2027 at 1c212fd?  
+  Asked by cl-1.decisions (item 13), cl-1.services.conductor gen 3; answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-11T21:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 13(ii); Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/now.md (6228c92).
+- **Q32** Names: agent sdlc.semgrep and the licence Licence to Push (Licence to Code later)?  
+  Asked by cl-1.security.semgrep; answer in: cl-1.security.semgrep; since 2026-12-10T16:00Z; source: Site__Agent__Security site/factory/dinis-cruz/cl-1/semgrep/licence-to-push.md (93a2d88); agent.json (45d49c8).
+- **Q33** Next steps: shape Licence to Push with cl-1.licence-to-operate, and cl-1.infra adds a warn-only 'attested' check in IaC (later required on dev)?  
+  Asked by cl-1.security.semgrep; answer in: cl-1.security.semgrep; since 2026-12-10T16:00Z; source: Site__Agent__Security site/factory/dinis-cruz/cl-1/semgrep/licence-to-push.md (93a2d88); restart.md (7d12616).
+- **Q34** Go ahead with S-09, the full SG/Send security review, and set its licence (targets, techniques, window, private place for findings)?  
+  Asked by cl-1.security.semgrep; answer in: cl-1.security.semgrep; since 2026-12-10T20:30Z; source: Site__Agent__Security site/factory/dinis-cruz/cl-1/semgrep/now.md (b2c3680).
+- **Q35** HashiCorp bulletin: which repositories to inventory for HashiCorp-related secrets, and may it start?  
+  Asked by cl-1.security.incident; answer in: cl-1.security.incident; since 2026-12-12T02:05Z; source: Site__Agent__Security site/factory/dinis-cruz/cl-1/security-incident/agent.json (475b182).
+- **Q36** HashiCorp: rotate secrets now, or inventory now and rotate on HashiCorp's word?  
+  Asked by cl-1.security.incident; answer in: cl-1.security.incident; since 2026-12-12T02:06Z; source: Site__Agent__Security site/factory/dinis-cruz/cl-1/security-incident/incident-log.md (6ab37cc).
+- **Q37** HashiCorp: did they notify you directly as an impacted customer? Do you use HCP Terraform, or only self-managed Terraform and Vault (then out of scope)?  
+  Asked by cl-1.security.incident; answer in: cl-1.security.incident; since 2026-12-12T02:06Z; source: Site__Agent__Security site/factory/dinis-cruz/cl-1/security-incident/now.md (475b182); its message to you 02:06Z 12 Dec.
+- **Q38** Higgsfield cover images for F-0030, F-0035 and F-0036: one per site, or none? (your voice reply read "Yes, we won't cover images")  
+  Asked by cl-1.services.conductor, cl-1.decisions (item 15); answer in: cl-1.services.conductor; since 2026-12-12T03:24Z; source: Site__Agent__Conductor services/restart.md (6228c92); its message to you 13:26Z 13 Dec.
+- **Q39** SG/Send 10 Mar investor one-pager: confirm or withdraw its customer, tier and fundraising figures before the F-0035 review uses them?  
+  Asked by cl-1.send.conductor; answer in: cl-1.send.conductor; since 2026-12-11T16:34Z; source: Site__Agent__Conductor send/facts/sg-send-facts-for-f-0035.md (6228c92); its message to you 16:34Z 11 Dec.
+- **Q41** Keep the three token issues in the public SG/Send product-map.md?  
+  Asked by cl-1.send.conductor; answer in: cl-1.send.conductor; since 2026-12-10T20:31Z; source: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/send/agent.json (6228c92).
+- **Q42** Threat-model first: the Google platform cell, the health check, or SG/Send?  
+  Asked by cl-1.appsec.threat-modeling; answer in: cl-1.appsec.threat-modeling; since 2026-12-11T21:12Z; source: Site__Agent__AppSec-Threat-Modeling appsec-threat-modeling/agent.json (d485104).
+- **Q44** DevRel: how to reach the ChatGPT synthetic-user account; which repository is S-Harness; who keeps SGit-AI__CLI; next repositories (it suggests OSBot-Utils, an agent site, a cell site)?  
+  Asked by cl-1.devrel; answer in: cl-1.devrel; since 2026-12-11T18:33Z; source: Site__Agent__DevRel area agent.json and now.md (d487016).
+- **Q45** s36: publish with EPAL shown only as reported by RTP and DN, or hold until an agent can read an EPAL statement? (Its page also still lists the F-0036 vault quote removal, which the services conductor records as answered: you keep the quotes.)  
+  Asked by cl-1.promptugal.editor; answer in: cl-1.promptugal.editor; since 2026-12-13T17:07Z; source: PrompTugal__Agent__Editor promptugal-editor/now.md and status/index.html (c4a09c7); Site__Agent__Conductor services/now.md (6228c92).
+- **Q47** Which existing sites to refresh for asset stamping, the site-tests deploy gate and the post-deploy check (site by site)?  
+  Asked by cl-1.infra; answer in: cl-1.infra; since 2026-12-14T00:58Z; source: Site__Agent__Infra now.md open item 5 (c972d3d); its message to you 00:58Z.
 
 ## Approve in that agent's own session (its permission checks accept your word only there)
 
@@ -33,6 +92,12 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.observability; answer in: cl-1.observability; since 2026-12-13T23:41Z; source: this repository, cl-1/observability/agent.json waiting_on (23fb7b4).
 - **Q03** Visit counts on the health sites: yes to set up sg-obs vaults and lanes (My Knee Score asked first), and which pages count?  
   Asked by cl-1.health.conductor, cl-1.health.mykneescore, cl-1.observability; answer in: cl-1.observability; since 2026-12-14T00:39Z; source: cl-1/observability/agent.json waiting_on; Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
+- **Q31** F-0040 health check videos: yes to the video 1 quote (about 0.68 USD of ElevenLabs music), which ElevenLabs account and plan, and a new or an existing production agent to make them?  
+  Asked by cl-1.decisions (item 16), cl-1.services.conductor gen 3; answer in: cl-1.services.conductor; since 2026-12-13T13:08Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 16; Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/now.md (6228c92); its message to you 13:09Z 13 Dec.
+- **Q40** Start cl-1.send.dev and cl-1.send.website on account A?  
+  Asked by cl-1.send.conductor; answer in: cl-1.send.conductor; since 2026-12-10T20:31Z; source: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/send/agent.json (6228c92).
+- **Q46** Add the module-preload feature to the site seed?  
+  Asked by cl-1.infra; answer in: cl-1.infra; since 2026-12-14T01:26Z; source: Site__Agent__Infra now.md item 15 (c972d3d); its message to you 01:26Z.
 
 ## Do yourself
 
@@ -46,6 +111,16 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.health.conductor; answer in: cl-1.health.conductor; since 2026-12-14T06:00Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
 - **Q18** Scan a health check grant QR with a phone.  
   Asked by cl-1.health.template; answer in: cl-1.health.template; since 2026-12-14T09:12Z; source: Site__Template__Health-Check docs/keeper/cl-1.health.template/now.md 09:12Z (33df14a).
+- **Q23** Say where the Agentics Foundation (F-0025) and Black Hat Europe (F-0029) recordings are (also starts F-0029's delivery agent).  
+  Asked by cl-1.decisions (item 2); answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 2.
+- **Q26** Push the video-v1 tag at 717318e (only you can push tags there).  
+  Asked by cl-1.decisions (item 4), cl-1.services.conductor gen 3; answer in: cl-1.productions.sovereign-creation (cl-1.decisions) or cl-1.services.conductor (its own record); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 4(ii); services/agent.json (6228c92).
+- **Q27** Create the SGit iOS GitHub App (device flow) and the iOS Google OAuth client; send both client ids.  
+  Asked by cl-1.decisions (item 5); answer in: cl-1.ios.sgit; since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 5.
+- **Q28** Low priority: fix the voicedebrief Actions setting that cancels queued macOS jobs at 15 minutes.  
+  Asked by cl-1.decisions (item 6); answer in: cl-1.ios.sgit; since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 6.
+- **Q43** Send the link to the emoji site (or its repository) that cg-1.devrel worked on.  
+  Asked by cl-1.devrel; answer in: cl-1.devrel; since 2026-12-13T13:45Z; source: its message to you 13:45Z 13 Dec (asked again 18:51Z).
 
 ## Answered (kept a week)
 

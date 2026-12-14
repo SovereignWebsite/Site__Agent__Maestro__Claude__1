@@ -5,6 +5,12 @@ d = json.load(open(os.path.join(here, "open-questions.json")))
 out = ["# Dinis's open questions (account A)", "",
        f"Kept by {d['keeper']}. Updated {d['updated']}. {len(d['open'])} open. Source of truth: [open-questions.json](open-questions.json).", "",
        "Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.", ""]
+f = d.get("focus")
+if f:
+    byid = {i["id"]: i for i in d["open"]}
+    out += [f"## Today's focus (set {f['set']}: \"{f['words']}\")", ""]
+    out += [f"- {x}: {byid[x]['question']} (answer in {byid[x]['answer_in']})" for x in f["ids"] if x in byid]
+    out.append("")
 for g, title in d["groups"].items():
     items = [i for i in d["open"] if i["group"] == g]
     if not items: continue
