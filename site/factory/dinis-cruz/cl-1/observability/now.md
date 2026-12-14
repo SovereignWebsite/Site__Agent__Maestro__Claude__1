@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-14T13:51Z.
+Updated 2026-12-14T16:53Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -16,6 +16,8 @@ Updated 2026-12-14T13:51Z.
 - 14 Dec 10:48Z: 124 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 97 reader views on 84 pages, 18 reads (up from 6), median 5.5 s visible; 92 desktop, 5 phone; sources: 85 none, 5 internal, 6 from www.google.com, 1 other. Apart: 54 reused-id, 28 googlebot, 26 bot, 14 webdriver. Daytime readers are appearing (search referrals, internal moves, reads rising), so the leaving note works; most 'direct' views still look automated.
 - 14 Dec 13:50Z: 125 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 147 reader views on 117 pages, 34 reads, median 13.5 s visible; 140 desktop, 7 phone; sources: 126 none, 13 internal, 6 www.google.com, 2 other. Apart: 59 reused-id, 39 bot, 31 googlebot, 22 webdriver.
 - 14 Dec ~13:28Z: answered cl-1.maestro's design question on append lanes as maestro inboxes (design only; nothing built).
+- 14 Dec 16:52Z: 72 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 183 reader views on 139 pages, 43 reads, median 13 s visible; 165 desktop, 15 phone, 3 tablet; sources: 152 none, 21 internal, 6 www.google.com, 4 other. Apart: 63 reused-id, 48 bot, 34 googlebot, 22 webdriver.
+- My Knee Score: relayed words from Dinis (15:01Z, 15:05Z, 15:12Z: separate private vault, shared later with the MKS team; no IP-related data; country without a third party?; GitHub Pages serves the site). Answered the agent (country by time zone as an opt-in v1.1, not built; SG/Send's own IP handling is theirs to confirm). Waiting on Dinis's word in this session.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
