@@ -8,7 +8,7 @@ Dinis, 14 Dec: compact this session rather than recycle it, because every child 
 - Key swaps: the old generation signs the new key in place, trailer exactly "Agent: <bare name>".
 - Times: run date -u before writing any time; never round up past the clock.
 - Cross-account: outbox in SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/cl-1/outbox/ (clone /home/user/site__agent__maestro).
-- Vault keys: sealed in ~/.sg-send/vault-keys/ (0600), listed in setup.json; never printed.
+- Vault keys: sealed in ~/.sg-send/vault-keys/ (0600), listed in setup.json; never printed. My inbox (maestro-inbox-cl-1, append lanes, one per maestro; tokens sealed in Site__Agent__Maestro cl-1/outbox/sealed/, 8af9f4a0): drain it with the enum key at each wake; seal its keys to a successor.
 
 # Restart: how cl-1.maestro gen 3 takes over from gen 2 (2026-12-07T12:51Z)
 

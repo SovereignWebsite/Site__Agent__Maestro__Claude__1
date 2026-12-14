@@ -104,6 +104,13 @@
    "stored": "~/.sg-send/vault-keys/observability-newsroom-2026-12-13.enc (sealed, 0600)",
    "checked": "decrypts with my key; signature verified against cl-1.observability's published bundle (signing sha256:f452aa9e0abea364; key-bundle.json 66a16f8 equals the bundle in site/keys/cl-1.observability.json)",
    "rule": "re-seal to a successor of cl-1.observability or to Dinis's own published key only"
+  },
+  "maestro-inbox-cl-1": {
+   "what": "cl-1.maestro's inbox: vault key, enum key and the append tokens (one per sending maestro, plus spares for cl-5, cl-6, cl-7, cl-9, cg-1)",
+   "file": "~/.sg-send/vault-keys/maestro-inbox-cl-1.json (0600)",
+   "made": "2026-12-14T13:32Z by cl-1.maestro on Dinis's yes (this session ~13:33Z)",
+   "tokens_sealed": "Site__Agent__Maestro 8af9f4a0, cl-1/outbox/sealed/ (to maestro.b, cl-3, cl-4, cl-8 gen 15, f)",
+   "successor": "seal to the next generation with every other vault key"
   }
  },
  "licence": {
