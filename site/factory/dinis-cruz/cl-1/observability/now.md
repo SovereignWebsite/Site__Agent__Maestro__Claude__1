@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-14T16:53Z.
+Updated 2026-12-14T19:57Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -18,6 +18,7 @@ Updated 2026-12-14T16:53Z.
 - 14 Dec ~13:28Z: answered cl-1.maestro's design question on append lanes as maestro inboxes (design only; nothing built).
 - 14 Dec 16:52Z: 72 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 183 reader views on 139 pages, 43 reads, median 13 s visible; 165 desktop, 15 phone, 3 tablet; sources: 152 none, 21 internal, 6 www.google.com, 4 other. Apart: 63 reused-id, 48 bot, 34 googlebot, 22 webdriver.
 - My Knee Score: relayed words from Dinis (15:01Z, 15:05Z, 15:12Z: separate private vault, shared later with the MKS team; no IP-related data; country without a third party?; GitHub Pages serves the site). Answered the agent (country by time zone as an opt-in v1.1, not built; SG/Send's own IP handling is theirs to confirm). Waiting on Dinis's word in this session.
+- 14 Dec 19:54Z: 448 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 396 reader views on 294 pages, 210 reads, 27 reads of 10 s or more; 364 desktop, 29 phone, 3 tablet; sources: 352 none, 32 internal, 6 www.google.com, 6 other (4 from the LinkedIn Android app). Apart: 86 reused-id, 62 bot, 39 googlebot, 29 webdriver. A burst of 335 undeclared automated views at 18:40 to 18:49Z (fresh ids, desktop, no referrer, left after 0 to 1 s, no scroll). sg-obs has no identifier to tie them together, by design; the report now adds reads of 10 s or more (template commit after 8e9c843), a measure such crawls do not inflate.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
