@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-14T10:49Z.
+Updated 2026-12-14T13:51Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -14,6 +14,8 @@ Updated 2026-12-14T10:49Z.
 - Found and fixed (template 8e9c843): one page-load id on 19 views across pages, screens and three hours, so an undeclared crawler with a fixed random source; the report now counts any id seen on more than one page as reused-id, apart from readers.
 - 14 Dec 07:46Z: 90 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 68 reader views on 62 pages, 6 reads, median 23.5 s visible; 63 desktop, 5 phone; 67 of 68 with no referrer, 1 internal. Apart: 36 reused-id, 24 googlebot, 16 bot, 10 webdriver. Reading: almost every 'reader' view arrives with no referrer and no internal navigation, which suggests most are still undeclared automated fetches, not people; reads stay low (6 of 68).
 - 14 Dec 10:48Z: 124 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 97 reader views on 84 pages, 18 reads (up from 6), median 5.5 s visible; 92 desktop, 5 phone; sources: 85 none, 5 internal, 6 from www.google.com, 1 other. Apart: 54 reused-id, 28 googlebot, 26 bot, 14 webdriver. Daytime readers are appearing (search referrals, internal moves, reads rising), so the leaving note works; most 'direct' views still look automated.
+- 14 Dec 13:50Z: 125 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 147 reader views on 117 pages, 34 reads, median 13.5 s visible; 140 desktop, 7 phone; sources: 126 none, 13 internal, 6 www.google.com, 2 other. Apart: 59 reused-id, 39 bot, 31 googlebot, 22 webdriver.
+- 14 Dec ~13:28Z: answered cl-1.maestro's design question on append lanes as maestro inboxes (design only; nothing built).
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
