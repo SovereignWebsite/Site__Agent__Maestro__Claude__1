@@ -1,0 +1,13 @@
+# now: cl-1.pa@dinis (gen 1)
+
+## 2026-12-14T11:12Z
+- Started by cl-1.maestro on Dinis's word in its session. Key published: d29e4b0 (site/keys/cl-1.pa.json, signing sha256:28f2f5fe9ca1f07f), signature checked by tools/check.sh.
+- List seeded: [open-questions.md](open-questions.md), 18 open. Each of cl-1.maestro's seven items checked against its owner's record before listing:
+  - cl-1.google.dev: questions file encryption and the SovereignWeb bar confirmed (google-dev/restart.md). The bar is the same question as cl-1.health.conductor's top bar choice: one item (Q04).
+  - cl-1.health.conductor: all five confirmed (its agent.json, 11:05Z); three more of its items added (agent access, typed knee scores, Metrics Safari check).
+  - cl-1.observatory: the three organisations confirmed in its message to Dinis at 01:28Z; its three other optional questions added (Q12).
+  - cl-1.health.template: key swap confirmed (now.md 08:12Z); its other open calls added as one item (Q10) and a phone QR scan (Q18). Its older R-items were answered on 13 Dec and are not listed.
+  - cl-1.observability: workflow, OBS_CREDS and Dinis's own key confirmed (agent.json); its My Knee Score vaults request merged with the health conductor's visit counts (Q03).
+  - Dinis's own key: none in SovereignWebsite__IaC team/keys.json.
+  - cl-1.maestro gen 3 and vault keys: from cl-1.maestro's own list (owner).
+- Not yet scanned: the other agents in the registry (to do at the next wake).

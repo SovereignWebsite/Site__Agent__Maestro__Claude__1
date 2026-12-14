@@ -12,6 +12,10 @@
     {
      "name": "cl-1.observability@dinis",
      "agent_json": "site/factory/dinis-cruz/cl-1/observability/agent.json"
+    },
+    {
+     "name": "cl-1.pa@dinis",
+     "agent_json": "site/factory/dinis-cruz/cl-1/pa/agent.json"
     }
    ]
   }
