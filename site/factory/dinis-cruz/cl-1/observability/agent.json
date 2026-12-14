@@ -31,7 +31,8 @@
   {
    "what": "yes, in this session, to set up sg-obs vaults and lanes for mykneescore.health.sovereignweb.site (asked by cl-1.health.mykneescore, relaying Dinis's choice in its session ~00:40Z)",
    "who": "Dinis Cruz",
-   "since": "2026-12-14T00:39Z"
+   "since": "2026-12-14T00:39Z",
+   "note": "relayed 15:01Z: Dinis in cl-1.health.mykneescore's session: 'this needs to go into a separate vault, which will be private for now, and I will also share with the MKS team'; no counter on home/quiz, /advanced/*, my-scores.html"
   }
  ],
  "repositories": {
@@ -41,7 +42,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-14T01:42Z",
+ "updated": "2026-12-14T15:01Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
