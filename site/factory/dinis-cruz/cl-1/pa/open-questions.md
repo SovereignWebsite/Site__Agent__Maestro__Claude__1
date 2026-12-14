@@ -1,6 +1,6 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T12:44Z. 57 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T14:33Z. 57 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 

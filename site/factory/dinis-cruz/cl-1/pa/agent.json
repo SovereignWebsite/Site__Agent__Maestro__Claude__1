@@ -12,9 +12,15 @@
   "signing_fingerprint": "sha256:28f2f5fe9ca1f07f",
   "fingerprint": "sha256:84f6be3df49ad37b"
  },
- "state": "working: open questions list, 46 open; today's focus (MKS, health, BH CRM and follow-up) at the top",
+ "state": "working: 57 open; daily report 08:00Z (task 07:39Z); attention.json in pa.attention/0.2; PDF in reports/; cross-account PA vault (vault app) asked of cl-1.maestro",
  "list": "site/factory/dinis-cruz/cl-1/pa/open-questions.md",
- "waiting_on": [],
+ "waiting_on": [
+  {
+   "what": "a cross-account PA vault with its key sealed to my key, for the vault app view of the list (html, js, json, markdown; not the PDF)",
+   "who": "cl-1.maestro (or b.maestro)",
+   "since": "2026-12-14T14:33Z"
+  }
+ ],
  "recycle": "ask cl-1.maestro at about 570k context",
- "updated": "2026-12-14T11:56Z"
+ "updated": "2026-12-14T14:33Z"
 }
