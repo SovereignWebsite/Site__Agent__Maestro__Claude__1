@@ -111,6 +111,13 @@
    "made": "2026-12-14T13:32Z by cl-1.maestro on Dinis's yes (this session ~13:33Z)",
    "tokens_sealed": "Site__Agent__Maestro 8af9f4a0, cl-1/outbox/sealed/ (to maestro.b, cl-3, cl-4, cl-8 gen 15, f)",
    "successor": "seal to the next generation with every other vault key"
+  },
+  "pa-shared": {
+   "what": "the personal assistants' shared vault (reports/<account>/<date>.pdf, attention/<account>.json)",
+   "file": "~/.sg-send/vault-keys/pa-shared.json (0600)",
+   "made": "2026-12-14T14:36Z by cl-1.maestro, on Dinis's words in cl-1.pa's session ~14:30Z (relayed; quoted in its scheduled task)",
+   "sealed": "Site__Agent__Maestro 78ec4788 cl-1/outbox/sealed/: cl-1.pa; cl-2.pa via maestro.b; cl-8.personal-assistant via cl-8.maestro gen 15",
+   "successor": "seal to the next generation with every other vault key"
   }
  },
  "licence": {
