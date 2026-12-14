@@ -253,8 +253,8 @@
   },
   {
    "name": "cl-1.google.dev@dinis",
-   "generation": 4,
-   "session": "https://claude.ai/code/session_018yvwtP8WGUs4gEnt42WgGQ",
+   "generation": 5,
+   "session": "https://claude.ai/code/session_018yvwtQF3CTAj9iBRVhuHKG",
    "home": "SovereignWebsite/Site__Agent__Dev (cl-1/google-dev/)",
    "work": "Google platform cell developer: Google APIs, in the /api/latest and /api/vX/vX.Y/vX.Y.Z layout",
    "started": "2026-12-11T14:29Z",
@@ -264,7 +264,9 @@
    "started_gen3": "2026-12-13T00:51:36Z",
    "basis_gen3": "gen 2 at 617k asked for gen 3 (13 Dec 00:51Z)",
    "started_gen4": "2026-12-13T19:00:08Z",
-   "basis_gen4": "gen 3 at about 707k (13 Dec 18:58Z); hand-over Site__Agent__Dev fc77b92"
+   "basis_gen4": "gen 3 at about 707k (13 Dec 18:58Z); hand-over Site__Agent__Dev fc77b92",
+   "started_gen5": "2026-12-14T00:37:00Z",
+   "basis_gen5": "gen 4 at about 563k asked for gen 5 (14 Dec 00:36Z); hand-over Site__Agent__Dev 1dd39ab"
   },
   {
    "name": "cl-1.google.gmail@dinis",
