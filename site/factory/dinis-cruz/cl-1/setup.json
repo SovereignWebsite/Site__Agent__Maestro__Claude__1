@@ -140,8 +140,8 @@
    "when": "2026-12-14T14:36Z",
    "what": "pa-shared vault's read-only key printed in cl-1.pa's own session transcript by sgit clone output (not in any file, commit or message)",
    "reported_by": "cl-1.pa",
-   "status": "logged as a key exposure, not an incident; no rotation and no recycling (Dinis, 14 Dec ~15:00Z)"
+   "status": "logged as a key exposure, not an incident; no rotation and no recycling (Dinis, 14 Dec ~14:59Z: these sessions and logs are private to us, so exposure is limited)"
   }
  ],
- "key_exposures_rule": "Dinis Cruz, this session, 14 Dec 2026 ~15:00Z: log key exposures (a key printed in a session's own transcript, not in any file, commit or message) under 'Key exposure:', but they are NOT incidents and do not need rotating or recycling."
+ "key_exposures_rule": "Dinis Cruz, this session, 14 Dec 2026 ~14:59Z: log key exposures (a key printed in a session's own transcript, not in any file, commit or message) under 'Key exposure:', but they are NOT incidents and do not need rotating or recycling."
 }

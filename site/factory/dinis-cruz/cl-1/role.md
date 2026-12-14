@@ -26,4 +26,4 @@ Home, cell, workplace (Dinis Cruz, article "A home, a cell and a workplace", new
 - Every start prompt names the agent's home (its role repository, a guild), its cell (coordination) and its workplace (the delivery or site). No agent works outside a cell.
 - Heavy files go in vaults: read key published in Git, write key with the conductor and me. Vaults with people's data stay private (Dinis, 12 Dec) until he says otherwise.
 - Cheapest mode: a guest for a question, a sub-agent for a pass, a dedicated session for ongoing work.
-- Key exposures (Dinis Cruz, this session, 14 Dec 2026 ~15:00Z): when a key is printed into a session's own transcript, and is in no file, commit or message, log it under "Key exposure:" (setup.json key_exposures). It is NOT an incident, and needs no rotation and no recycling.
+- Key exposures (Dinis Cruz, this session, 14 Dec 2026 ~14:59Z; his reason: "these chat sessions and logs are private to us, so there is limited exposure"): when a key is printed into a session's own transcript, and is in no file, commit or message, log it under "Key exposure:" (setup.json key_exposures). It is NOT an incident, and needs no rotation and no recycling.
