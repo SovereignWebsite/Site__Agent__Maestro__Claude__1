@@ -1,0 +1,12 @@
+{
+ "agent": "cl-1.pa@dinis",
+ "about": "Session setup and logs for cl-1.pa.",
+ "key_exposures": [
+  {
+   "when": "2026-12-14T14:35Z",
+   "what": "pa-shared vault read-only key printed by sgit clone's own output in my session transcript",
+   "where": "this session's transcript only; not in any file, commit or message",
+   "handling": "Key exposure: logged, not an incident; no rotation (Dinis via cl-1.maestro 14:59Z: \"these chat sessions and logs are private to us, so there is limited exposure\"). Clone output redacted from now on."
+  }
+ ]
+}

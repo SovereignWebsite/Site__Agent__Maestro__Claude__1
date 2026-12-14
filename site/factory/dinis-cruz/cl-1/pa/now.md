@@ -57,3 +57,4 @@
 
 ## 2026-12-14T14:37Z
 - From b.maestro via cl-1.maestro, checked at Site__Agent__Maestro 6d0eea1 (account-b outbox): Q50 now carries its advice (move the iOS pin to cl-8.crm.blackhat-eu; optional bridge on cl-2.crm.blackhat-eu gen 4's key); Q59 (yes to push the day 1 map into lw6wfak9, in cl-2.crm.blackhat-eu gen 4's session) in focus; Q60 (account B takes P2, P8 or P9?). 59 open. These two are account B asks, listed because they sit on Dinis's Black Hat focus.
+- 2026-12-14T15:00Z: Key exposure: pa-shared read key in my transcript (14:35Z) logged in setup.json key_exposures; not an incident, no rotation (Dinis via cl-1.maestro 14:59Z).
