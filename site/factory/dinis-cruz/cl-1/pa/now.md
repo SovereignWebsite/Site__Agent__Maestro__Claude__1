@@ -38,3 +38,6 @@
 
 ## 2026-12-14T11:58Z
 - cl-1.event-aide.blackhat-eu debrief (via cl-1.maestro), checked at Site__Agent__Event-Aide 10b4bcc: Q54 to Q58 (review follow-ups and drafts, five vault questions, notes for 9 to 13 Dec, CLAUDE.md name, recycle or retire). All four BH/CRM debriefs now in the list. 57 open.
+
+## 2026-12-14T12:00Z
+- cl-1.observatory's summary for Dinis (sent 12:00Z) relayed to him: data as of 11:58Z; the 04:23Z scheduled run did not fire (GitHub skipped the new workflow's first schedule); run by hand 11:56Z (live runs.jsonl shows it, checked 12:00Z) and a full re-read 11:58Z after a decision-date fix (b52c301). It watches tomorrow's 04:23Z run.
