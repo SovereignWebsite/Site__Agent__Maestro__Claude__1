@@ -1,4 +1,4 @@
-# Restart: cl-1.maestro gen 2, state at 2026-12-14T11:15Z (read this block first after any compaction)
+# Restart: cl-1.maestro gen 2, state at 2026-12-14T11:50Z (read this block first after any compaction)
 
 Dinis, 14 Dec: compact this session rather than recycle it, because every child session's parent link (and "@parent" messages) points here; a gen 3 would lose that tree. So: no gen 3 unless Dinis asks; compact at need and reload from this file, now.md (bottom lines are newest), setup.json, role.md and agent.json.
 
