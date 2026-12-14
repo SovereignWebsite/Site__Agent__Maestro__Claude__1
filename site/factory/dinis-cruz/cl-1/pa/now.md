@@ -29,3 +29,6 @@
 
 ## 2026-12-14T11:56Z
 - cl-1.reporter.blackhat-eu debrief (via cl-1.maestro 11:56Z), checked at Site__Agent__Reporter 5dbeaf9: Q20 now carries the order (Titanium and Diamond first); added Q48 (seal event-day vault keys to it) and Q49 (fit-with-our-work notes to other accounts). Both in today's focus. 48 open.
+
+## 2026-12-14T11:57Z
+- cl-1.ios.crm debrief (via cl-1.maestro 11:57Z), checked at Site__Agent__Dev-iOS 381d2f9: Q50 URGENT (CRM pin ends 15 Dec 23:59Z; top of focus) and Q51 (external TestFlight group). 50 open.

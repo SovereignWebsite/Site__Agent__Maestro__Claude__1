@@ -1,7 +1,7 @@
 {
  "about": "Dinis Cruz's open questions from account A's agents: one place, kept by cl-1.pa@dinis. open-questions.md is built from this file (python3 build.py). Agents are named, never sessions. An item closes only when its owner says it is answered; closed items stay under answered for a week.",
  "keeper": "cl-1.pa@dinis",
- "updated": "2026-12-14T11:56Z",
+ "updated": "2026-12-14T11:57Z",
  "groups": {
   "decide": "Decide (a word or a line)",
   "approve": "Approve in that agent's own session (its permission checks accept your word only there)",
@@ -439,6 +439,24 @@
    "answer_in": "cl-1.reporter.blackhat-eu",
    "since": "2026-12-14T11:55Z",
    "source": "Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9)"
+  },
+  {
+   "id": "Q50",
+   "group": "decide",
+   "question": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. Renew it (same vault scope), pin a new agent key, or let it end? Without one, CRM app CI goes red from 16 Dec. (Event-day data is in CRM vault lw6wfak9 on account B; no account A agent holds its key.)",
+   "asked_by": "cl-1.ios.crm",
+   "answer_in": "cl-1.ios.crm",
+   "since": "2026-12-14T11:56Z",
+   "source": "Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9)"
+  },
+  {
+   "id": "Q51",
+   "group": "decide",
+   "question": "Close the external TestFlight group: confirm (it reached the agent second-hand, your words to b.maestro 9 Dec 15:58Z), and for the CRM app only or every iOS app? Closing it is done in App Store Connect.",
+   "asked_by": "cl-1.ios.crm",
+   "answer_in": "cl-1.ios.crm",
+   "since": "2026-12-14T11:56Z",
+   "source": "Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9)"
   }
  ],
  "answered": [
@@ -459,6 +477,7 @@
   "set": "2026-12-14, between 11:51Z and 11:55Z",
   "words": "my focus today is the MKS , health and BH CRM + Follow-up",
   "ids": [
+   "Q50",
    "Q03",
    "Q06",
    "Q07",
@@ -474,7 +493,8 @@
    "Q19",
    "Q20",
    "Q48",
-   "Q49"
+   "Q49",
+   "Q51"
   ]
  }
 }

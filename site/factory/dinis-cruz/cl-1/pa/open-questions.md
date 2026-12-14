@@ -1,11 +1,12 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T11:56Z. 48 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T11:57Z. 50 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 
 ## Today's focus (set 2026-12-14, between 11:51Z and 11:55Z: "my focus today is the MKS , health and BH CRM + Follow-up")
 
+- Q50: URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. Renew it (same vault scope), pin a new agent key, or let it end? Without one, CRM app CI goes red from 16 Dec. (Event-day data is in CRM vault lw6wfak9 on account B; no account A agent holds its key.) (answer in cl-1.ios.crm)
 - Q03: Visit counts on the health sites: yes to set up sg-obs vaults and lanes (My Knee Score asked first), and which pages count? (answer in cl-1.observability)
 - Q06: My Knee Score profile sheet: are the fields and wording right? (answer in cl-1.health.mykneescore)
 - Q07: My Knee Score: allow typing a score number for old paper results (needs a score column, a template change)? (answer in cl-1.health.mykneescore)
@@ -22,6 +23,7 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - Q20: Black Hat Europe company research: "yes, start", and in what order? (it suggests Titanium and Diamond first, 16 companies) (answer in cl-1.reporter.blackhat-eu)
 - Q48: Seal the event-day vault keys (cl-1.event-aide.blackhat-eu's vaults, and newsroom.crm's v9t3ji96 held by cl-1.maestro) to cl-1.reporter.blackhat-eu's key, so it can merge event-day data? (answer in cl-1.reporter.blackhat-eu)
 - Q49: May its fit-with-our-work notes (built on our services catalogue and policies; no people's data) go to other accounts or ChatGPT? (answer in cl-1.reporter.blackhat-eu)
+- Q51: Close the external TestFlight group: confirm (it reached the agent second-hand, your words to b.maestro 9 Dec 15:58Z), and for the CRM app only or every iOS app? Closing it is done in App Store Connect. (answer in cl-1.ios.crm)
 
 ## Decide (a word or a line)
 
@@ -89,6 +91,10 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-14T11:55Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9).
 - **Q49** May its fit-with-our-work notes (built on our services catalogue and policies; no people's data) go to other accounts or ChatGPT?  
   Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-14T11:55Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9).
+- **Q50** URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. Renew it (same vault scope), pin a new agent key, or let it end? Without one, CRM app CI goes red from 16 Dec. (Event-day data is in CRM vault lw6wfak9 on account B; no account A agent holds its key.)  
+  Asked by cl-1.ios.crm; answer in: cl-1.ios.crm; since 2026-12-14T11:56Z; source: Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9).
+- **Q51** Close the external TestFlight group: confirm (it reached the agent second-hand, your words to b.maestro 9 Dec 15:58Z), and for the CRM app only or every iOS app? Closing it is done in App Store Connect.  
+  Asked by cl-1.ios.crm; answer in: cl-1.ios.crm; since 2026-12-14T11:56Z; source: Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9).
 
 ## Approve in that agent's own session (its permission checks accept your word only there)
 
