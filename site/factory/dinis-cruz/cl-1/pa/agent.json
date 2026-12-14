@@ -12,15 +12,16 @@
   "signing_fingerprint": "sha256:28f2f5fe9ca1f07f",
   "fingerprint": "sha256:84f6be3df49ad37b"
  },
- "state": "working: 57 open; daily report 08:00Z (task 07:39Z); attention.json in pa.attention/0.2; PDF in reports/; cross-account PA vault (vault app) asked of cl-1.maestro",
+ "state": "working: 57 open; daily report 08:00Z (task 07:39Z); attention.json pa.attention/0.2; PDF in reports/; PA shared vault app live (pa-shared)",
  "list": "site/factory/dinis-cruz/cl-1/pa/open-questions.md",
- "waiting_on": [
-  {
-   "what": "a cross-account PA vault with its key sealed to my key, for the vault app view of the list (html, js, json, markdown; not the PDF)",
-   "who": "cl-1.maestro (or b.maestro)",
-   "since": "2026-12-14T14:33Z"
-  }
- ],
+ "waiting_on": [],
  "recycle": "ask cl-1.maestro at about 570k context",
- "updated": "2026-12-14T14:33Z"
+ "updated": "2026-12-14T14:36Z",
+ "vaults": [
+  {
+   "label": "pa-shared",
+   "what": "the PAs' shared vault; I keep its app and the cl-1 list",
+   "key": "sealed to me by cl-1.maestro (Site__Agent__Maestro 78ec478, signature checked); held 0600 in this session only"
+  }
+ ]
 }

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dinis's attention, every account</title>
+<style>
+:root{--bg:#fbfaf7;--ink:#17181b;--mute:#5b5f66;--line:#e3e0d8;--accent:#9b2c2c;--chip:#efece4}
+@media (prefers-color-scheme:dark){:root{--bg:#141518;--ink:#ecebe7;--mute:#a3a7ad;--line:#2c2e33;--accent:#e57b7b;--chip:#23252a}}
+*{box-sizing:border-box}main,header{overflow-wrap:anywhere}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+header{padding:20px 16px 8px;max-width:980px;margin:0 auto}h1{font-size:22px;margin:0 0 4px}.m{color:var(--mute);font-size:13px;margin:0}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:8px;flex-wrap:wrap;max-width:980px;margin:0 auto}
+nav button{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}nav button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:600}
+main{max-width:980px;margin:0 auto;padding:8px 16px 40px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.q{border-top:1px solid var(--line);padding:8px 0;display:grid;grid-template-columns:52px 1fr;gap:8px}.q:first-of-type{border-top:0}.id{font-weight:700;color:var(--accent)}
+.meta{color:var(--mute);font-size:12.5px}.note{font-size:13px;color:var(--mute);font-style:italic}.empty{color:var(--mute)}
+footer{max-width:980px;margin:0 auto;padding:0 16px 32px;color:var(--mute);font-size:12px}
+</style>
+</head>
+<body>
+<header><h1>Dinis's attention, every account</h1><p class="m" id="sub">Loading.</p></header>
+<nav id="tabs" aria-label="Accounts"></nav>
+<main id="main"></main>
+<footer>Each personal assistant writes attention/&lt;account&gt;.json (pa.attention/0.2) and attention/&lt;account&gt;.md, and lists itself in attention/index.json. The PDFs stay in each PA's own area, built at the time of generation.</footer>
+<script>
+const FALLBACK = /*__DATA__*/{};
+async function readJson(p){
+  try{ if(window.sg&&sg.vfs&&sg.vfs.readText){ return JSON.parse(await sg.vfs.readText(p)); } }catch(e){}
+  try{ const r=await fetch(p,{cache:'no-store'}); if(r.ok) return await r.json(); }catch(e){}
+  return null;
+}
+async function load(){
+  const idx = await readJson('attention/index.json');
+  if(!idx||!idx.accounts) return FALLBACK;
+  const out={accounts:[]};
+  for(const a of idx.accounts){ const j=await readJson(a.json); out.accounts.push({...a,data:j||(FALLBACK.accounts||[]).find(x=>x.account===a.account)?.data||null}); }
+  return out;
+}
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+function item(i){
+  const d=el('div','q'); d.appendChild(el('div','id',i.id||''));
+  const b=el('div'); b.appendChild(el('div','',i.ask||i.what||''));
+  if(i.note) b.appendChild(el('div','note','May close without an answer: '+i.note));
+  b.appendChild(el('div','meta','Answer in: '+(i.where||i.owner||'')+' · asked by '+(i.agent||'')+' · since '+(i.since||'').slice(0,16).replace('T',' ')));
+  d.appendChild(b); return d;
+}
+function show(acc){
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.a===acc.account)));
+  const m=document.getElementById('main'); m.innerHTML='';
+  const a=acc.data; if(!a){m.appendChild(el('p','empty','No list from this account yet.'));return}
+  m.appendChild(el('p','m',(a.by||acc.by)+' · updated '+(a.updated||'')+' · '+(a.needs_dinis||[]).length+' open'));
+  const byid=Object.fromEntries((a.needs_dinis||[]).map(i=>[i.id,i]));
+  if(a.today&&a.today.length){m.appendChild(el('h2','','Today: the few that matter'));a.today.forEach(x=>byid[x]&&m.appendChild(item(byid[x])))}
+  if(a.focus&&a.focus.ids){m.appendChild(el('h2','','Focus: “'+(a.focus.words||'')+'”'));a.focus.ids.forEach(x=>byid[x]&&m.appendChild(item(byid[x])));(a.focus.notes||[]).forEach(n=>m.appendChild(el('p','note',n)))}
+  const groups={};(a.needs_dinis||[]).forEach(i=>{(groups[i.kind||i.area||'other']=groups[i.kind||i.area||'other']||[]).push(i)});
+  const names={decide:'Decide',approve:'Approve in that agent’s session',do:'Do yourself'};
+  Object.keys(groups).forEach(g=>{m.appendChild(el('h2','',names[g]||g));groups[g].forEach(i=>m.appendChild(item(i)))});
+}
+function build(data){
+  const accs=data.accounts||[]; const t=document.getElementById('tabs'); t.innerHTML='';
+  const total=accs.reduce((n,a)=>n+((a.data&&a.data.needs_dinis)||[]).length,0);
+  document.getElementById('sub').textContent=accs.length+' account(s) · '+total+' open in all';
+  accs.forEach(a=>{const b=el('button','',a.account+' ('+(((a.data&&a.data.needs_dinis)||[]).length)+')');b.dataset.a=a.account;b.onclick=()=>show(a);t.appendChild(b)});
+  if(accs.length) show(accs[0]);
+  try{window.parent&&window.parent.postMessage({type:'sg-app-ready'},'*')}catch(e){}
+}
+load().then(build).catch(e=>{document.getElementById('main').textContent='Could not load the lists.';try{window.parent.postMessage({type:'sg-app-ready'},'*')}catch(_){}});
+</script>
+</body>
+</html>
