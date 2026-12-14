@@ -8,15 +8,11 @@
   "file": "site/keys/cl-1.observability.json",
   "fingerprint": "sha256:ad5dd9fdd6d2fb92",
   "signing_fingerprint": "sha256:f452aa9e0abea364",
-  "commit": "eb4151e"
+  "commit": "eb4151e",
+  "template_repo_commit": "068d6fd"
  },
- "state": "template built and tested in template/ here; newsroom.sgit.ai vaults and lanes made; waiting on the repository and Dinis's yes for the workflow",
+ "state": "template moved to SovereignWebsite/Site__Template__Observability (dev 90c04f0); newsroom wiring under way on its side; waiting on Dinis's yes for the workflow",
  "waiting_on": [
-  {
-   "what": "the repository SovereignWebsite/Site__Template__Observability",
-   "who": "cl-1.infra (on Dinis's yes in its session)",
-   "since": "2026-12-13T23:25Z"
-  },
   {
    "what": "yes to push the workflow .github/workflows/sg-obs.yml (drain and report every three hours)",
    "who": "Dinis Cruz, in this session",
@@ -31,16 +27,21 @@
    "what": "a key Dinis published himself, to seal the report read key to him (none in team/keys.json)",
    "who": "Dinis Cruz",
    "since": "2026-12-13T23:41Z"
+  },
+  {
+   "what": "the newsroom go-live commit (wiring on a branch, out with its inner-pages release on Dinis's yes)",
+   "who": "journalist@newsroom.sgit.ai",
+   "since": "2026-12-13T23:44Z"
   }
  ],
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
   "working": [
-   "SovereignWebsite/Site__Template__Observability (not yet created)"
+   "SovereignWebsite/Site__Template__Observability"
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-13T23:42Z",
+ "updated": "2026-12-14T00:24Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
