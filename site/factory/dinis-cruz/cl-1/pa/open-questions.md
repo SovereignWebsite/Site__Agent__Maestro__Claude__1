@@ -1,10 +1,10 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T12:05Z. 46 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T11:56Z. 46 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 
-## Today's focus (set 2026-12-14T11:58Z: "my focus today is the MKS , health and BH CRM + Follow-up")
+## Today's focus (set 2026-12-14, between 11:51Z and 11:55Z: "my focus today is the MKS , health and BH CRM + Follow-up")
 
 - Q03: Visit counts on the health sites: yes to set up sg-obs vaults and lanes (My Knee Score asked first), and which pages count? (answer in cl-1.observability)
 - Q06: My Knee Score profile sheet: are the fields and wording right? (answer in cl-1.health.mykneescore)

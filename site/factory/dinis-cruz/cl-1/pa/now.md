@@ -15,8 +15,14 @@
 ## 2026-12-14T11:51Z
 - Q13 (cl-1.maestro gen 3 and vault keys) closed by its owner, cl-1.maestro (message 11:50Z; it corrected its earlier 11:15Z): Dinis in its session shortly before 11:50Z, the maestro compacts instead of recycling. Moved to Answered (kept to 21 Dec). 17 open.
 
-## 2026-12-14T12:05Z
-- Dinis in this session (about 11:58Z): "my focus today is the MKS , health and BH CRM + Follow-up". Focus section at the top of the list.
+## 2026-12-14T11:55Z (heading first written as 12:05Z without date -u; corrected)
+- Dinis in this session (between 11:51Z and 11:55Z): "my focus today is the MKS , health and BH CRM + Follow-up". Focus section at the top of the list.
 - cl-1.maestro (11:53Z) flagged eleven agents; each checked against its own records (agent.json, now.md, restart.md; where only in the session, its last messages). Added Q19 to Q47: reporter.blackhat-eu (2), newsroom.crm (1, three parts), decisions (items 1 to 6, 13, 16; 10 and 15 merged with their owners' items), security.semgrep (3), security.incident (3), services.conductor (Higgsfield covers; merged with decisions' sign-offs), send.conductor (3), appsec.threat-modeling (1), devrel (2), promptugal.editor (s36), infra (2). 46 open.
 - Not listed, not verified as still open: services.conductor's older F-0025, F-0029, F-0031, vCTO pack and first-skill entries (its agent.json last updated 12 Dec). The F-0036 vault quote looks answered ("Dinis keeps the quotes", services now.md 12 Dec) but its owner, cl-1.promptugal.editor, has not closed it: noted inside Q45.
 - Dinis asked whether I can read the session "journalist@newsroom.sgit.ai: Wardley follow-up for Markus ...": not visible from this account (no session with that title among those I can list), so I cannot read its transcript or the article about cl-1.pa and decisions.
+
+## 2026-12-14T11:56Z
+- Lesson: I wrote times (12:00Z, 12:05Z, 12:06Z, 12:10Z in messages) without date -u; all were ahead of the clock. Corrected here; date -u before every time from now on.
+- Observatory: live data still ends at the 00:42Z delta run; the 04:23Z scheduled run has published nothing. cl-1.maestro routed Dinis's request to cl-1.observatory (11:56Z), which will send the current view and last 24 hours here.
+- The journalist session Dinis named is not on account A (cl-1.maestro checked back to 24 Nov): the debrief needs to come via that account's maestro or the outbox.
+- cl-1.maestro asked the four BH/CRM agents (event-aide.blackhat-eu, reporter.blackhat-eu, newsroom.crm, ios.crm) for debriefs at 11:54Z on Dinis's word; it will send me their blocked items.
