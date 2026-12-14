@@ -176,11 +176,13 @@
    "name": "cl-1.health.template@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ",
-   "home": "SovereignWebsite/Site__Template__Health-Check (keeper area)",
+   "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/health.template/) (interim; template to attach, waits on Dinis)",
    "work": "dedicated keeper of the health check app (Site__Template__Health-Check, AgileCell__Product__Health-Check), in the Sovereignty Health cell",
    "conductor": "cl-1.health.conductor@dinis",
-   "started": "2026-12-13T18:25Z",
-   "basis": "Dinis in cl-1.google.conductor's session 13 Dec 18:24:47Z (event de95715e): 'Ok, so we need now to move this I to a dedicated agent for this health-check and put it in an agile team, can you coordinate with the maestro on that'"
+   "started": "2026-12-13T18:25:41Z (session created_at; corrected 14 Dec after cl-1.jml HS6/HM6)",
+   "basis": "Dinis in cl-1.google.conductor's session 13 Dec 18:24:47Z (event de95715e): 'Ok, so we need now to move this I to a dedicated agent for this health-check and put it in an agile team, can you coordinate with the maestro on that'",
+   "workplace": "SovereignWebsite/Site__Template__Health-Check",
+   "cell": "health (go-to-market), conductor cl-1.health.conductor@dinis"
   },
   {
    "name": "cl-1.health.mykneescore@dinis",
@@ -190,43 +192,50 @@
    "work": "a version of My Knee Score at mykneescore.health.sovereignweb.site, data in Google Drive with Google sign-in",
    "conductor": "cl-1.health.conductor@dinis",
    "started_by": "cl-1.health.conductor@dinis",
-   "started": "2026-12-13T18:34Z",
-   "basis": "Dinis in cl-1.health.conductor's session 18:33:54Z (event 49799ae3), as relayed by the conductor; not read at source by cl-1.maestro"
+   "started": "2026-12-13T18:35:16Z (session created_at; corrected 14 Dec after cl-1.jml HS6/HM6)",
+   "basis": "Dinis in cl-1.health.conductor's session 18:33:54Z (event 49799ae3), as relayed by the conductor; not read at source by cl-1.maestro",
+   "cell": "health (go-to-market), conductor cl-1.health.conductor@dinis"
   },
   {
    "name": "cl-1.health.site@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
-   "home": "SovereignWebsite/Site__Health",
+   "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/health.site/)",
    "work": "keeper of Site__Health, white label of the health check",
    "conductor": "cl-1.health.conductor@dinis",
    "started_by": "cl-1.health.conductor@dinis",
-   "started": "2026-12-13T18:46Z",
-   "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor"
+   "started": "2026-12-13T18:48:02Z (session created_at; corrected 14 Dec after cl-1.jml HS6/HM6)",
+   "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor",
+   "workplace": "SovereignWebsite/Site__Health",
+   "cell": "health (go-to-market), conductor cl-1.health.conductor@dinis"
   },
   {
    "name": "cl-1.health.metrics@dinis",
    "generation": 2,
    "session": "https://claude.ai/code/session_018yvwtQXDHWTgbpaNmrMyYz",
-   "home": "SovereignWebsite/Site__Health__Metrics",
+   "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/health.metrics/)",
    "work": "keeper of Site__Health__Metrics, personal health data repository (client side, own Drive)",
    "conductor": "cl-1.health.conductor@dinis",
    "started_by": "cl-1.health.conductor@dinis",
-   "started": "2026-12-13T18:46Z",
+   "started": "2026-12-13T18:48:05Z (session created_at; corrected 14 Dec after cl-1.jml HS6/HM6)",
    "basis": "Dinis in cl-1.health.conductor's session ~18:46Z (decisions.md 3dc1c55), as relayed; started by the conductor",
    "started_gen2": "2026-12-14T01:24:02Z",
-   "basis_gen2": "gen 1 at 571,836 asked for gen 2 (14 Dec 01:23Z); started by cl-1.maestro"
+   "basis_gen2": "gen 1 at 571,836 asked for gen 2 (14 Dec 01:23Z); started by cl-1.maestro",
+   "workplace": "SovereignWebsite/Site__Health__Metrics",
+   "cell": "health (go-to-market), conductor cl-1.health.conductor@dinis"
   },
   {
    "name": "cl-1.health.supplements@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_018yvwtM24zpDLUJA5ZcCUL7",
-   "home": "SovereignWebsite/Site__Health__Supplements",
+   "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/health.supplements/)",
    "work": "keeper of the supplements site (people add what they take, photos, analysis; client side, own Drive)",
    "conductor": "cl-1.health.conductor@dinis",
    "started_by": "cl-1.health.conductor@dinis",
-   "started": "2026-12-13T23:33Z",
-   "basis": "Dinis in cl-1.health.conductor's session ~23:33Z: 'start the supplements agent' (as relayed); start prompt Site__Agent__Conductor 61c3b1d"
+   "started": "2026-12-13T23:33:54Z (session created_at; corrected 14 Dec after cl-1.jml HS6/HM6)",
+   "basis": "Dinis in cl-1.health.conductor's session ~23:33Z: 'start the supplements agent' (as relayed); start prompt Site__Agent__Conductor 61c3b1d",
+   "workplace": "SovereignWebsite/Site__Health__Supplements",
+   "cell": "health (go-to-market), conductor cl-1.health.conductor@dinis"
   },
   {
    "name": "cl-1.observatory@dinis",
