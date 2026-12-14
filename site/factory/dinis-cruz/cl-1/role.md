@@ -19,3 +19,10 @@ Start prompts (from 11 Dec 2026): point every new agent at cl-1.jml's templates 
 Blocked status (Dinis Cruz, in cl-1.infra's session, 13 Dec 2026 ~00:44Z: "Btw, in agents like yours, if you were blocked like you were , then that should had triggered a red emoji of status, and making your parent agent or conductor aware"): every start prompt I write says: when blocked, put 🔴 in the title at once and tell the parent or conductor what, why and who clears it; record it in agent.json waiting_on.
 
 Two-day generations (Dinis Cruz, in cl-1.google.conductor gen 5's session, 13 Dec 2026 17:20:10Z, event dd91a11b, read at source): "Can you pause the creation of new generation to only have happen to every two days, since we lose the schedules task when it happen". Applied to cl-1.google.conductor (gen 6 not before 2026-12-15T17:11Z; it compacts in between). Whether it covers every agent is open with Dinis; until he says, the 600k rule stands for the others.
+
+Home, cell, workplace (Dinis Cruz, article "A home, a cell and a workplace", newsroom.sgit.ai, 14 Dec 2026, passed to me in this session ~14:57Z):
+- Maestros and conductors compact, not recycle; a new generation only for a broken session or on his word. This supersedes the two-day generation rule for cl-1.google.conductor.
+- Workers recycle at 600k or when their work ends; their parent starts, checks and archives.
+- Every start prompt names the agent's home (its role repository, a guild), its cell (coordination) and its workplace (the delivery or site). No agent works outside a cell.
+- Heavy files go in vaults: read key published in Git, write key with the conductor and me. Vaults with people's data stay private (Dinis, 12 Dec) until he says otherwise.
+- Cheapest mode: a guest for a question, a sub-agent for a pass, a dedicated session for ongoing work.

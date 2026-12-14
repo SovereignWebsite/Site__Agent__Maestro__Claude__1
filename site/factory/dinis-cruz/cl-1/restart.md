@@ -3,7 +3,7 @@
 Dinis, 14 Dec: compact this session rather than recycle it, because every child session's parent link (and "@parent" messages) points here; a gen 3 would lose that tree. So: no gen 3 unless Dinis asks; compact at need and reload from this file, now.md (bottom lines are newest), setup.json, role.md and agent.json.
 
 - Children and their sessions: agent.json (registry). Open questions for Dinis: cl-1.pa@dinis keeps them (cl-1/pa/open-questions.md); send new items to cl-1.pa, do not repeat lists to Dinis.
-- Recycle children at about 570k (Dinis's 600k rule); cl-1.google.conductor only every two days (Dinis 13 Dec 17:20:10Z); cl-1.jml at about 250k (trial).
+- Recycle worker children at about 570k (Dinis's 600k rule); cl-1.jml at about 250k (trial). Conductors (google, health, services, send) compact, never recycle (Dinis, article "A home, a cell and a workplace", 14 Dec); start prompts name home, cell and workplace.
 - Before any archive: verify the key swap commit (key file names the new session) and read get_session unpushed_work; never archive on the agent's word alone.
 - Key swaps: the old generation signs the new key in place, trailer exactly "Agent: <bare name>".
 - Times: run date -u before writing any time; never round up past the clock.
