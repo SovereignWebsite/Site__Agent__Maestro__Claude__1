@@ -380,6 +380,16 @@
    "work": "Dinis's PA on account A: keeps his open questions list (cl-1/pa/open-questions.md)",
    "started": "2026-12-14T11:06Z",
    "basis": "Dinis in cl-1.maestro's session 14 Dec: 'yes start cl-1.pa here, keeping my open questions list'"
+  },
+  {
+   "name": "cl-1.services.video@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQWa5fYEaPo31a4Nmt",
+   "home": "SovereignWebsite/Site__Agent__Studio (cl-1/video/)",
+   "work": "account A's video agent, twin of cl-2.services.video; raw recordings to finished videos; one shared vault with its twin (F-0041, 1xbx1xfl)",
+   "started_by": "cl-1.maestro@dinis",
+   "started": "2026-12-14T13:24Z",
+   "basis": "Dinis in cl-1.maestro's session ~13:20Z 14 Dec"
   }
  ],
  "waiting_on": [
