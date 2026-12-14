@@ -12,9 +12,9 @@
   "signing_fingerprint": "sha256:28f2f5fe9ca1f07f",
   "fingerprint": "sha256:84f6be3df49ad37b"
  },
- "state": "working: open questions list seeded (18 open)",
+ "state": "working: open questions list, 17 open",
  "list": "site/factory/dinis-cruz/cl-1/pa/open-questions.md",
  "waiting_on": [],
  "recycle": "ask cl-1.maestro at about 570k context",
- "updated": "2026-12-14T11:12Z"
+ "updated": "2026-12-14T11:51Z"
 }

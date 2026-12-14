@@ -1,6 +1,6 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T11:10Z. 18 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T11:51Z. 17 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 
@@ -24,8 +24,6 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.maestro, cl-1.observatory; answer in: cl-1.observatory; since 2026-12-14T01:28Z; source: cl-1.observatory's message to you, 01:28Z; cl-1.maestro's list.
 - **Q12** Observatory (optional): commit log kept all in Git, 3 months then a vault, or daily summaries after 30 days? A proper share card (quote first)? Private repositories stay invisible (its advice)?  
   Asked by cl-1.observatory; answer in: cl-1.observatory; since 2026-12-14T01:28Z; source: cl-1.observatory's message to you, 01:28Z.
-- **Q13** Start cl-1.maestro gen 3 and hand the vault keys over?  
-  Asked by cl-1.maestro; answer in: cl-1.maestro; since 2026-12-14T07:52Z (listed by then); source: cl-1.maestro's list as of 07:52Z (my start prompt).
 
 ## Approve in that agent's own session (its permission checks accept your word only there)
 
@@ -51,4 +49,4 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 
 ## Answered (kept a week)
 
-- None yet.
+- **Q13** Start cl-1.maestro gen 3 and hand the vault keys over? Answered 2026-12-14T11:14Z (about): "actually I can compact this one right? since I think restarting this one will lose these connections" (in cl-1.maestro's session): the maestro compacts instead of recycling (closed by cl-1.maestro, message 11:15Z).

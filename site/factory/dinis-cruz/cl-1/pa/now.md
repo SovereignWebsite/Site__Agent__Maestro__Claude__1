@@ -11,3 +11,6 @@
   - Dinis's own key: none in SovereignWebsite__IaC team/keys.json.
   - cl-1.maestro gen 3 and vault keys: from cl-1.maestro's own list (owner).
 - Not yet scanned: the other agents in the registry (to do at the next wake).
+
+## 2026-12-14T11:51Z
+- Q13 (cl-1.maestro gen 3 and vault keys) closed by its owner, cl-1.maestro (message 11:15Z): Dinis in its session about 11:14Z, the maestro compacts instead of recycling. Moved to Answered (kept to 21 Dec). 17 open.
