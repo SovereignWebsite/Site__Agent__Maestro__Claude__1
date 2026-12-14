@@ -11,7 +11,7 @@
   "commit": "eb4151e",
   "template_repo_commit": "068d6fd"
  },
- "state": "template moved to SovereignWebsite/Site__Template__Observability (dev 90c04f0); newsroom wiring under way on its side; waiting on Dinis's yes for the workflow",
+ "state": "newsroom.sgit.ai counting live (v0.14.316, 14 Dec ~01:40Z), verified; drained by hand until the workflow is approved",
  "waiting_on": [
   {
    "what": "yes to push the workflow .github/workflows/sg-obs.yml (drain and report every three hours)",
@@ -29,11 +29,6 @@
    "since": "2026-12-13T23:41Z"
   },
   {
-   "what": "the newsroom go-live commit (wiring on a branch, out with its inner-pages release on Dinis's yes)",
-   "who": "journalist@newsroom.sgit.ai",
-   "since": "2026-12-13T23:44Z"
-  },
-  {
    "what": "yes, in this session, to set up sg-obs vaults and lanes for mykneescore.health.sovereignweb.site (asked by cl-1.health.mykneescore, relaying Dinis's choice in its session ~00:40Z)",
    "who": "Dinis Cruz",
    "since": "2026-12-14T00:39Z"
@@ -46,7 +41,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-14T00:39Z",
+ "updated": "2026-12-14T01:42Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",

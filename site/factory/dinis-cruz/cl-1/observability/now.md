@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-14T00:24Z.
+Updated 2026-12-14T01:42Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -13,7 +13,8 @@ Updated 2026-12-14T00:24Z.
 - 13 Dec about 23:39Z: `sgit vault info` printed the first report vault's web address, which carries its vault key, into this session's transcript (nowhere public). That vault (5hmd719t) was deleted on the host at once and replaced by 0sjlrimv with a new key. Lesson in FORKING.md and `learnings.md`.
 
 ## Open
-- The newsroom writer is wiring sg-obs on a branch (loads it by src from its own host, sha256 pinned; agreed); out with its inner-pages release on Dinis's yes.
+- newsroom.sgit.ai counting is LIVE since v0.14.316 (14 Dec ~01:40Z): it loads config.js and sg-obs.js by src (deferred). Verified by me: the live snippet's sha256 matches the template's, the lanes and key match site.json, the disclosure and Pause switch are on /meter/. One headless test load landed and was drained (counted as a declared bot, not a reader). I drain by hand about every three hours until the workflow is approved.
+- My Knee Score (mykneescore.health.sovereignweb.site) asked for setup (relayed); waiting on Dinis's word in this session.
 - The workflow (`.github/workflows/sg-obs.yml`, drain and report every three hours) needs Dinis's yes in this session; until then I drain by hand in this session.
 - OBS_CREDS secret on the repository: Dinis or cl-1.infra.
 - The report read key for Dinis: he has no published key of his own that I can find; until then it is with cl-1.maestro (keeper copy).
