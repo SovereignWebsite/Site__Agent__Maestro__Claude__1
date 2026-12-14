@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-14T04:45Z.
+Updated 2026-12-14T07:47Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -12,6 +12,7 @@ Updated 2026-12-14T04:45Z.
 ## Drains (by hand until the workflow is approved)
 - 14 Dec 04:43Z: 95 notes, 0 undecryptable, 0 rejected. 14 Dec so far (UTC): 40 reader views on 36 pages, 3 reads, median 1 s visible; apart: 16 reused-id, 12 bot, 8 webdriver (my one test load among them), 7 googlebot. All referrers empty.
 - Found and fixed (template 8e9c843): one page-load id on 19 views across pages, screens and three hours, so an undeclared crawler with a fixed random source; the report now counts any id seen on more than one page as reused-id, apart from readers.
+- 14 Dec 07:46Z: 90 notes, 0 undecryptable, 0 rejected. 14 Dec so far: 68 reader views on 62 pages, 6 reads, median 23.5 s visible; 63 desktop, 5 phone; 67 of 68 with no referrer, 1 internal. Apart: 36 reused-id, 24 googlebot, 16 bot, 10 webdriver. Reading: almost every 'reader' view arrives with no referrer and no internal navigation, which suggests most are still undeclared automated fetches, not people; reads stay low (6 of 68).
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
