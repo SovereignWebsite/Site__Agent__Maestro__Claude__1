@@ -1,7 +1,7 @@
 {
  "about": "Dinis Cruz's open questions from account A's agents: one place, kept by cl-1.pa@dinis. open-questions.md is built from this file (python3 build.py). Agents are named, never sessions. An item closes only when its owner says it is answered; closed items stay under answered for a week.",
  "keeper": "cl-1.pa@dinis",
- "updated": "2026-12-14T14:33Z",
+ "updated": "2026-12-14T14:37Z",
  "groups": {
   "decide": "Decide (a word or a line)",
   "approve": "Approve in that agent's own session (its permission checks accept your word only there)",
@@ -447,11 +447,11 @@
   {
    "id": "Q50",
    "group": "decide",
-   "question": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. Renew it (same vault scope), pin a new agent key, or let it end? Without one, CRM app CI goes red from 16 Dec. (Event-day data is in CRM vault lw6wfak9 on account B; no account A agent holds its key.)",
-   "asked_by": "cl-1.ios.crm",
+   "question": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. b.maestro's advice: move the pin to cl-8.crm.blackhat-eu (you moved the CRM and Black Hat follow-up to cl-8 on 10 Dec), with an optional short bridge on cl-2.crm.blackhat-eu gen 4's current key. Or renew, or let it end? Without one, CRM app CI goes red from 16 Dec.",
+   "asked_by": "cl-1.ios.crm, b.maestro (advice)",
    "answer_in": "cl-1.ios.crm",
    "since": "2026-12-14T11:56Z",
-   "source": "Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9)"
+   "source": "Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9); Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md (6d0eea1)"
   },
   {
    "id": "Q51",
@@ -525,6 +525,24 @@
    "answer_in": "cl-1.maestro",
    "since": "2026-12-14T11:57Z",
    "source": "Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc)"
+  },
+  {
+   "id": "Q59",
+   "group": "approve",
+   "question": "Yes to push the Black Hat day 1 map (31 people) from cl-2.crm.blackhat-eu gen 4's local copy into CRM vault lw6wfak9 (step 1 of the follow-up)?",
+   "asked_by": "b.maestro (account B)",
+   "answer_in": "cl-2.crm.blackhat-eu gen 4 (account B)",
+   "since": "2026-12-14T14:15Z",
+   "source": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md (6d0eea1)"
+  },
+  {
+   "id": "Q60",
+   "group": "decide",
+   "question": "Account B has bandwidth: should it take a no-people package, P2, P8 or P9?",
+   "asked_by": "b.maestro (account B)",
+   "answer_in": "b.maestro (account B)",
+   "since": "2026-12-14T14:15Z",
+   "source": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md (6d0eea1)"
   }
  ],
  "answered": [
@@ -546,6 +564,7 @@
   "words": "my focus today is the MKS , health and BH CRM + Follow-up",
   "ids": [
    "Q50",
+   "Q59",
    "Q03",
    "Q06",
    "Q07",

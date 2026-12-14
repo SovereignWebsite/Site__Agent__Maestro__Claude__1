@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-1.pa@dinis (gen 1)",
- "updated": "2026-12-14T14:33Z",
+ "updated": "2026-12-14T14:37Z",
  "source": "account A agents' own records (agent.json waiting_on, now.md, debriefs) and their last messages, checked at source; registry site/factory/dinis-cruz/cl-1/agent.json",
  "note": "Each line is typed in the session of the agent named in 'where'. Session links are left out of this public file on purpose.",
  "today": [
@@ -16,6 +16,7 @@
   "words": "my focus today is the MKS , health and BH CRM + Follow-up",
   "ids": [
    "Q50",
+   "Q59",
    "Q03",
    "Q06",
    "Q07",
@@ -772,17 +773,17 @@
   {
    "id": "Q50",
    "since": "2026-12-14T11:56Z",
-   "agent": "cl-1.ios.crm",
+   "agent": "cl-1.ios.crm, b.maestro (advice)",
    "owner": "cl-1.ios.crm",
    "where": "cl-1.ios.crm",
-   "ask": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. Renew it (same vault scope), pin a new agent key, or let it end? Without one, CRM app CI goes red from 16 Dec. (Event-day data is in CRM vault lw6wfak9 on account B; no account A agent holds its key.)",
-   "line": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. Renew it (same vault scope), pin a new agent key, or let it end? Without one, CRM app CI goes red from 16 Dec. (Event-day data is in CRM vault lw6wfak9 on account B; no account A agent holds its key.)",
-   "what": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. Renew it (same vault scope), pin a new agent key, or let it end? Without one, CRM app CI goes red from 16 Dec. (Event-day data is in CRM vault lw6wfak9 on account B; no account A agent holds its key.)",
+   "ask": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. b.maestro's advice: move the pin to cl-8.crm.blackhat-eu (you moved the CRM and Black Hat follow-up to cl-8 on 10 Dec), with an optional short bridge on cl-2.crm.blackhat-eu gen 4's current key. Or renew, or let it end? Without one, CRM app CI goes red from 16 Dec.",
+   "line": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. b.maestro's advice: move the pin to cl-8.crm.blackhat-eu (you moved the CRM and Black Hat follow-up to cl-8 on 10 Dec), with an optional short bridge on cl-2.crm.blackhat-eu gen 4's current key. Or renew, or let it end? Without one, CRM app CI goes red from 16 Dec.",
+   "what": "URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. b.maestro's advice: move the pin to cl-8.crm.blackhat-eu (you moved the CRM and Black Hat follow-up to cl-8 on 10 Dec), with an optional short bridge on cl-2.crm.blackhat-eu gen 4's current key. Or renew, or let it end? Without one, CRM app CI goes red from 16 Dec.",
    "why": "",
    "note": "",
    "area": "decide",
    "kind": "decide",
-   "source": "Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9)"
+   "source": "Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9); Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md (6d0eea1)"
   },
   {
    "id": "Q51",
@@ -903,6 +904,36 @@
    "area": "decide",
    "kind": "decide",
    "source": "Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc)"
+  },
+  {
+   "id": "Q59",
+   "since": "2026-12-14T14:15Z",
+   "agent": "b.maestro (account B)",
+   "owner": "b.maestro",
+   "where": "cl-2.crm.blackhat-eu gen 4 (account B)",
+   "ask": "Yes to push the Black Hat day 1 map (31 people) from cl-2.crm.blackhat-eu gen 4's local copy into CRM vault lw6wfak9 (step 1 of the follow-up)?",
+   "line": "Yes to push the Black Hat day 1 map (31 people) from cl-2.crm.blackhat-eu gen 4's local copy into CRM vault lw6wfak9 (step 1 of the follow-up)?",
+   "what": "Yes to push the Black Hat day 1 map (31 people) from cl-2.crm.blackhat-eu gen 4's local copy into CRM vault lw6wfak9 (step 1 of the follow-up)?",
+   "why": "",
+   "note": "",
+   "area": "approve",
+   "kind": "approve",
+   "source": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md (6d0eea1)"
+  },
+  {
+   "id": "Q60",
+   "since": "2026-12-14T14:15Z",
+   "agent": "b.maestro (account B)",
+   "owner": "b.maestro",
+   "where": "b.maestro (account B)",
+   "ask": "Account B has bandwidth: should it take a no-people package, P2, P8 or P9?",
+   "line": "Account B has bandwidth: should it take a no-people package, P2, P8 or P9?",
+   "what": "Account B has bandwidth: should it take a no-people package, P2, P8 or P9?",
+   "why": "",
+   "note": "",
+   "area": "decide",
+   "kind": "decide",
+   "source": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md (6d0eea1)"
   }
  ],
  "ready_to_look_at": [],
