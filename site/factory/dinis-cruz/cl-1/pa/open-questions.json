@@ -182,11 +182,11 @@
   {
    "id": "Q21",
    "group": "decide",
-   "question": "Newsletter: approve workflow 0.2; which Gmail account sends in your name (it suggests yours for personal issues); what goes on the author line (your name on personal issues, the agent's on the regular one)?",
+   "question": "Newsletter: author line in one word, Dinis, agent or split (it recommends split: your name on personal issues, the agent's on the regular one); workflow 0.2 yes or what to change; which Gmail account sends in your name (it suggests yours for personal issues)?",
    "asked_by": "cl-1.newsroom.crm (also cl-1.decisions item 10)",
    "answer_in": "cl-1.newsroom.crm",
    "since": "2026-12-10T20:29Z",
-   "source": "Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/agent.json (3862c1d); now.md (907c433)"
+   "source": "Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/agent.json (3862c1d); now.md (907c433); Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09)"
   },
   {
    "id": "Q22",
@@ -457,6 +457,24 @@
    "answer_in": "cl-1.ios.crm",
    "since": "2026-12-14T11:56Z",
    "source": "Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9)"
+  },
+  {
+   "id": "Q52",
+   "group": "approve",
+   "question": "Yes to start the newsletter agent (decided by cl-1.decisions 6a; it quotes first)?",
+   "asked_by": "cl-1.newsroom.crm",
+   "answer_in": "cl-1.maestro",
+   "since": "2026-12-14T11:56Z",
+   "source": "Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09)"
+  },
+  {
+   "id": "Q53",
+   "group": "decide",
+   "question": "Seal a Black Hat vault key to cl-1.newsroom.crm? Only useful if you want Black Hat contacts in the newsletter (then your yes per person, consent first).",
+   "asked_by": "cl-1.newsroom.crm",
+   "answer_in": "cl-1.newsroom.crm",
+   "since": "2026-12-14T11:56Z",
+   "source": "Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09)"
   }
  ],
  "answered": [
@@ -490,11 +508,18 @@
    "Q10",
    "Q18",
    "Q09",
+   "Q21",
    "Q19",
    "Q20",
    "Q48",
    "Q49",
-   "Q51"
+   "Q51",
+   "Q52",
+   "Q53"
+  ],
+  "notes": [
+   "Black Hat CRM vault lw6wfak9 is kept by cl-8.crm.blackhat-eu (account B); the iOS app pins cl-2.crm.blackhat-eu to it; no account A agent holds its key. Its 10 Dec counts (unchecked): 3 days, 57 people, 54 shared people, 49 orgs, 38 leads, 3 drafts in Gmail.",
+   "Not processed in lw6wfak9: day 1's rebuilt map never pushed; day 1, 23 of 31 people without a draft; day 2, 5 without a draft, 10 with no email; day 3, 8 unsent drafts. Any agent doing this needs that vault key sealed to it and your yes (cl-1.newsroom.crm debrief, P5 and P6)."
   ]
  }
 }

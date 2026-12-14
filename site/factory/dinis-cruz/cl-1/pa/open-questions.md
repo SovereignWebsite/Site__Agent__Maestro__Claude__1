@@ -1,6 +1,6 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T11:57Z. 50 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T11:57Z. 52 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 
@@ -19,11 +19,16 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - Q10: Health check calls: Google data rules for agent grants, sharing wording, 28-day rule, "select all", privacy lines, credit activity page, device label. Answer any in a line. (answer in cl-1.health.template)
 - Q18: Scan a health check grant QR with a phone. (answer in cl-1.health.template)
 - Q09: Encrypt the health check's own questions file? (advice: once the data key is wrapped or moved out of app data) (answer in cl-1.health.template)
+- Q21: Newsletter: author line in one word, Dinis, agent or split (it recommends split: your name on personal issues, the agent's on the regular one); workflow 0.2 yes or what to change; which Gmail account sends in your name (it suggests yours for personal issues)? (answer in cl-1.newsroom.crm)
 - Q19: Name for the security industry agent: Site__Agent__Security__Industry__Analyst (its suggestion)? (answer in cl-1.reporter.blackhat-eu)
 - Q20: Black Hat Europe company research: "yes, start", and in what order? (it suggests Titanium and Diamond first, 16 companies) (answer in cl-1.reporter.blackhat-eu)
 - Q48: Seal the event-day vault keys (cl-1.event-aide.blackhat-eu's vaults, and newsroom.crm's v9t3ji96 held by cl-1.maestro) to cl-1.reporter.blackhat-eu's key, so it can merge event-day data? (answer in cl-1.reporter.blackhat-eu)
 - Q49: May its fit-with-our-work notes (built on our services catalogue and policies; no people's data) go to other accounts or ChatGPT? (answer in cl-1.reporter.blackhat-eu)
 - Q51: Close the external TestFlight group: confirm (it reached the agent second-hand, your words to b.maestro 9 Dec 15:58Z), and for the CRM app only or every iOS app? Closing it is done in App Store Connect. (answer in cl-1.ios.crm)
+- Q52: Yes to start the newsletter agent (decided by cl-1.decisions 6a; it quotes first)? (answer in cl-1.maestro)
+- Q53: Seal a Black Hat vault key to cl-1.newsroom.crm? Only useful if you want Black Hat contacts in the newsletter (then your yes per person, consent first). (answer in cl-1.newsroom.crm)
+- Note: Black Hat CRM vault lw6wfak9 is kept by cl-8.crm.blackhat-eu (account B); the iOS app pins cl-2.crm.blackhat-eu to it; no account A agent holds its key. Its 10 Dec counts (unchecked): 3 days, 57 people, 54 shared people, 49 orgs, 38 leads, 3 drafts in Gmail.
+- Note: Not processed in lw6wfak9: day 1's rebuilt map never pushed; day 1, 23 of 31 people without a draft; day 2, 5 without a draft, 10 with no email; day 3, 8 unsent drafts. Any agent doing this needs that vault key sealed to it and your yes (cl-1.newsroom.crm debrief, P5 and P6).
 
 ## Decide (a word or a line)
 
@@ -49,8 +54,8 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-09T16:44Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); restart.md (75b8e1b); Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9).
 - **Q20** Black Hat Europe company research: "yes, start", and in what order? (it suggests Titanium and Diamond first, 16 companies)  
   Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-09T16:44Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); now.md (059ac55); Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9).
-- **Q21** Newsletter: approve workflow 0.2; which Gmail account sends in your name (it suggests yours for personal issues); what goes on the author line (your name on personal issues, the agent's on the regular one)?  
-  Asked by cl-1.newsroom.crm (also cl-1.decisions item 10); answer in: cl-1.newsroom.crm; since 2026-12-10T20:29Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/agent.json (3862c1d); now.md (907c433).
+- **Q21** Newsletter: author line in one word, Dinis, agent or split (it recommends split: your name on personal issues, the agent's on the regular one); workflow 0.2 yes or what to change; which Gmail account sends in your name (it suggests yours for personal issues)?  
+  Asked by cl-1.newsroom.crm (also cl-1.decisions item 10); answer in: cl-1.newsroom.crm; since 2026-12-10T20:29Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/agent.json (3862c1d); now.md (907c433); Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09).
 - **Q22** F-0004 partner pitch pack: its own repository, or stay on the Factory site as an example?  
   Asked by cl-1.decisions (item 1); answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 1.
 - **Q24** Sign off F-0003 and F-0011 at d9f8b48?  
@@ -95,6 +100,8 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.ios.crm; answer in: cl-1.ios.crm; since 2026-12-14T11:56Z; source: Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9).
 - **Q51** Close the external TestFlight group: confirm (it reached the agent second-hand, your words to b.maestro 9 Dec 15:58Z), and for the CRM app only or every iOS app? Closing it is done in App Store Connect.  
   Asked by cl-1.ios.crm; answer in: cl-1.ios.crm; since 2026-12-14T11:56Z; source: Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9).
+- **Q53** Seal a Black Hat vault key to cl-1.newsroom.crm? Only useful if you want Black Hat contacts in the newsletter (then your yes per person, consent first).  
+  Asked by cl-1.newsroom.crm; answer in: cl-1.newsroom.crm; since 2026-12-14T11:56Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09).
 
 ## Approve in that agent's own session (its permission checks accept your word only there)
 
@@ -110,6 +117,8 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.send.conductor; answer in: cl-1.send.conductor; since 2026-12-10T20:31Z; source: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/send/agent.json (6228c92).
 - **Q46** Add the module-preload feature to the site seed?  
   Asked by cl-1.infra; answer in: cl-1.infra; since 2026-12-14T01:26Z; source: Site__Agent__Infra now.md item 15 (c972d3d); its message to you 01:26Z.
+- **Q52** Yes to start the newsletter agent (decided by cl-1.decisions 6a; it quotes first)?  
+  Asked by cl-1.newsroom.crm; answer in: cl-1.maestro; since 2026-12-14T11:56Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09).
 
 ## Do yourself
 

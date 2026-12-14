@@ -32,3 +32,6 @@
 
 ## 2026-12-14T11:57Z
 - cl-1.ios.crm debrief (via cl-1.maestro 11:57Z), checked at Site__Agent__Dev-iOS 381d2f9: Q50 URGENT (CRM pin ends 15 Dec 23:59Z; top of focus) and Q51 (external TestFlight group). 50 open.
+
+## 2026-12-14T11:57Z
+- cl-1.newsroom.crm debrief (via cl-1.maestro), checked at Site__Agent__CRM 2f90e09: Q21 sharpened (author line in one word, it recommends split), Q52 (yes in cl-1.maestro's session to start the newsletter agent), Q53 (seal a Black Hat vault key to it, only for contacts in the newsletter). Black Hat CRM facts and unprocessed gaps added as notes under today's focus. 52 open.

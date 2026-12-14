@@ -10,6 +10,7 @@ if f:
     byid = {i["id"]: i for i in d["open"]}
     out += [f"## Today's focus (set {f['set']}: \"{f['words']}\")", ""]
     out += [f"- {x}: {byid[x]['question']} (answer in {byid[x]['answer_in']})" for x in f["ids"] if x in byid]
+    out += [f"- Note: {x}" for x in f.get("notes", [])]
     out.append("")
 for g, title in d["groups"].items():
     items = [i for i in d["open"] if i["group"] == g]
