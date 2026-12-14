@@ -1,7 +1,7 @@
 {
  "about": "Dinis Cruz's open questions from account A's agents: one place, kept by cl-1.pa@dinis. open-questions.md is built from this file (python3 build.py). Agents are named, never sessions. An item closes only when its owner says it is answered; closed items stay under answered for a week.",
  "keeper": "cl-1.pa@dinis",
- "updated": "2026-12-14T11:56Z",
+ "updated": "2026-12-14T11:58Z",
  "groups": {
   "decide": "Decide (a word or a line)",
   "approve": "Approve in that agent's own session (its permission checks accept your word only there)",
@@ -168,16 +168,16 @@
    "asked_by": "cl-1.reporter.blackhat-eu",
    "answer_in": "cl-1.reporter.blackhat-eu",
    "since": "2026-12-09T16:44Z",
-   "source": "Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); restart.md (75b8e1b)"
+   "source": "Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); restart.md (75b8e1b); Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9)"
   },
   {
    "id": "Q20",
    "group": "decide",
-   "question": "Start the Black Hat Europe company research?",
+   "question": "Black Hat Europe company research: \"yes, start\", and in what order? (it suggests Titanium and Diamond first, 16 companies)",
    "asked_by": "cl-1.reporter.blackhat-eu",
    "answer_in": "cl-1.reporter.blackhat-eu",
    "since": "2026-12-09T16:44Z",
-   "source": "Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); now.md (059ac55)"
+   "source": "Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); now.md (059ac55); Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9)"
   },
   {
    "id": "Q21",
@@ -421,6 +421,24 @@
    "answer_in": "cl-1.infra",
    "since": "2026-12-14T00:58Z",
    "source": "Site__Agent__Infra now.md open item 5 (c972d3d); its message to you 00:58Z"
+  },
+  {
+   "id": "Q48",
+   "group": "decide",
+   "question": "Seal the event-day vault keys (cl-1.event-aide.blackhat-eu's vaults, and newsroom.crm's v9t3ji96 held by cl-1.maestro) to cl-1.reporter.blackhat-eu's key, so it can merge event-day data?",
+   "asked_by": "cl-1.reporter.blackhat-eu",
+   "answer_in": "cl-1.reporter.blackhat-eu",
+   "since": "2026-12-14T11:55Z",
+   "source": "Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9)"
+  },
+  {
+   "id": "Q49",
+   "group": "decide",
+   "question": "May its fit-with-our-work notes (built on our services catalogue and policies; no people's data) go to other accounts or ChatGPT?",
+   "asked_by": "cl-1.reporter.blackhat-eu",
+   "answer_in": "cl-1.reporter.blackhat-eu",
+   "since": "2026-12-14T11:55Z",
+   "source": "Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9)"
   }
  ],
  "answered": [
@@ -454,7 +472,9 @@
    "Q18",
    "Q09",
    "Q19",
-   "Q20"
+   "Q20",
+   "Q48",
+   "Q49"
   ]
  }
 }

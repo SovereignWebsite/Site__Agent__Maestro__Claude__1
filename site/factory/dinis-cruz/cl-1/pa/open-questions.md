@@ -1,6 +1,6 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T11:56Z. 46 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T11:58Z. 48 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 
@@ -19,7 +19,9 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - Q18: Scan a health check grant QR with a phone. (answer in cl-1.health.template)
 - Q09: Encrypt the health check's own questions file? (advice: once the data key is wrapped or moved out of app data) (answer in cl-1.health.template)
 - Q19: Name for the security industry agent: Site__Agent__Security__Industry__Analyst (its suggestion)? (answer in cl-1.reporter.blackhat-eu)
-- Q20: Start the Black Hat Europe company research? (answer in cl-1.reporter.blackhat-eu)
+- Q20: Black Hat Europe company research: "yes, start", and in what order? (it suggests Titanium and Diamond first, 16 companies) (answer in cl-1.reporter.blackhat-eu)
+- Q48: Seal the event-day vault keys (cl-1.event-aide.blackhat-eu's vaults, and newsroom.crm's v9t3ji96 held by cl-1.maestro) to cl-1.reporter.blackhat-eu's key, so it can merge event-day data? (answer in cl-1.reporter.blackhat-eu)
+- Q49: May its fit-with-our-work notes (built on our services catalogue and policies; no people's data) go to other accounts or ChatGPT? (answer in cl-1.reporter.blackhat-eu)
 
 ## Decide (a word or a line)
 
@@ -42,9 +44,9 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - **Q12** Observatory (optional): commit log kept all in Git, 3 months then a vault, or daily summaries after 30 days? A proper share card (quote first)? Private repositories stay invisible (its advice)?  
   Asked by cl-1.observatory; answer in: cl-1.observatory; since 2026-12-14T01:28Z; source: cl-1.observatory's message to you, 01:28Z.
 - **Q19** Name for the security industry agent: Site__Agent__Security__Industry__Analyst (its suggestion)?  
-  Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-09T16:44Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); restart.md (75b8e1b).
-- **Q20** Start the Black Hat Europe company research?  
-  Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-09T16:44Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); now.md (059ac55).
+  Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-09T16:44Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); restart.md (75b8e1b); Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9).
+- **Q20** Black Hat Europe company research: "yes, start", and in what order? (it suggests Titanium and Diamond first, 16 companies)  
+  Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-09T16:44Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/agent.json (8611617); now.md (059ac55); Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9).
 - **Q21** Newsletter: approve workflow 0.2; which Gmail account sends in your name (it suggests yours for personal issues); what goes on the author line (your name on personal issues, the agent's on the regular one)?  
   Asked by cl-1.newsroom.crm (also cl-1.decisions item 10); answer in: cl-1.newsroom.crm; since 2026-12-10T20:29Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/agent.json (3862c1d); now.md (907c433).
 - **Q22** F-0004 partner pitch pack: its own repository, or stay on the Factory site as an example?  
@@ -83,6 +85,10 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.promptugal.editor; answer in: cl-1.promptugal.editor; since 2026-12-13T17:07Z; source: PrompTugal__Agent__Editor promptugal-editor/now.md and status/index.html (c4a09c7); Site__Agent__Conductor services/now.md (6228c92).
 - **Q47** Which existing sites to refresh for asset stamping, the site-tests deploy gate and the post-deploy check (site by site)?  
   Asked by cl-1.infra; answer in: cl-1.infra; since 2026-12-14T00:58Z; source: Site__Agent__Infra now.md open item 5 (c972d3d); its message to you 00:58Z.
+- **Q48** Seal the event-day vault keys (cl-1.event-aide.blackhat-eu's vaults, and newsroom.crm's v9t3ji96 held by cl-1.maestro) to cl-1.reporter.blackhat-eu's key, so it can merge event-day data?  
+  Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-14T11:55Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9).
+- **Q49** May its fit-with-our-work notes (built on our services catalogue and policies; no people's data) go to other accounts or ChatGPT?  
+  Asked by cl-1.reporter.blackhat-eu; answer in: cl-1.reporter.blackhat-eu; since 2026-12-14T11:55Z; source: Site__Agent__Reporter site/factory/dinis-cruz/cl-1/debrief-2026-12-14.md (5dbeaf9).
 
 ## Approve in that agent's own session (its permission checks accept your word only there)
 
