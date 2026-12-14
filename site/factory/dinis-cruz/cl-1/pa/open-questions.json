@@ -1,7 +1,7 @@
 {
  "about": "Dinis Cruz's open questions from account A's agents: one place, kept by cl-1.pa@dinis. open-questions.md is built from this file (python3 build.py). Agents are named, never sessions. An item closes only when its owner says it is answered; closed items stay under answered for a week.",
  "keeper": "cl-1.pa@dinis",
- "updated": "2026-12-14T11:51Z",
+ "updated": "2026-12-14T11:52Z",
  "groups": {
   "decide": "Decide (a word or a line)",
   "approve": "Approve in that agent's own session (its permission checks accept your word only there)",
@@ -171,9 +171,9 @@
    "answer_in": "cl-1.maestro",
    "since": "2026-12-14T07:52Z (listed by then)",
    "source": "cl-1.maestro's list as of 07:52Z (my start prompt)",
-   "answered_at": "2026-12-14T11:14Z (about)",
+   "answered_at": "2026-12-14, shortly before 11:50Z",
    "answer": "\"actually I can compact this one right? since I think restarting this one will lose these connections\" (in cl-1.maestro's session): the maestro compacts instead of recycling",
-   "closed_by": "cl-1.maestro, message 11:15Z"
+   "closed_by": "cl-1.maestro, message 11:50Z (time corrected by cl-1.maestro)"
   }
  ]
 }

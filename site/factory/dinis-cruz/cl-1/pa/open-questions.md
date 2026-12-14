@@ -1,6 +1,6 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T11:51Z. 17 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T11:52Z. 17 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 
@@ -49,4 +49,4 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 
 ## Answered (kept a week)
 
-- **Q13** Start cl-1.maestro gen 3 and hand the vault keys over? Answered 2026-12-14T11:14Z (about): "actually I can compact this one right? since I think restarting this one will lose these connections" (in cl-1.maestro's session): the maestro compacts instead of recycling (closed by cl-1.maestro, message 11:15Z).
+- **Q13** Start cl-1.maestro gen 3 and hand the vault keys over? Answered 2026-12-14, shortly before 11:50Z: "actually I can compact this one right? since I think restarting this one will lose these connections" (in cl-1.maestro's session): the maestro compacts instead of recycling (closed by cl-1.maestro, message 11:50Z (time corrected by cl-1.maestro)).
