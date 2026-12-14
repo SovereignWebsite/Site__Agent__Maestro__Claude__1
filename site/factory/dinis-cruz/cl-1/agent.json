@@ -163,12 +163,14 @@
   },
   {
    "name": "cl-1.health.conductor@dinis",
-   "generation": 1,
-   "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+   "generation": 2,
+   "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
    "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/health/)",
    "work": "Sovereignty Health go-to-market cell (working name): four sites (Digital Me, Knee score with Omni Health and mykneescore.com, Health metrics, Supplements), sponsored by Risk Mandate and Omni Health",
    "started": "2026-12-13T13:24Z",
-   "basis": "Dinis in cl-1.google.conductor's session 13 Dec 13:05:06Z (event 117abb08, go to market, three sites) and 13:23:11Z (event 1aa00cca): 'can you ask the conductor to start the cell, the agile cell, and start onboarding the agents ... add a fourth one ... based on supplements'"
+   "basis": "Dinis in cl-1.google.conductor's session 13 Dec 13:05:06Z (event 117abb08, go to market, three sites) and 13:23:11Z (event 1aa00cca): 'can you ask the conductor to start the cell, the agile cell, and start onboarding the agents ... add a fourth one ... based on supplements'",
+   "started_gen2": "2026-12-14T05:58:03Z",
+   "basis_gen2": "gen 1 at 765k after a compaction asked for gen 2 (14 Dec 05:57Z); hand-over Site__Agent__Conductor a8c7844"
   },
   {
    "name": "cl-1.health.template@dinis",
