@@ -1,6 +1,6 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T11:57Z. 52 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-14T11:58Z. 57 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 
@@ -27,8 +27,14 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
 - Q51: Close the external TestFlight group: confirm (it reached the agent second-hand, your words to b.maestro 9 Dec 15:58Z), and for the CRM app only or every iOS app? Closing it is done in App Store Connect. (answer in cl-1.ios.crm)
 - Q52: Yes to start the newsletter agent (decided by cl-1.decisions 6a; it quotes first)? (answer in cl-1.maestro)
 - Q53: Seal a Black Hat vault key to cl-1.newsroom.crm? Only useful if you want Black Hat contacts in the newsletter (then your yes per person, consent first). (answer in cl-1.newsroom.crm)
+- Q54: Review the 16 Black Hat follow-ups and 10 drafts in vault 491abuv8 (follow-ups/follow-ups.md); drafts only, you send. (answer in cl-1.event-aide.blackhat-eu)
+- Q55: Five open questions in vault 491abuv8: one person's surname and track, one repository link, one person's identity, whether one handwritten-page photo stays private, persona guide to writer-15. (answer in cl-1.event-aide.blackhat-eu)
+- Q56: Did you take Black Hat notes on 9 to 13 Dec (9 Dec: OWASP summit)? Nothing reached the event aide after 8 Dec; send them if you have them. (answer in cl-1.event-aide.blackhat-eu)
+- Q57: Yes to fix the old name (bh-eu.aide@dinis) in the event aide's CLAUDE.md? (answer in cl-1.event-aide.blackhat-eu)
+- Q58: The event aide is past 600k (its rule: compaction, no successor unless you ask): start a new generation or retire it? cl-1.maestro holds its vault key. (answer in cl-1.maestro)
 - Note: Black Hat CRM vault lw6wfak9 is kept by cl-8.crm.blackhat-eu (account B); the iOS app pins cl-2.crm.blackhat-eu to it; no account A agent holds its key. Its 10 Dec counts (unchecked): 3 days, 57 people, 54 shared people, 49 orgs, 38 leads, 3 drafts in Gmail.
 - Note: Not processed in lw6wfak9: day 1's rebuilt map never pushed; day 1, 23 of 31 people without a draft; day 2, 5 without a draft, 10 with no email; day 3, 8 unsent drafts. Any agent doing this needs that vault key sealed to it and your yes (cl-1.newsroom.crm debrief, P5 and P6).
+- Note: Event-day notes vault 491abuv8 (bhe26-notes) covers 8 Dec only; cl-1.maestro holds its key (checked). F-0029 (posts and videos on your session recording) is on hold by you until the CRM flow is in place, and also needs the recording.
 
 ## Decide (a word or a line)
 
@@ -102,6 +108,10 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.ios.crm; answer in: cl-1.ios.crm; since 2026-12-14T11:56Z; source: Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-1/ios-crm/debrief-2026-12-14.md (381d2f9).
 - **Q53** Seal a Black Hat vault key to cl-1.newsroom.crm? Only useful if you want Black Hat contacts in the newsletter (then your yes per person, consent first).  
   Asked by cl-1.newsroom.crm; answer in: cl-1.newsroom.crm; since 2026-12-14T11:56Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09).
+- **Q55** Five open questions in vault 491abuv8: one person's surname and track, one repository link, one person's identity, whether one handwritten-page photo stays private, persona guide to writer-15.  
+  Asked by cl-1.event-aide.blackhat-eu; answer in: cl-1.event-aide.blackhat-eu; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
+- **Q58** The event aide is past 600k (its rule: compaction, no successor unless you ask): start a new generation or retire it? cl-1.maestro holds its vault key.  
+  Asked by cl-1.event-aide.blackhat-eu (hand-over in its debrief), via cl-1.maestro; answer in: cl-1.maestro; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
 
 ## Approve in that agent's own session (its permission checks accept your word only there)
 
@@ -119,6 +129,8 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.infra; answer in: cl-1.infra; since 2026-12-14T01:26Z; source: Site__Agent__Infra now.md item 15 (c972d3d); its message to you 01:26Z.
 - **Q52** Yes to start the newsletter agent (decided by cl-1.decisions 6a; it quotes first)?  
   Asked by cl-1.newsroom.crm; answer in: cl-1.maestro; since 2026-12-14T11:56Z; source: Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09).
+- **Q57** Yes to fix the old name (bh-eu.aide@dinis) in the event aide's CLAUDE.md?  
+  Asked by cl-1.event-aide.blackhat-eu; answer in: cl-1.event-aide.blackhat-eu; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
 
 ## Do yourself
 
@@ -142,6 +154,10 @@ Each line: the question; who asked; where to answer; since (UTC); source. Agents
   Asked by cl-1.decisions (item 6); answer in: cl-1.ios.sgit; since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 6.
 - **Q43** Send the link to the emoji site (or its repository) that cg-1.devrel worked on.  
   Asked by cl-1.devrel; answer in: cl-1.devrel; since 2026-12-13T13:45Z; source: its message to you 13:45Z 13 Dec (asked again 18:51Z).
+- **Q54** Review the 16 Black Hat follow-ups and 10 drafts in vault 491abuv8 (follow-ups/follow-ups.md); drafts only, you send.  
+  Asked by cl-1.event-aide.blackhat-eu; answer in: cl-1.event-aide.blackhat-eu; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
+- **Q56** Did you take Black Hat notes on 9 to 13 Dec (9 Dec: OWASP summit)? Nothing reached the event aide after 8 Dec; send them if you have them.  
+  Asked by cl-1.event-aide.blackhat-eu; answer in: cl-1.event-aide.blackhat-eu; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
 
 ## Answered (kept a week)
 

@@ -1,7 +1,7 @@
 {
  "about": "Dinis Cruz's open questions from account A's agents: one place, kept by cl-1.pa@dinis. open-questions.md is built from this file (python3 build.py). Agents are named, never sessions. An item closes only when its owner says it is answered; closed items stay under answered for a week.",
  "keeper": "cl-1.pa@dinis",
- "updated": "2026-12-14T11:57Z",
+ "updated": "2026-12-14T11:58Z",
  "groups": {
   "decide": "Decide (a word or a line)",
   "approve": "Approve in that agent's own session (its permission checks accept your word only there)",
@@ -475,6 +475,51 @@
    "answer_in": "cl-1.newsroom.crm",
    "since": "2026-12-14T11:56Z",
    "source": "Site__Agent__CRM site/factory/dinis-cruz/cl-1/newsroom-crm/debrief-2026-12-14.md (2f90e09)"
+  },
+  {
+   "id": "Q54",
+   "group": "do",
+   "question": "Review the 16 Black Hat follow-ups and 10 drafts in vault 491abuv8 (follow-ups/follow-ups.md); drafts only, you send.",
+   "asked_by": "cl-1.event-aide.blackhat-eu",
+   "answer_in": "cl-1.event-aide.blackhat-eu",
+   "since": "2026-12-14T11:57Z",
+   "source": "Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc)"
+  },
+  {
+   "id": "Q55",
+   "group": "decide",
+   "question": "Five open questions in vault 491abuv8: one person's surname and track, one repository link, one person's identity, whether one handwritten-page photo stays private, persona guide to writer-15.",
+   "asked_by": "cl-1.event-aide.blackhat-eu",
+   "answer_in": "cl-1.event-aide.blackhat-eu",
+   "since": "2026-12-14T11:57Z",
+   "source": "Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc)"
+  },
+  {
+   "id": "Q56",
+   "group": "do",
+   "question": "Did you take Black Hat notes on 9 to 13 Dec (9 Dec: OWASP summit)? Nothing reached the event aide after 8 Dec; send them if you have them.",
+   "asked_by": "cl-1.event-aide.blackhat-eu",
+   "answer_in": "cl-1.event-aide.blackhat-eu",
+   "since": "2026-12-14T11:57Z",
+   "source": "Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc)"
+  },
+  {
+   "id": "Q57",
+   "group": "approve",
+   "question": "Yes to fix the old name (bh-eu.aide@dinis) in the event aide's CLAUDE.md?",
+   "asked_by": "cl-1.event-aide.blackhat-eu",
+   "answer_in": "cl-1.event-aide.blackhat-eu",
+   "since": "2026-12-14T11:57Z",
+   "source": "Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc)"
+  },
+  {
+   "id": "Q58",
+   "group": "decide",
+   "question": "The event aide is past 600k (its rule: compaction, no successor unless you ask): start a new generation or retire it? cl-1.maestro holds its vault key.",
+   "asked_by": "cl-1.event-aide.blackhat-eu (hand-over in its debrief), via cl-1.maestro",
+   "answer_in": "cl-1.maestro",
+   "since": "2026-12-14T11:57Z",
+   "source": "Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc)"
   }
  ],
  "answered": [
@@ -515,11 +560,17 @@
    "Q49",
    "Q51",
    "Q52",
-   "Q53"
+   "Q53",
+   "Q54",
+   "Q55",
+   "Q56",
+   "Q57",
+   "Q58"
   ],
   "notes": [
    "Black Hat CRM vault lw6wfak9 is kept by cl-8.crm.blackhat-eu (account B); the iOS app pins cl-2.crm.blackhat-eu to it; no account A agent holds its key. Its 10 Dec counts (unchecked): 3 days, 57 people, 54 shared people, 49 orgs, 38 leads, 3 drafts in Gmail.",
-   "Not processed in lw6wfak9: day 1's rebuilt map never pushed; day 1, 23 of 31 people without a draft; day 2, 5 without a draft, 10 with no email; day 3, 8 unsent drafts. Any agent doing this needs that vault key sealed to it and your yes (cl-1.newsroom.crm debrief, P5 and P6)."
+   "Not processed in lw6wfak9: day 1's rebuilt map never pushed; day 1, 23 of 31 people without a draft; day 2, 5 without a draft, 10 with no email; day 3, 8 unsent drafts. Any agent doing this needs that vault key sealed to it and your yes (cl-1.newsroom.crm debrief, P5 and P6).",
+   "Event-day notes vault 491abuv8 (bhe26-notes) covers 8 Dec only; cl-1.maestro holds its key (checked). F-0029 (posts and videos on your session recording) is on hold by you until the CRM flow is in place, and also needs the recording."
   ]
  }
 }

@@ -35,3 +35,6 @@
 
 ## 2026-12-14T11:57Z
 - cl-1.newsroom.crm debrief (via cl-1.maestro), checked at Site__Agent__CRM 2f90e09: Q21 sharpened (author line in one word, it recommends split), Q52 (yes in cl-1.maestro's session to start the newsletter agent), Q53 (seal a Black Hat vault key to it, only for contacts in the newsletter). Black Hat CRM facts and unprocessed gaps added as notes under today's focus. 52 open.
+
+## 2026-12-14T11:58Z
+- cl-1.event-aide.blackhat-eu debrief (via cl-1.maestro), checked at Site__Agent__Event-Aide 10b4bcc: Q54 to Q58 (review follow-ups and drafts, five vault questions, notes for 9 to 13 Dec, CLAUDE.md name, recycle or retire). All four BH/CRM debriefs now in the list. 57 open.
