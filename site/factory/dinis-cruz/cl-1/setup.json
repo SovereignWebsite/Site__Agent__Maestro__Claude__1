@@ -133,5 +133,13 @@
   "not_used": "no other credential"
  },
  "role_file": "role.md next to this file",
- "updated_at": "2026-12-08T18:25Z"
+ "updated_at": "2026-12-08T18:25Z",
+ "secrets_incidents": [
+  {
+   "when": "2026-12-14T14:36Z",
+   "what": "pa-shared vault's read-only key printed in cl-1.pa's own session transcript by sgit clone output (not in any file, commit or message)",
+   "reported_by": "cl-1.pa",
+   "status": "not rotated: read-only, private transcript; put to Dinis (rotate = new vault, re-seal to three PAs). cl-1.pa now redacts clone output."
+  }
+ ]
 }
