@@ -436,6 +436,18 @@
    "started_by": "cl-1.health.conductor@dinis",
    "started": "2026-12-15T19:03Z",
    "basis": "Dinis in cl-1.health.conductor's session ~19:02Z, as relayed; start prompt Site__Agent__Conductor 34db3c1"
+  },
+  {
+   "name": "cl-1.health.simulation@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtLfC9K3Ht8zFUAApiQ",
+   "home": "SovereignWebsite/Site__Agent__Health",
+   "cell": "AgileCell__Service__Health, conductor cl-1.health.conductor@dinis",
+   "workplace": "SovereignWebsite/Site__Health__Simulation (requested of cl-1.infra)",
+   "started_by": "cl-1.health.conductor@dinis",
+   "started": "2026-12-15T19:13Z",
+   "basis": "Dinis in cl-1.health.conductor's session ~19:13Z, as relayed; brief Site__Agent__Conductor 7a03890",
+   "work": "'what if' simulations on a digital body; reactive, no schedules"
   }
  ],
  "waiting_on": [
