@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T14:12Z.
+Updated 2026-12-15T16:10Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -33,7 +33,7 @@ Updated 2026-12-15T14:12Z.
 
 ## Open
 - newsroom.sgit.ai counting is LIVE since v0.14.316 (14 Dec ~01:40Z): it loads config.js and sg-obs.js by src (deferred). Verified by me: the live snippet's sha256 matches the template's, the lanes and key match site.json, the disclosure and Pause switch are on /meter/. One headless test load landed and was drained (counted as a declared bot, not a reader). I drain by hand about every three hours until the workflow is approved.
-- My Knee Score (mykneescore.health.sovereignweb.site) asked for setup (relayed); waiting on Dinis's word in this session.
+- 15 Dec 16:05Z Dinis, unable to find this session, typed his instruction in cl-1.health.mykneescore's session and asked it to relay; I read it there at the source (event c6774e23). Acted on: sg-obs v1.1.0 (transparency panel showing every note as it was before sealing; SGObs.event for usage; template 761bd6b) and My Knee Score's private vaults and site.json (790227c; data looofvb7, report 8b1qborn; keeper sealed to cl-1.maestro). Not covered by his words: the workflow file. Asked for the host of 'the other health score'.
 - The workflow (`.github/workflows/sg-obs.yml`, drain and report every three hours) needs Dinis's yes in this session; until then I drain by hand in this session.
 - OBS_CREDS secret on the repository: Dinis or cl-1.infra.
 - The report read key for Dinis: he has no published key of his own that I can find; until then it is with cl-1.maestro (keeper copy).
