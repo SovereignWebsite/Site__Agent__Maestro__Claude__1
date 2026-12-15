@@ -58,3 +58,7 @@
 ## 2026-12-14T14:37Z
 - From b.maestro via cl-1.maestro, checked at Site__Agent__Maestro 6d0eea1 (account-b outbox): Q50 now carries its advice (move the iOS pin to cl-8.crm.blackhat-eu; optional bridge on cl-2.crm.blackhat-eu gen 4's key); Q59 (yes to push the day 1 map into lw6wfak9, in cl-2.crm.blackhat-eu gen 4's session) in focus; Q60 (account B takes P2, P8 or P9?). 59 open. These two are account B asks, listed because they sit on Dinis's Black Hat focus.
 - 2026-12-14T15:00Z: Key exposure: pa-shared read key in my transcript (14:35Z) logged in setup.json key_exposures; not an incident, no rotation (Dinis via cl-1.maestro 14:59Z).
+
+## 2026-12-15T07:40Z (daily report)
+- Refreshed from owners' records: closed Q01 (gen 6 key swap: yes, Health-Check 2a27c08), Q04 and Q05 (decided by cl-1.decisions, did not go to Dinis), Q06 and Q07 (My Knee Score profile note and typed scores live, v0.8), Q08 (agent access: template's own site yes; family sites off until a security review), Q16 (Supplements sign-in passed on his iPhone). Added Q61 to Q69 (gen 7 key swap, Site__Agent__Conductor attach for health.template, supplements cell, health cell compact, Site__SovereignWeb__Org, CRM vaults rule, services.video private vault, google.tools tests, maestro passphrase step). 61 open. Not yet rechecked at source this run: items outside the health cell (their owners' records unchanged since 14 Dec where read; session summaries used for the new ones, marked as such).
+- PDF reports/2026-12-15.pdf; vault app updated.

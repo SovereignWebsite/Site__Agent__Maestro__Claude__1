@@ -1,32 +1,25 @@
 # Dinis's open questions (account A)
 
-Kept by cl-1.pa@dinis. Updated 2026-12-14T14:37Z. 59 open. Source of truth: [open-questions.json](open-questions.json).
+Kept by cl-1.pa@dinis. Updated 2026-12-15T07:40Z. 61 open. Source of truth: [open-questions.json](open-questions.json).
 
 Each line: the question; who asked; where to answer; since (UTC); source. Agents are named, not sessions.
 
 ## Today: the few that matter
 
-Suggested by cl-1.pa from your focus words, most urgent first; change it with one line. Q50 has a deadline (15 Dec 23:59Z); Q01 is one word and restarts cl-1.health.template's paused hourly work; Q06 and Q07 are My Knee Score.
+Suggested by cl-1.pa from your focus (MKS, health, BH CRM and follow-up); change it with one line. Q50 is due tonight (15 Dec 23:59Z); Q59 is step 1 of the Black Hat follow-up; Q61 and Q62 each unblock cl-1.health.template.
 
 1. **Q50** URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. b.maestro's advice: move the pin to cl-8.crm.blackhat-eu (you moved the CRM and Black Hat follow-up to cl-8 on 10 Dec), with an optional short bridge on cl-2.crm.blackhat-eu gen 4's current key. Or renew, or let it end? Without one, CRM app CI goes red from 16 Dec. (answer in cl-1.ios.crm)
-2. **Q01** Yes to swap cl-1.google.dev gen 6's key into Site__Template__Health-Check? (answer in cl-1.health.template)
-3. **Q06** My Knee Score profile sheet: are the fields and wording right? (answer in cl-1.health.mykneescore)
-4. **Q07** My Knee Score: allow typing a score number for old paper results (needs a score column, a template change)? (answer in cl-1.health.mykneescore)
+2. **Q59** Yes to push the Black Hat day 1 map (31 people) from cl-2.crm.blackhat-eu gen 4's local copy into CRM vault lw6wfak9 (step 1 of the follow-up)? (answer in cl-2.crm.blackhat-eu gen 4 (account B))
+3. **Q61** Yes to swap cl-1.google.dev gen 7's key into Site__Template__Health-Check? (answer in cl-1.health.template)
+4. **Q62** Yes to attach Site__Agent__Conductor with push for cl-1.health.template, for its agent home (cl-1.jml needs it for the licence round)? (answer in cl-1.health.template)
 
 ## Today's focus (set 2026-12-14, between 11:51Z and 11:55Z: "my focus today is the MKS , health and BH CRM + Follow-up")
 
 - Q50: URGENT, by 15 Dec 23:59Z: the SGit CRM app's pin of cl-2.crm.blackhat-eu ends. b.maestro's advice: move the pin to cl-8.crm.blackhat-eu (you moved the CRM and Black Hat follow-up to cl-8 on 10 Dec), with an optional short bridge on cl-2.crm.blackhat-eu gen 4's current key. Or renew, or let it end? Without one, CRM app CI goes red from 16 Dec. (answer in cl-1.ios.crm)
 - Q59: Yes to push the Black Hat day 1 map (31 people) from cl-2.crm.blackhat-eu gen 4's local copy into CRM vault lw6wfak9 (step 1 of the follow-up)? (answer in cl-2.crm.blackhat-eu gen 4 (account B))
 - Q03: Visit counts on the health sites: yes to set up sg-obs vaults and lanes (My Knee Score asked first), and which pages count? (answer in cl-1.observability)
-- Q06: My Knee Score profile sheet: are the fields and wording right? (answer in cl-1.health.mykneescore)
-- Q07: My Knee Score: allow typing a score number for old paper results (needs a score column, a template change)? (answer in cl-1.health.mykneescore)
-- Q01: Yes to swap cl-1.google.dev gen 6's key into Site__Template__Health-Check? (answer in cl-1.health.template)
-- Q08: Agent access on the health sites (an AI provider gets the full data key): on or off? Off until you decide, after a security review. (answer in cl-1.health.conductor)
-- Q04: Top bar on the health family sites: combined, SovereignWeb plus family, or family only? (answer in cl-1.health.conductor)
-- Q05: Supplement Stack demo product notes: public? (answer in cl-1.health.conductor)
-- Q16: Supplements first sign-in check: open supplements/?check=1 (you or a person you pick). (answer in cl-1.health.conductor)
 - Q17: Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1). (answer in cl-1.health.conductor)
-- Q10: Health check calls: Google data rules for agent grants, sharing wording, 28-day rule, "select all", privacy lines, credit activity page, device label. Answer any in a line. (answer in cl-1.health.template)
+- Q10: Health check: encrypted browser copy (B19)? (its earlier calls, sharing wording, 28-day rule and others, are no longer on its list) (answer in cl-1.health.template)
 - Q18: Scan a health check grant QR with a phone. (answer in cl-1.health.template)
 - Q09: Encrypt the health check's own questions file? (advice: once the data key is wrapped or moved out of app data) (answer in cl-1.health.template)
 - Q21: Newsletter: author line in one word, Dinis, agent or split (it recommends split: your name on personal issues, the agent's on the regular one); workflow 0.2 yes or what to change; which Gmail account sends in your name (it suggests yours for personal issues)? (answer in cl-1.newsroom.crm)
@@ -42,27 +35,20 @@ Suggested by cl-1.pa from your focus words, most urgent first; change it with on
 - Q56: Did you take Black Hat notes on 9 to 13 Dec (9 Dec: OWASP summit)? Nothing reached the event aide after 8 Dec; send them if you have them. (answer in cl-1.event-aide.blackhat-eu)
 - Q57: Yes to fix the old name (bh-eu.aide@dinis) in the event aide's CLAUDE.md? (answer in cl-1.event-aide.blackhat-eu)
 - Q58: The event aide is past 600k (its rule: compaction, no successor unless you ask): start a new generation or retire it? cl-1.maestro holds its vault key. (answer in cl-1.maestro)
+- Q61: Yes to swap cl-1.google.dev gen 7's key into Site__Template__Health-Check? (answer in cl-1.health.template)
+- Q62: Yes to attach Site__Agent__Conductor with push for cl-1.health.template, for its agent home (cl-1.jml needs it for the licence round)? (answer in cl-1.health.template)
+- Q63: Supplements agentic cell (your 14 Dec 21:06Z words): which expert-role agents (doctor, nutritionist, vitamin expert, the relevant medical field), as sessions or sub-agents, and your yes to start them? (answer in cl-1.health.conductor)
 - Note: Black Hat CRM vault lw6wfak9 is kept by cl-8.crm.blackhat-eu (account B); the iOS app pins cl-2.crm.blackhat-eu to it; no account A agent holds its key. Its 10 Dec counts (unchecked): 3 days, 57 people, 54 shared people, 49 orgs, 38 leads, 3 drafts in Gmail.
 - Note: Not processed in lw6wfak9: day 1's rebuilt map never pushed; day 1, 23 of 31 people without a draft; day 2, 5 without a draft, 10 with no email; day 3, 8 unsent drafts. Any agent doing this needs that vault key sealed to it and your yes (cl-1.newsroom.crm debrief, P5 and P6).
 - Note: Event-day notes vault 491abuv8 (bhe26-notes) covers 8 Dec only; cl-1.maestro holds its key (checked). F-0029 (posts and videos on your session recording) is on hold by you until the CRM flow is in place, and also needs the recording.
 
 ## Decide (a word or a line)
 
-- **Q04** Top bar on the health family sites: combined, SovereignWeb plus family, or family only?  
-  Asked by cl-1.health.conductor (also carried by cl-1.google.dev, raised by cl-1.health.site); answer in: cl-1.health.conductor; since 2026-12-14T04:01Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab); Site__Agent__Dev google-dev/restart.md (f0a4e7f).
-- **Q05** Supplement Stack demo product notes: public?  
-  Asked by cl-1.health.conductor; answer in: cl-1.health.conductor; since 2026-12-14T01:27Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
-- **Q06** My Knee Score profile sheet: are the fields and wording right?  
-  Asked by cl-1.health.conductor; answer in: cl-1.health.mykneescore; since 2026-12-14T04:05Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
-- **Q07** My Knee Score: allow typing a score number for old paper results (needs a score column, a template change)?  
-  Asked by cl-1.health.conductor; answer in: cl-1.health.mykneescore; since 2026-12-14T09:19Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
-- **Q08** Agent access on the health sites (an AI provider gets the full data key): on or off? Off until you decide, after a security review.  
-  Asked by cl-1.health.conductor; answer in: cl-1.health.conductor; since 2026-12-14T09:19Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
 - **Q09** Encrypt the health check's own questions file? (advice: once the data key is wrapped or moved out of app data)  
   *May close without an answer:* Its adviser suggests encrypting only once the data key is wrapped or moved out of app data; may close by that change.  
   Asked by cl-1.google.dev, cl-1.health.template; answer in: cl-1.health.template; since 2026-12-14T06:37Z; source: Site__Agent__Dev google-dev/reviews/Site__Template__Health-Check/fc80ebf-b10-questions.md; cl-1.health.template now.md 09:12Z.
-- **Q10** Health check calls: Google data rules for agent grants, sharing wording, 28-day rule, "select all", privacy lines, credit activity page, device label. Answer any in a line.  
-  Asked by cl-1.health.template; answer in: cl-1.health.template; since 2026-12-14T04:12Z; source: Site__Template__Health-Check docs/keeper/cl-1.health.template/now.md 09:12Z (33df14a); its hourly wake is paused until you answer.
+- **Q10** Health check: encrypted browser copy (B19)? (its earlier calls, sharing wording, 28-day rule and others, are no longer on its list)  
+  Asked by cl-1.health.template; answer in: cl-1.health.template; since 2026-12-14T15:06Z; source: Site__Template__Health-Check docs/keeper/cl-1.health.template/now.md 03:11Z 15 Dec.
 - **Q11** Observatory: also cover PrompTugal, AgentiCCells and SGit-AI? (one config line each)  
   Asked by cl-1.maestro, cl-1.observatory; answer in: cl-1.observatory; since 2026-12-14T01:28Z; source: cl-1.observatory's message to you, 01:28Z; cl-1.maestro's list.
 - **Q12** Observatory (optional): commit log kept all in Git, 3 months then a vault, or daily summaries after 30 days? A proper share card (quote first)? Private repositories stay invisible (its advice)?  
@@ -128,11 +114,19 @@ Suggested by cl-1.pa from your focus words, most urgent first; change it with on
   Asked by cl-1.event-aide.blackhat-eu (hand-over in its debrief), via cl-1.maestro; answer in: cl-1.maestro; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
 - **Q60** Account B has bandwidth: should it take a no-people package, P2, P8 or P9?  
   Asked by b.maestro (account B); answer in: b.maestro (account B); since 2026-12-14T14:15Z; source: Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md (6d0eea1).
+- **Q63** Supplements agentic cell (your 14 Dec 21:06Z words): which expert-role agents (doctor, nutritionist, vitamin expert, the relevant medical field), as sessions or sub-agents, and your yes to start them?  
+  Asked by cl-1.health.conductor; answer in: cl-1.health.conductor; since 2026-12-14T21:08Z; source: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/agent.json waiting_on; decisions.md.
+- **Q64** Health cell: compact instead of recycling at 600k for the whole cell? (you said so for supplements and My Knee Score)  
+  Asked by cl-1.health.conductor, cl-1.maestro; answer in: cl-1.health.conductor; since 2026-12-15T01:46Z; source: its session summary 02:48Z 15 Dec; Site__Agent__Maestro__Claude__1 cl-1/now.md 01:46Z.
+- **Q65** Create Site__SovereignWeb__Org now, with sovereignweb.org once its Route 53 zone is in IaC?  
+  Asked by cl-1.infra (also cl-1.health.template); answer in: cl-1.infra; since 2026-12-14T12:50Z; source: its session summary 12:50Z 14 Dec; keeper now.md 15 Dec 03:11Z (sovereignweb.org).
+- **Q66** Does "No we can never publish those CRM vaults" stand as the rule for every vault that holds people's data?  
+  Asked by cl-1.send.conductor; answer in: cl-1.send.conductor; since 2026-12-14T15:03Z; source: its session summary 15:03Z 14 Dec.
+- **Q67** Services video: create a private vault now to hold uploads until the shared F-0041 vault key arrives?  
+  Asked by cl-1.services.video; answer in: cl-1.services.video; since 2026-12-14T13:25Z; source: its session summary 13:25Z 14 Dec.
 
 ## Approve in that agent's own session (its permission checks accept your word only there)
 
-- **Q01** Yes to swap cl-1.google.dev gen 6's key into Site__Template__Health-Check?  
-  Asked by cl-1.health.template; answer in: cl-1.health.template; since 2026-12-14T07:50Z; source: Site__Agent__Dev google-dev/now.md 07:53Z entry; Site__Template__Health-Check docs/keeper/cl-1.health.template/now.md 08:12Z (33df14a).
 - **Q02** Yes to push the sg-obs workflow (drain and report every three hours)?  
   Asked by cl-1.observability; answer in: cl-1.observability; since 2026-12-13T23:41Z; source: this repository, cl-1/observability/agent.json waiting_on (23fb7b4).
 - **Q03** Visit counts on the health sites: yes to set up sg-obs vaults and lanes (My Knee Score asked first), and which pages count?  
@@ -149,6 +143,10 @@ Suggested by cl-1.pa from your focus words, most urgent first; change it with on
   Asked by cl-1.event-aide.blackhat-eu; answer in: cl-1.event-aide.blackhat-eu; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
 - **Q59** Yes to push the Black Hat day 1 map (31 people) from cl-2.crm.blackhat-eu gen 4's local copy into CRM vault lw6wfak9 (step 1 of the follow-up)?  
   Asked by b.maestro (account B); answer in: cl-2.crm.blackhat-eu gen 4 (account B); since 2026-12-14T14:15Z; source: Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md (6d0eea1).
+- **Q61** Yes to swap cl-1.google.dev gen 7's key into Site__Template__Health-Check?  
+  Asked by cl-1.health.template, cl-1.health.conductor; answer in: cl-1.health.template; since 2026-12-15T02:30Z; source: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/agent.json waiting_on; Site__Template__Health-Check keeper now.md 03:11Z.
+- **Q62** Yes to attach Site__Agent__Conductor with push for cl-1.health.template, for its agent home (cl-1.jml needs it for the licence round)?  
+  Asked by cl-1.health.template, cl-1.health.conductor, cl-1.jml; answer in: cl-1.health.template; since 2026-12-14T15:06Z; source: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/agent.json waiting_on; keeper now.md 15:06Z.
 
 ## Do yourself
 
@@ -156,11 +154,10 @@ Suggested by cl-1.pa from your focus words, most urgent first; change it with on
   Asked by cl-1.observability (and cl-1.maestro); answer in: any; since 2026-12-13T23:41Z; source: cl-1/observability/agent.json waiting_on (23fb7b4); none in SovereignWebsite__IaC team/keys.json.
 - **Q15** Add the repository secret OBS_CREDS on SovereignWebsite/Site__Template__Observability (or ask cl-1.infra).  
   Asked by cl-1.observability; answer in: GitHub settings; since 2026-12-13T23:41Z; source: cl-1/observability/agent.json waiting_on (23fb7b4).
-- **Q16** Supplements first sign-in check: open supplements/?check=1 (you or a person you pick).  
-  Asked by cl-1.health.conductor; answer in: cl-1.health.conductor; since 2026-12-14T02:01Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
 - **Q17** Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1).  
   Asked by cl-1.health.conductor; answer in: cl-1.health.conductor; since 2026-12-14T06:00Z; source: Site__Agent__Conductor cl-1/health/agent.json waiting_on (300ffab).
 - **Q18** Scan a health check grant QR with a phone.  
+  *May close without an answer:* No longer on cl-1.health.template's waiting list (now.md 03:11Z 15 Dec); kept until it says so.  
   Asked by cl-1.health.template; answer in: cl-1.health.template; since 2026-12-14T09:12Z; source: Site__Template__Health-Check docs/keeper/cl-1.health.template/now.md 09:12Z (33df14a).
 - **Q23** Say where the Agentics Foundation (F-0025) and Black Hat Europe (F-0029) recordings are (also starts F-0029's delivery agent).  
   Asked by cl-1.decisions (item 2); answer in: cl-1.services.conductor (asked of an earlier generation; now gen 3); since 2026-12-08T18:27Z; source: Site__Agent__Decisions site/factory/dinis-cruz/cl-1/now.md (55d8af3) item 2.
@@ -177,7 +174,18 @@ Suggested by cl-1.pa from your focus words, most urgent first; change it with on
   Asked by cl-1.event-aide.blackhat-eu; answer in: cl-1.event-aide.blackhat-eu; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
 - **Q56** Did you take Black Hat notes on 9 to 13 Dec (9 Dec: OWASP summit)? Nothing reached the event aide after 8 Dec; send them if you have them.  
   Asked by cl-1.event-aide.blackhat-eu; answer in: cl-1.event-aide.blackhat-eu; since 2026-12-14T11:57Z; source: Site__Agent__Event-Aide site/factory/dinis-cruz/cl-1/event-aide/debrief-2026-12-14.md (10b4bcc).
+- **Q68** Google tools: testers on sovereign-apps and the iPhone/iPad Safari test of the Calendar connect page; Appdata /test/ clients A, B and C; yes or no to delete the landed review branches; and what you meant by "heal..."  
+  Asked by cl-1.google.tools; answer in: cl-1.google.tools; since 2026-12-15T01:51Z; source: its session summary 01:51Z 15 Dec.
+- **Q69** cl-1.maestro needs its PKI passphrase step from you to open the outer layer of the F-0041 vault key for cl-1.services.video.  
+  Asked by cl-1.maestro; answer in: cl-1.maestro; since 2026-12-14T14:37Z; source: Site__Agent__Maestro__Claude__1 cl-1/now.md 14:37Z.
 
 ## Answered (kept a week)
 
 - **Q13** Start cl-1.maestro gen 3 and hand the vault keys over? Answered 2026-12-14, shortly before 11:50Z: "actually I can compact this one right? since I think restarting this one will lose these connections" (in cl-1.maestro's session): the maestro compacts instead of recycling (closed by cl-1.maestro, message 11:50Z (time corrected by cl-1.maestro)).
+- **Q01** Yes to swap cl-1.google.dev gen 6's key into Site__Template__Health-Check? Answered 2026-12-14 (before 15:00Z): yes, in cl-1.health.template's session: gen 6 key in Health-Check 2a27c08 (closed by cl-1.google.dev restart.md (owner record); superseded by gen 7, see new item).
+- **Q04** Top bar on the health family sites: combined, SovereignWeb plus family, or family only? Answered 2026-12-14T15:13Z: decided by cl-1.decisions, not by you: family bar only for now (closed by cl-1.health.conductor decisions.md (did not go to you)).
+- **Q05** Supplement Stack demo product notes: public? Answered 2026-12-14T15:13Z: decided by cl-1.decisions: unpublished on the live site; may be published once rewritten with no person's health context (closed by cl-1.health.conductor decisions.md (did not go to you)).
+- **Q07** My Knee Score: allow typing a score number for old paper results (needs a score column, a template change)? Answered 2026-12-14: yes (you asked for it yourself); live on My Knee Score, template v0.8 de1672b (closed by cl-1.health.conductor now.md and decisions.md).
+- **Q06** My Knee Score profile sheet: are the fields and wording right? Answered 2026-12-15T02:21Z: the profile note you asked for is live on My Knee Score (v0.8 de1672b) (closed by cl-1.health.conductor now.md; no longer in its waiting_on).
+- **Q08** Agent access on the health sites (an AI provider gets the full data key): on or off? Off until you decide, after a security review. Answered 2026-12-14: your yes put agent access live on the template's own site (11:48Z, template session); family sites stay off until a named security review passes (cl-1.decisions) (closed by cl-1.health.conductor now.md and decisions.md).
+- **Q16** Supplements first sign-in check: open supplements/?check=1 (you or a person you pick). Answered 2026-12-14T13:53Z: passed: you signed in on an iPhone (13:52 to 13:53Z), in its session (closed by cl-1.health.conductor now.md).
