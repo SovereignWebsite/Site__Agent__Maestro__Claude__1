@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T22:10Z.
+Updated 2026-12-15T22:32Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -39,6 +39,7 @@ Updated 2026-12-15T22:10Z.
 - 15 Dec 20:09Z (asked via cl-1.health.mykneescore for Dinis: is it working?): drained My Knee Score: 24 notes since go-live, all webdriver tests, no reader notes yet. Live check: v1.2.0 loaded, view sealed and sent (200), country GB; the panel renders. Health serves v1.3.1 with visitor false (884d4ce, hash checked). A CSP error on MKS home comes from Google's sign-in script, not sg-obs.
 - 15 Dec 22:08:30Z Dinis (typed in cl-1.health.conductor's session, read at the source): "Add the visitor id to the policy, since we're not capturing any sensitive data". Done: sg-obs v1.4.0 (template 6c57829, sha256 b7c3053e...): {id, made}, new id after visitor_days 30, lifetime on the switch, stored id deleted under DNT/GPC (the backlog items, now built). Both health sites' site.json: visitor true, visitor_days 30. Sent to both keepers for gen 7 and Semgrep.
 - 15 Dec 20:12Z: Dinis's own browsing on My Knee Score arrived (9 notes, GB, sign-in events); its pages carry meta referrer no-referrer, so all visits read as direct (asked Dinis).
+- health.sovereignweb.site on v1.4.0 with the visitor id (Site__Health 2edbbfc, ~22:30Z). Verified by me: live sha256 b7c3053e matches; config visitor true, visitor_days 30; a live load (vault stubbed) stored {id, made} and put the same id in the note, with country GB.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded

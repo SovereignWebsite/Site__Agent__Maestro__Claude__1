@@ -11,7 +11,7 @@
   "commit": "eb4151e",
   "template_repo_commit": "068d6fd"
  },
- "state": "reactive (Dinis via cl-1.maestro, 15 Dec 19:10Z: all schedules off); three sites live; drain only when woken",
+ "state": "three sites live: newsroom (v1.0.0), My Knee Score (v1.2.0; v1.4.0 in review), Health (v1.4.0 with the visitor id); reactive, drain when woken",
  "waiting_on": [
   {
    "what": "yes to push the workflow .github/workflows/sg-obs.yml (drain and report every three hours)",
@@ -36,7 +36,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-15T22:10Z",
+ "updated": "2026-12-15T22:32Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
