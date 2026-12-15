@@ -34,13 +34,15 @@
   },
   {
    "name": "cl-1.infra@dinis",
-   "generation": 3,
-   "session": "https://claude.ai/code/session_018yvwtQakroB3JcuNQaPaG3",
+   "generation": 4,
+   "session": "https://claude.ai/code/session_018yvwtP6KZ3Hta8JhYp8QYf",
    "home": "SovereignWebsite/Site__Agent__Infra",
    "area": "site/factory/dinis-cruz/cl-1/",
    "started": "2026-12-08T11:07Z",
    "started_gen3": "2026-12-13T00:04:31Z",
-   "basis_gen3": "gen 2 at 600k asked for gen 3 (13 Dec 00:04Z); standing recycle word (Dinis, 8 Dec)"
+   "basis_gen3": "gen 2 at 600k asked for gen 3 (13 Dec 00:04Z); standing recycle word (Dinis, 8 Dec)",
+   "started_gen4": "2026-12-15T20:09:25Z",
+   "basis_gen4": "Dinis 'Yes and yes' in gen 3's session (~575k)"
   },
   {
    "name": "cl-1.services.conductor@dinis",
