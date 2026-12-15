@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T08:05Z.
+Updated 2026-12-15T11:09Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -23,6 +23,8 @@ Updated 2026-12-15T08:05Z.
 - 15 Dec 02:00Z: 96 notes, 0 undecryptable, 0 rejected; no burst (at most 19 in ten minutes). 14 Dec FINAL (UTC, first full day live): 507 reader views on 341 pages, 233 reads, 43 reads of 10 s or more; 436 desktop, 67 phone, 4 tablet; sources: 429 none, 55 internal, 9 www.linkedin.com, 8 www.google.com, 6 other. Apart: 90 reused-id, 78 bot, 42 googlebot, 32 webdriver. 15 Dec so far: 32 views, 5 reads, 4 of 10 s or more.
 - 15 Dec 05:02Z: 113 notes, 0 undecryptable, 0 rejected; no burst (at most 8 reader notes in ten minutes). 15 Dec so far: 60 reader views on 50 pages, 9 reads, 8 of 10 s or more; 46 desktop, 11 phone, 3 tablet; sources: 46 none, 8 internal, 6 other. Apart: 61 bot, 10 googlebot, 6 webdriver, 4 reused-id.
 - 15 Dec 08:04Z: 150 notes, 0 undecryptable, 0 rejected; most were declared bots (bot views 61 to 180 since 05:02Z); 18 reader notes, at most 4 in ten minutes. 15 Dec so far: 77 reader views on 65 pages, 10 reads, 9 of 10 s or more; 62 desktop, 12 phone, 3 tablet; sources: 62 none, 8 internal, 7 other. Apart: 180 bot, 15 googlebot, 7 webdriver, 4 reused-id.
+- 15 Dec 11:06Z: 805 notes (about 100 per lane), 0 undecryptable, 0 rejected; drain took 166 s. A declared crawler ('bot' class: desktop, no referrer) walked 726 distinct pages, mostly /engineering/ release notes, peaking at about 136 views in ten minutes (10:10 to 11:00Z); kept apart from readers. 15 Dec so far: 104 reader views on 85 pages, 13 reads, 12 of 10 s or more; sources: 86 none, 8 internal, 5 www.linkedin.com, 5 other. Apart: 905 bot, 22 googlebot, 9 webdriver, 5 reused-id.
+- Lane headroom: at that crawler's peak (about 800 an hour) the 8 lanes (8,000) last about 10 hours, so a three-hourly drain keeps up. If declared crawlers grow, the option is a client change (sg-obs v1.1) that sends nothing when the browser declares itself a bot, since the report keeps bots apart anyway.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
