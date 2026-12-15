@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T17:56Z.
+Updated 2026-12-15T19:06Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -32,6 +32,7 @@ Updated 2026-12-15T17:56Z.
 - My Knee Score LIVE on sg-obs v1.1.0 (its dev 8214391, 15 Dec ~17:25Z). Verified by me: live client sha256 c3685243 matches; config enabled, lanes and key match site.json; privacy.html has #counting and the panel. One headless load of /privacy.html posted (200) and drained (counted as webdriver). Moving to v1.2.0 with country next. Included in the hand drains.
 - health.sovereignweb.site LIVE on sg-obs v1.2.0 (Site__Health dev a5dee57, 15 Dec ~17:53Z; reviewed by cl-1.google.dev gen 7, Semgrep 808065f for the client). Verified by me: live sha256 730d3667 matches; config enabled, country true, lanes and key match; one headless load of /privacy/ posted and drained (webdriver; UTC, so no country). In the hand drains.
 - My Knee Score on v1.2.0 with country (its dev 16072fe, ~17:56Z). Verified by me: live sha256 730d3667 matches, config country true, the home page loads v1.2.0.
+- 15 Dec 19:03:23Z Dinis (typed in cl-1.health.conductor's session, read at the source): an anonymous unique visitor id in localStorage, no cookies, surviving browser restarts. Done: sg-obs v1.3.0 (template f7fc585, sha256 f7be46cf...), opt-in "visitor": true, on for both health sites; the report counts unique, new and returning visitors, never lists ids. Told the conductor and both keepers.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
