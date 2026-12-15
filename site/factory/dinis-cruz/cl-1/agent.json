@@ -453,7 +453,17 @@
   "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
   "working": [
    "SovereignWebsite/Site__Agent__Maestro"
-  ]
+  ],
+  "health_cell": {
+   "conductor": "cl-1.health.conductor@dinis",
+   "role_home": "SovereignWebsite/Site__Agent__Health (dev cf4ab0f, 15 Dec)",
+   "new_15_dec": {
+    "SovereignWebsite/Site__Health__Skeleton": "skeleton.health.sovereignweb.site; kept by the conductor for now (key a479622); partner kit docs/partner-kit.md, research.md, cross-reference.md (073c29a)",
+    "SovereignWebsite/Site__Health__Elbow": "elbow.health.sovereignweb.site; no keeper yet",
+    "SovereignWebsite/Site__Health__Ankle": "ankle.health.sovereignweb.site; no keeper yet"
+   },
+   "created_by": "cl-1.infra, IaC 0e335f3 and 7e04ff1, on Dinis's 'Yes to all of them'"
+  }
  },
  "recycle": {
   "mark": 700000,
