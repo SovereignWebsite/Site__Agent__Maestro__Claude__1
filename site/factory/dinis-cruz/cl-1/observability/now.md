@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T05:03Z.
+Updated 2026-12-15T08:05Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -22,6 +22,7 @@ Updated 2026-12-15T05:03Z.
 - 14 Dec 22:58Z: 149 notes, 0 undecryptable, 0 rejected; no burst (at most 24 in ten minutes). 14 Dec so far: 475 reader views on 325 pages, 231 reads, 42 reads of 10 s or more; 409 desktop, 62 phone, 4 tablet; sources: 399 none, 54 internal, 8 www.google.com, 8 www.linkedin.com, 6 other. Apart: 90 reused-id, 74 bot, 42 googlebot, 31 webdriver. Lanes far from full (at most 31 pending).
 - 15 Dec 02:00Z: 96 notes, 0 undecryptable, 0 rejected; no burst (at most 19 in ten minutes). 14 Dec FINAL (UTC, first full day live): 507 reader views on 341 pages, 233 reads, 43 reads of 10 s or more; 436 desktop, 67 phone, 4 tablet; sources: 429 none, 55 internal, 9 www.linkedin.com, 8 www.google.com, 6 other. Apart: 90 reused-id, 78 bot, 42 googlebot, 32 webdriver. 15 Dec so far: 32 views, 5 reads, 4 of 10 s or more.
 - 15 Dec 05:02Z: 113 notes, 0 undecryptable, 0 rejected; no burst (at most 8 reader notes in ten minutes). 15 Dec so far: 60 reader views on 50 pages, 9 reads, 8 of 10 s or more; 46 desktop, 11 phone, 3 tablet; sources: 46 none, 8 internal, 6 other. Apart: 61 bot, 10 googlebot, 6 webdriver, 4 reused-id.
+- 15 Dec 08:04Z: 150 notes, 0 undecryptable, 0 rejected; most were declared bots (bot views 61 to 180 since 05:02Z); 18 reader notes, at most 4 in ten minutes. 15 Dec so far: 77 reader views on 65 pages, 10 reads, 9 of 10 s or more; 62 desktop, 12 phone, 3 tablet; sources: 62 none, 8 internal, 7 other. Apart: 180 bot, 15 googlebot, 7 webdriver, 4 reused-id.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
