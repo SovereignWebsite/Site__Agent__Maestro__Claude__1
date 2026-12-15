@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T17:18Z.
+Updated 2026-12-15T17:27Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -29,6 +29,7 @@ Updated 2026-12-15T17:18Z.
 - 15 Dec 16:11Z: cl-1.maestro holds My Knee Score's keeper copy sealed but cannot open it yet (its PKI passphrase step is blocked in its session). The newsroom's copy it did open on 13 Dec. Risk: until the OBS_CREDS repository secret is set, My Knee Score's credentials exist readable only in this container.
 - 15 Dec 17:13Z: newsroom 309 notes (at most 48 per lane), 0 undecryptable, 0 rejected; the declared crawler continues (bot 1545 today). 15 Dec so far: 205 reader views, 44 reads, 24 of 10 s or more; 161 desktop, 36 phone, 8 tablet; sources: 157 none, 25 internal, 11 www.google.com, 6 www.linkedin.com, 6 other. My Knee Score: 0 pending (not live yet; branch passed gen 7 and Semgrep, wording in review; all 34 public pages to count, settled by cl-1.health.conductor 16:29Z; country only on Dinis's yes, v1.2).
 - 15 Dec 17:12:33Z Dinis (typed in cl-1.health.conductor's session, read at the source): country from the browser's time zone, not folded, disclosed; count every visit; and health.sovereignweb.site is the other health score. Done: sg-obs v1.2.0 (template d1a6863; tools/tz_table.py), health.sovereignweb.site vaults (data r68sim9z, report jdlzpmn7; ab193bd), country true for both health sites; integration answers to cl-1.health.site; keeper sealed to cl-1.maestro. 'Every visit': every page load is counted, nothing links visits; asked the conductor if he meant returning visitors.
+- My Knee Score LIVE on sg-obs v1.1.0 (its dev 8214391, 15 Dec ~17:25Z). Verified by me: live client sha256 c3685243 matches; config enabled, lanes and key match site.json; privacy.html has #counting and the panel. One headless load of /privacy.html posted (200) and drained (counted as webdriver). Moving to v1.2.0 with country next. Included in the hand drains.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded

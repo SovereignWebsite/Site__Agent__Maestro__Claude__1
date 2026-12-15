@@ -29,11 +29,6 @@
    "since": "2026-12-13T23:41Z"
   },
   {
-   "what": "My Knee Score go-live commit (client v1.1.0 on a review branch)",
-   "who": "cl-1.health.mykneescore",
-   "since": "2026-12-15T16:10Z"
-  },
-  {
    "what": "health.sovereignweb.site go-live commit",
    "who": "cl-1.health.site",
    "since": "2026-12-15T17:18Z"
@@ -46,7 +41,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-15T17:18Z",
+ "updated": "2026-12-15T17:27Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
