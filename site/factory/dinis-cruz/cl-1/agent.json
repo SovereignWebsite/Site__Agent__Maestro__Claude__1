@@ -403,6 +403,28 @@
    "started_by": "cl-1.maestro@dinis",
    "started": "2026-12-14T13:24Z",
    "basis": "Dinis in cl-1.maestro's session ~13:20Z 14 Dec"
+  },
+  {
+   "name": "cl-1.sovereignweb.site@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQMeZRRgSyC8H65HQK",
+   "home": "SovereignWebsite/Site__SovereignWeb__Site docs/keeper/cl-1.sovereignweb.site/ (interim)",
+   "cell": "SovereignWeb family sites, conducted by cl-1.maestro for now",
+   "workplace": "SovereignWebsite/Site__SovereignWeb__Site",
+   "started_by": "cl-1.maestro@dinis",
+   "started": "2026-12-15T17:30:07Z",
+   "basis": "Dinis 14 Dec ~12:42Z (cl-1.health.template's session, read at source) to start them; names from Dinis in this session; repositories created by cl-1.infra on his 'Yes to all of them' (IaC 0e335f3, 7e04ff1)"
+  },
+  {
+   "name": "cl-1.sovereignweb.org@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtM1NpuLPys2LXqPjx5",
+   "home": "SovereignWebsite/Site__SovereignWeb__Org docs/keeper/cl-1.sovereignweb.org/ (interim)",
+   "cell": "SovereignWeb family sites, conducted by cl-1.maestro for now",
+   "workplace": "SovereignWebsite/Site__SovereignWeb__Org",
+   "started_by": "cl-1.maestro@dinis",
+   "started": "2026-12-15T17:30:10Z",
+   "basis": "Dinis 14 Dec ~12:42Z (cl-1.health.template's session, read at source) to start them; names from Dinis in this session; repositories created by cl-1.infra on his 'Yes to all of them' (IaC 0e335f3, 7e04ff1)"
   }
  ],
  "waiting_on": [
