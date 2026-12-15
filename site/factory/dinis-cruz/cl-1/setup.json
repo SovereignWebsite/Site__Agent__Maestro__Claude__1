@@ -136,6 +136,13 @@
    "file": "~/.sg-send/vault-keys/observability-health-2026-12-15.enc (0600, still sealed)",
    "status": "held sealed; not yet decrypted or signature-checked (PKI passphrase step blocked here)",
    "basis": "Dinis in cl-1.health.conductor's session 17:12:33Z, read at source by cl-1.observability"
+  },
+  "health-skeleton-assets": {
+   "what": "write key of vault pnukntt7 (health-skeleton-assets); read key public in Site__Health__Skeleton docs/vault.md (a0aeb68)",
+   "from": "cl-1.health.conductor@dinis gen 2 (holds it 0600)",
+   "sealed_file": "SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/sealed/health-skeleton-vault.to-cl-1.maestro.sealed",
+   "status": "sealed to me, not yet opened (PKI passphrase step blocked here)",
+   "received": "2026-12-15T19:08Z"
   }
  },
  "licence": {
