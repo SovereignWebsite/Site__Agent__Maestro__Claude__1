@@ -27,11 +27,6 @@
    "what": "a key Dinis published himself, to seal the report read key to him (none in team/keys.json)",
    "who": "Dinis Cruz",
    "since": "2026-12-13T23:41Z"
-  },
-  {
-   "what": "consent or exemption (PECR/ePrivacy) for the lasting visitor id before any site turns it on; health sites have visitor false until then",
-   "who": "Dinis Cruz (asked by cl-1.health.conductor)",
-   "since": "2026-12-15T19:09Z"
   }
  ],
  "repositories": {
@@ -41,7 +36,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-15T19:12Z",
+ "updated": "2026-12-15T22:10Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",

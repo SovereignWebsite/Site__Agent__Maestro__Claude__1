@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T20:10Z.
+Updated 2026-12-15T22:10Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -37,6 +37,8 @@ Updated 2026-12-15T20:10Z.
 - 15 Dec 19:10Z: cl-1.maestro, on Dinis's word: all schedules off, every agent reactive. My 20:16Z hand drain was disabled; I schedule none. Last drain 19:10Z, all lanes empty after it. 15 Dec so far: newsroom 225 reader views, 50 reads, 29 of 10 s or more (bot 1733); My Knee Score and Health: no reader notes yet. Lane headroom: newsroom about 85 notes an hour today, 8,000 capacity, so about four days; at the declared crawler's peak (about 800 an hour) about 10 hours. Drain when woken; tell cl-1.maestro if lanes near full.
 - Backlog (cl-1.health.conductor, 19:17Z; Semgrep's checklist; only if Dinis says yes to the visitor id): a stated lifetime with rotation for sg.obs.vid. Design, not built: store {id, made: YYYY-MM-DD} under the same key; a config `visitor_days` (proposed default 30) after which the browser draws a new id; the panel and privacy line state the lifetime; the report's "returning" then means within that window. The date is kept only in the browser, never sent. Also (Semgrep, 19:23Z): delete a stored sg.obs.vid when Do Not Track or Global Privacy Control is seen.
 - 15 Dec 20:09Z (asked via cl-1.health.mykneescore for Dinis: is it working?): drained My Knee Score: 24 notes since go-live, all webdriver tests, no reader notes yet. Live check: v1.2.0 loaded, view sealed and sent (200), country GB; the panel renders. Health serves v1.3.1 with visitor false (884d4ce, hash checked). A CSP error on MKS home comes from Google's sign-in script, not sg-obs.
+- 15 Dec 22:08:30Z Dinis (typed in cl-1.health.conductor's session, read at the source): "Add the visitor id to the policy, since we're not capturing any sensitive data". Done: sg-obs v1.4.0 (template 6c57829, sha256 b7c3053e...): {id, made}, new id after visitor_days 30, lifetime on the switch, stored id deleted under DNT/GPC (the backlog items, now built). Both health sites' site.json: visitor true, visitor_days 30. Sent to both keepers for gen 7 and Semgrep.
+- 15 Dec 20:12Z: Dinis's own browsing on My Knee Score arrived (9 notes, GB, sign-in events); its pages carry meta referrer no-referrer, so all visits read as direct (asked Dinis).
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
