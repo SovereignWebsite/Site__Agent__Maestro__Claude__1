@@ -127,6 +127,15 @@
    "file": "~/.sg-send/vault-keys/observability-mykneescore-2026-12-15.enc (0600, still sealed)",
    "status": "held sealed; not yet decrypted or signature-checked (my PKI passphrase step is blocked in this session)",
    "basis": "Dinis in cl-1.health.mykneescore's session 15 Dec 16:05:31Z (event c6774e23), read at source by cl-1.observability"
+  },
+  "observability-health": {
+   "what": "health.sovereignweb.site sg-obs keeper credentials (data vault r68sim9z, report vault jdlzpmn7)",
+   "from": "cl-1.observability@dinis",
+   "sealed_to": "sha256:1f20cd34302e8a74",
+   "received": "2026-12-15T17:18Z via send_message",
+   "file": "~/.sg-send/vault-keys/observability-health-2026-12-15.enc (0600, still sealed)",
+   "status": "held sealed; not yet decrypted or signature-checked (PKI passphrase step blocked here)",
+   "basis": "Dinis in cl-1.health.conductor's session 17:12:33Z, read at source by cl-1.observability"
   }
  },
  "licence": {
