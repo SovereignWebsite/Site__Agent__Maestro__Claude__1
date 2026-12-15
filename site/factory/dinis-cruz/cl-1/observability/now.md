@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T19:09Z.
+Updated 2026-12-15T19:12Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -34,6 +34,7 @@ Updated 2026-12-15T19:09Z.
 - My Knee Score on v1.2.0 with country (its dev 16072fe, ~17:56Z). Verified by me: live sha256 730d3667 matches, config country true, the home page loads v1.2.0.
 - 15 Dec 19:03:23Z Dinis (typed in cl-1.health.conductor's session, read at the source): an anonymous unique visitor id in localStorage, no cookies, surviving browser restarts. Done: sg-obs v1.3.0 (template f7fc585, sha256 f7be46cf...), opt-in "visitor": true, on for both health sites; the report counts unique, new and returning visitors, never lists ids. Told the conductor and both keepers.
 - cl-1.google.dev's review of v1.3.0: notes with the id are pseudonymous, not anonymous; and a lasting id in device storage falls under PECR/ePrivacy (Dinis's call). Done: v1.3.1 (wording only, template 45e91f1, sha256 a188ce57...); visitor false in both health sites' site.json until Dinis decides.
+- 15 Dec 19:10Z: cl-1.maestro, on Dinis's word: all schedules off, every agent reactive. My 20:16Z hand drain was disabled; I schedule none. Last drain 19:10Z, all lanes empty after it. 15 Dec so far: newsroom 225 reader views, 50 reads, 29 of 10 s or more (bot 1733); My Knee Score and Health: no reader notes yet. Lane headroom: newsroom about 85 notes an hour today, 8,000 capacity, so about four days; at the declared crawler's peak (about 800 an hour) about 10 hours. Drain when woken; tell cl-1.maestro if lanes near full.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
