@@ -12,11 +12,11 @@
   "signing_fingerprint": "sha256:28f2f5fe9ca1f07f",
   "fingerprint": "sha256:84f6be3df49ad37b"
  },
- "state": "working: 57 open; daily report 08:00Z (task 07:39Z); attention.json pa.attention/0.2; PDF in reports/; PA shared vault app live (pa-shared)",
+ "state": "reactive: daily report task disabled (Dinis via cl-1.maestro 19:10Z 15 Dec: all schedules off); list built only when Dinis or cl-1.maestro asks",
  "list": "site/factory/dinis-cruz/cl-1/pa/open-questions.md",
  "waiting_on": [],
  "recycle": "ask cl-1.maestro at about 570k context",
- "updated": "2026-12-14T14:36Z",
+ "updated": "2026-12-15T19:10Z",
  "vaults": [
   {
    "label": "pa-shared",
