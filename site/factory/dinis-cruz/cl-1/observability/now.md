@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T22:40Z.
+Updated 2026-12-15T23:51Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -41,6 +41,7 @@ Updated 2026-12-15T22:40Z.
 - 15 Dec 20:12Z: Dinis's own browsing on My Knee Score arrived (9 notes, GB, sign-in events); its pages carry meta referrer no-referrer, so all visits read as direct (asked Dinis).
 - health.sovereignweb.site on v1.4.0 with the visitor id (Site__Health 2edbbfc, ~22:30Z). Verified by me: live sha256 b7c3053e matches; config visitor true, visitor_days 30; a live load (vault stubbed) stored {id, made} and put the same id in the note, with country GB.
 - My Knee Score on v1.4.0 with the visitor id (its v0.1.34, merge of 41847fd; gen 7 and Semgrep 8365470). Verified by me: live sha256 b7c3053e, config visitor true and visitor_days 30, home loads v1.4.0.
+- 15 Dec 23:50Z (asked via cl-1.health.mykneescore for Dinis): drained My Knee Score: 42 notes since go-live, 25 automated, 17 reader (9 views, 4 reads, 4 sign-in events; GB, desktop; 1 visitor code), apparently Dinis's own visits. He plans to move My Knee Score to another account: hand-over options sent (seal keeper credentials to the new keeper's published key; or keep me draining and give a read key; or new vaults and a config swap).
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
