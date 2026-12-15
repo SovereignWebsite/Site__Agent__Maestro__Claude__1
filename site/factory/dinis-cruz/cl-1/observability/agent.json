@@ -11,7 +11,7 @@
   "commit": "eb4151e",
   "template_repo_commit": "068d6fd"
  },
- "state": "newsroom live on sg-obs v1.0.0; v1.1.0 (transparency panel, usage events) released; My Knee Score vaults made; hand drains every three hours",
+ "state": "newsroom live (v1.0.0); sg-obs v1.2.0 released (panel, usage events, opt-in country); My Knee Score and Health vaults made, both integrating; hand drains every three hours",
  "waiting_on": [
   {
    "what": "yes to push the workflow .github/workflows/sg-obs.yml (drain and report every three hours)",
@@ -29,14 +29,14 @@
    "since": "2026-12-13T23:41Z"
   },
   {
-   "what": "the live host of 'the other health score' site Dinis named on 15 Dec",
-   "who": "cl-1.health.mykneescore or Dinis Cruz",
-   "since": "2026-12-15T16:10Z"
-  },
-  {
    "what": "My Knee Score go-live commit (client v1.1.0 on a review branch)",
    "who": "cl-1.health.mykneescore",
    "since": "2026-12-15T16:10Z"
+  },
+  {
+   "what": "health.sovereignweb.site go-live commit",
+   "who": "cl-1.health.site",
+   "since": "2026-12-15T17:18Z"
   }
  ],
  "repositories": {
@@ -46,7 +46,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-15T16:10Z",
+ "updated": "2026-12-15T17:18Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
@@ -64,6 +64,15 @@
    "made": "2026-12-15",
    "credentials": "outside every repository; sealed (keeper) to cl-1.maestro",
    "basis": "Dinis, 15 Dec 16:05:31Z, typed in cl-1.health.mykneescore's session (read at the source), relayed because he could not find this session"
+  },
+  "health.sovereignweb.site": {
+   "data_vault_id": "r68sim9z",
+   "lanes": 8,
+   "report_vault_id": "jdlzpmn7",
+   "drain_key": "sha256:137a1acb14ea7b36",
+   "made": "2026-12-15",
+   "credentials": "outside every repository; sealed (keeper) to cl-1.maestro",
+   "basis": "Dinis, 15 Dec 16:05:31Z ('the same thing with the other health score') and 17:12:33Z (yes, via cl-1.health.conductor; read at the source)"
   }
  }
 }
