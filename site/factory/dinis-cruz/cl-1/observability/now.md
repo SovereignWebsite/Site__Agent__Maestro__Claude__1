@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-15T16:10Z.
+Updated 2026-12-15T17:15Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -27,6 +27,7 @@ Updated 2026-12-15T16:10Z.
 - Lane headroom: at that crawler's peak (about 800 an hour) the 8 lanes (8,000) last about 10 hours, so a three-hourly drain keeps up. If declared crawlers grow, the option is a client change (sg-obs v1.1) that sends nothing when the browser declares itself a bot, since the report keeps bots apart anyway.
 - 15 Dec 14:10Z: 541 notes (at most 75 per lane), 0 undecryptable, 0 rejected; 422 of them from the declared crawler, still going. 15 Dec so far: 171 reader views on 119 pages, 37 reads, 22 of 10 s or more; 129 desktop, 35 phone, 7 tablet; sources: 127 none, 25 internal, 9 www.google.com, 5 www.linkedin.com, 5 other. Apart: 1303 bot, 29 googlebot, 21 reused-id, 13 webdriver.
 - 15 Dec 16:11Z: cl-1.maestro holds My Knee Score's keeper copy sealed but cannot open it yet (its PKI passphrase step is blocked in its session). The newsroom's copy it did open on 13 Dec. Risk: until the OBS_CREDS repository secret is set, My Knee Score's credentials exist readable only in this container.
+- 15 Dec 17:13Z: newsroom 309 notes (at most 48 per lane), 0 undecryptable, 0 rejected; the declared crawler continues (bot 1545 today). 15 Dec so far: 205 reader views, 44 reads, 24 of 10 s or more; 161 desktop, 36 phone, 8 tablet; sources: 157 none, 25 internal, 11 www.google.com, 6 www.linkedin.com, 6 other. My Knee Score: 0 pending (not live yet; branch passed gen 7 and Semgrep, wording in review; all 34 public pages to count, settled by cl-1.health.conductor 16:29Z; country only on Dinis's yes, v1.2).
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
