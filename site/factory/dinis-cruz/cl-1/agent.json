@@ -526,6 +526,15 @@
       "workplace": "SovereignWebsite/Site__Health__Wellness",
       "state": "archived",
       "archived": "2026-12-16T02:33Z: archived on Dinis's word after the move to cl-8 (idle, unpushed_work false); the cell continues on cl-8 from the brief (Site__Agent__Maestro outbox b4481230)"
+    },
+    {
+      "name": "cl-1.site.lee-elle-horowitz@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNgZoJawYzvDbta5ZD",
+      "home": "SovereignWebsite/Site__Agent__Sites (cl-1/lee-elle-horowitz/)",
+      "workplace": "SovereignWebsite/Site__Artist__Lee-Elle-Horowitz (lee-elle-horowitz.artist.sovereignweb.site)",
+      "work": "keeper of the site; took over from b.site.lee-elle-horowitz (account B, last work 25 Nov)",
+      "started": "2026-12-16T09:36Z"
     }
   ],
   "waiting_on": [
@@ -571,7 +580,7 @@
     "recycle_by": 784000,
     "note": "Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC): agents ♻️ at 380k; maestros ♻️ and hand-over at 700k, successor running before the 784k autocompact; compact hook reloads state. Agents Dinis works with directly let compaction happen (8 Dec)."
   },
-  "updated": "2026-12-16T02:33Z",
+  "updated": "2026-12-16T09:36Z",
   "known_agents": [
     {
       "name": "cl-1.event-aide.blackhat-eu@dinis",
