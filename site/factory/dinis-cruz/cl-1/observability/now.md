@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-16T01:36Z.
+Updated 2026-12-16T01:40Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -45,6 +45,7 @@ Updated 2026-12-16T01:36Z.
 - 16 Dec ~01:35Z: at Dinis's request (cl-1.health.mykneescore's session 01:30:08Z, read at the source; and in this session: "you can get my keys from pki.sgit.ai"), sealed the keeper credentials of all three sites to his pki.sgit.ai key (record sha256:db7f79fdd87e030a, encryption sha256:d642edaf9176db9f, fingerprint recomputed from the PEM). Files in sealed/ here, ciphertext only, signed by my key. The credentials no longer live only in this container.
 - 16 Dec, Dinis in this session: (1) yes to wellness, and to each other health site when its keeper asks (same settings as Health); (2) My Knee Score's move: hand-over (a), he gives the sealed keeper file to the new keeper himself; (3) MKS referrer policy: not yet; (4) the workflow: he does not see how it works, since CI would need the vault key to drain (answered: yes, as a GitHub secret; so the drain stays by hand for now, workflow parked). Also sent him a QR code of the MKS report vault's web address (in my scratchpad only, never committed).
 - wellness.health.sovereignweb.site: data vault mhtfzv6w (8 lanes, drain key sha256:224a30dce69b1531), report vault 2h5yucd2, site.json as Health (template df8d134); keeper sealed to Dinis (sealed/) and cl-1.maestro.
+- 16 Dec ~01:45Z: health sites set up at their keepers' request (Dinis's yes): elbow, shoulder (89fc3ae), platform, ankle, skeleton (this push); each with its own private vaults, keeper sealed to Dinis. Wellness on review branch a869cf4. My first QR (a plain vault web address) was wrong: pki.sgit.ai needs a pki.sgit.ai/qr/sealed/v1 QR made with its pki-agent.mjs; running that tool was blocked by auto mode, so I asked Dinis. The wrong image was deleted from my scratchpad.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded

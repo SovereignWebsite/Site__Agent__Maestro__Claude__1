@@ -17,6 +17,11 @@
    "what": "wellness.health.sovereignweb.site go-live commit",
    "who": "cl-1.health.wellness",
    "since": "2026-12-16T01:36Z"
+  },
+  {
+   "what": "permission to run pki.sgit.ai's pki-agent.mjs (blocked by auto mode) to make a proper sealed QR of the MKS report vault key for Dinis",
+   "who": "Dinis Cruz",
+   "since": "2026-12-16T01:40Z"
   }
  ],
  "repositories": {
@@ -26,7 +31,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-16T01:38Z",
+ "updated": "2026-12-16T01:40Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
@@ -77,6 +82,33 @@
    "lanes": 8,
    "report_vault_id": "2mrgx77y",
    "drain_key": "sha256:8c5751b675905dde",
+   "made": "2026-12-16",
+   "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
+   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
+  },
+  "platform.health.sovereignweb.site": {
+   "data_vault_id": "opsodmk8",
+   "lanes": 8,
+   "report_vault_id": "r801mvmf",
+   "drain_key": "sha256:7bca536890354223",
+   "made": "2026-12-16",
+   "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
+   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
+  },
+  "ankle.health.sovereignweb.site": {
+   "data_vault_id": "5hksrlzp",
+   "lanes": 8,
+   "report_vault_id": "xqe96rin",
+   "drain_key": "sha256:c59a46f7e8118576",
+   "made": "2026-12-16",
+   "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
+   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
+  },
+  "skeleton.health.sovereignweb.site": {
+   "data_vault_id": "p5qclnmi",
+   "lanes": 8,
+   "report_vault_id": "ha81n49o",
+   "drain_key": "sha256:94375da888f5b3fe",
    "made": "2026-12-16",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
    "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
