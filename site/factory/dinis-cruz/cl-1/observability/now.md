@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-16T01:40Z.
+Updated 2026-12-16T01:52Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -46,6 +46,7 @@ Updated 2026-12-16T01:40Z.
 - 16 Dec, Dinis in this session: (1) yes to wellness, and to each other health site when its keeper asks (same settings as Health); (2) My Knee Score's move: hand-over (a), he gives the sealed keeper file to the new keeper himself; (3) MKS referrer policy: not yet; (4) the workflow: he does not see how it works, since CI would need the vault key to drain (answered: yes, as a GitHub secret; so the drain stays by hand for now, workflow parked). Also sent him a QR code of the MKS report vault's web address (in my scratchpad only, never committed).
 - wellness.health.sovereignweb.site: data vault mhtfzv6w (8 lanes, drain key sha256:224a30dce69b1531), report vault 2h5yucd2, site.json as Health (template df8d134); keeper sealed to Dinis (sealed/) and cl-1.maestro.
 - 16 Dec ~01:45Z: health sites set up at their keepers' request (Dinis's yes): elbow, shoulder (89fc3ae), platform, ankle, skeleton (this push); each with its own private vaults, keeper sealed to Dinis. Wellness on review branch a869cf4. My first QR (a plain vault web address) was wrong: pki.sgit.ai needs a pki.sgit.ai/qr/sealed/v1 QR made with its pki-agent.mjs; running that tool was blocked by auto mode, so I asked Dinis. The wrong image was deleted from my scratchpad.
+- 16 Dec ~01:55Z: Dinis (via cl-1.maestro): the health cell moves to account cl-8; this account is preserved. Health observability work stopped and handed over: handover-health.md (eight health sites' vault ids, states, where credentials are sealed). All health keeper sets sealed to Dinis and to cl-1.maestro in sealed/. I keep newsroom.sgit.ai only.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded

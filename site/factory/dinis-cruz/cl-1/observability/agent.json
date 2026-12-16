@@ -11,19 +11,8 @@
   "commit": "eb4151e",
   "template_repo_commit": "068d6fd"
  },
- "state": "three sites live: newsroom (v1.0.0), My Knee Score and Health (v1.4.0 with the visitor id); reactive, drain when woken",
- "waiting_on": [
-  {
-   "what": "wellness.health.sovereignweb.site go-live commit",
-   "who": "cl-1.health.wellness",
-   "since": "2026-12-16T01:36Z"
-  },
-  {
-   "what": "permission to run pki.sgit.ai's pki-agent.mjs (blocked by auto mode) to make a proper sealed QR of the MKS report vault key for Dinis",
-   "who": "Dinis Cruz",
-   "since": "2026-12-16T01:40Z"
-  }
- ],
+ "state": "health observability handed over (health cell moves to cl-8; handover-health.md); keeps newsroom.sgit.ai; reactive",
+ "waiting_on": [],
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
   "working": [
@@ -31,7 +20,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-16T01:40Z",
+ "updated": "2026-12-16T01:52Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
@@ -48,7 +37,8 @@
    "drain_key": "sha256:422b6f35740b9a00",
    "made": "2026-12-15",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (pki.sgit.ai, sealed/ in this area, 16 Dec 2026) and to cl-1.maestro",
-   "basis": "Dinis, 15 Dec 16:05:31Z, typed in cl-1.health.mykneescore's session (read at the source), relayed because he could not find this session"
+   "basis": "Dinis, 15 Dec 16:05:31Z, typed in cl-1.health.mykneescore's session (read at the source), relayed because he could not find this session",
+   "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
   },
   "health.sovereignweb.site": {
    "data_vault_id": "r68sim9z",
@@ -57,7 +47,8 @@
    "drain_key": "sha256:137a1acb14ea7b36",
    "made": "2026-12-15",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (pki.sgit.ai, sealed/ in this area, 16 Dec 2026) and to cl-1.maestro",
-   "basis": "Dinis, 15 Dec 16:05:31Z ('the same thing with the other health score') and 17:12:33Z (yes, via cl-1.health.conductor; read at the source)"
+   "basis": "Dinis, 15 Dec 16:05:31Z ('the same thing with the other health score') and 17:12:33Z (yes, via cl-1.health.conductor; read at the source)",
+   "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
   },
   "wellness.health.sovereignweb.site": {
    "data_vault_id": "mhtfzv6w",
@@ -66,7 +57,8 @@
    "drain_key": "sha256:224a30dce69b1531",
    "made": "2026-12-16",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/) and to cl-1.maestro",
-   "basis": "Dinis in this session, 16 Dec 2026: yes to wellness and to the other health sites when their keepers ask"
+   "basis": "Dinis in this session, 16 Dec 2026: yes to wellness and to the other health sites when their keepers ask",
+   "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
   },
   "elbow.health.sovereignweb.site": {
    "data_vault_id": "ipg03cri",
@@ -75,7 +67,8 @@
    "drain_key": "sha256:059d09cc1bcacda8",
    "made": "2026-12-16",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
-   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
+   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026",
+   "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
   },
   "shoulder.health.sovereignweb.site": {
    "data_vault_id": "ygcoo8ok",
@@ -84,7 +77,8 @@
    "drain_key": "sha256:8c5751b675905dde",
    "made": "2026-12-16",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
-   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
+   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026",
+   "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
   },
   "platform.health.sovereignweb.site": {
    "data_vault_id": "opsodmk8",
@@ -93,7 +87,8 @@
    "drain_key": "sha256:7bca536890354223",
    "made": "2026-12-16",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
-   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
+   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026",
+   "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
   },
   "ankle.health.sovereignweb.site": {
    "data_vault_id": "5hksrlzp",
@@ -102,7 +97,8 @@
    "drain_key": "sha256:c59a46f7e8118576",
    "made": "2026-12-16",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
-   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
+   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026",
+   "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
   },
   "skeleton.health.sovereignweb.site": {
    "data_vault_id": "p5qclnmi",
@@ -111,7 +107,8 @@
    "drain_key": "sha256:94375da888f5b3fe",
    "made": "2026-12-16",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
-   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026"
+   "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026",
+   "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
   }
  }
 }
