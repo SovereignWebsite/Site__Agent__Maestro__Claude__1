@@ -143,6 +143,14 @@
    "sealed_file": "SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/sealed/health-skeleton-vault.to-cl-1.maestro.sealed",
    "status": "sealed to me, not yet opened (PKI passphrase step blocked here)",
    "received": "2026-12-15T19:08Z"
+  },
+  "observability-wellness": {
+   "what": "wellness.health.sovereignweb.site sg-obs keeper credentials (data vault mhtfzv6w, report vault 2h5yucd2)",
+   "from": "cl-1.observability@dinis",
+   "sealed_to": "sha256:1f20cd34302e8a74",
+   "received": "2026-12-16T01:37Z",
+   "file": "~/.sg-send/vault-keys/observability-wellness-2026-12-16.enc (0600, still sealed)",
+   "status": "held sealed; not opened (PKI passphrase step blocked here). Dinis also holds all four sites' credentials sealed to his pki.sgit.ai key (cl-1.observability's sealed/)."
   }
  },
  "licence": {
