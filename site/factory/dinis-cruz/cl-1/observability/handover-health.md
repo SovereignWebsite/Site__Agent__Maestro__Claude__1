@@ -24,6 +24,7 @@ All vaults live on SG/Send (https://dev.send.sgraph.ai), not on any Claude accou
   - to Dinis Cruz (pki.sgit.ai record sha256:db7f79fdd87e030a, encryption sha256:d642edaf9176db9f): sealed/<host>.keeper.to-dinis.cruz.enc
   - to cl-1.maestro (sha256:1f20cd34302e8a74): sealed/<host>.keeper.to-cl-1.maestro.enc
 - My Knee Score, also (16 Dec, at Dinis's word in this session, the key handed to me by him as a QR): to its new observability agent on cl-8, label cl-8-omkneehealth-observability-sovereignwebsite, encryption sha256:a67565e4a69baa84 (recomputed from the PEM), signing sha256:874143e0c1e769f1: sealed/mykneescore.health.sovereignweb.site.keeper.to-cl-8-omkneehealth-observability.enc. Open with `sgit pki import ../key-bundle.json` then `sgit pki decrypt <file> --fingerprint sha256:a67565e4a69baa84`.
+- The other seven health sites, also (16 Dec ~19:25Z, at Dinis's word in cl-1.maestro's session, 19:22:11Z, read at the source): to the cl-8 health observability agent, label cl-8-health-observability-sovereignwebsite, encryption sha256:6ee51b6d60ad8979 (recomputed from the PEM), signing sha256:0a249db05b58f93d: sealed/<host>.keeper.to-cl-8-health-observability.enc.
 - The drain's private key is inside each data vault (identity/private/), so the data vault key is all the drain needs besides the enum key.
 
 ## How to keep it running (the new keeper on cl-8)
