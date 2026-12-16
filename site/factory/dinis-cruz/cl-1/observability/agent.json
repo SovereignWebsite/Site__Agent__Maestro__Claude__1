@@ -14,19 +14,9 @@
  "state": "three sites live: newsroom (v1.0.0), My Knee Score and Health (v1.4.0 with the visitor id); reactive, drain when woken",
  "waiting_on": [
   {
-   "what": "yes to push the workflow .github/workflows/sg-obs.yml (drain and report every three hours)",
-   "who": "Dinis Cruz, in this session",
-   "since": "2026-12-13T23:41Z"
-  },
-  {
-   "what": "the repository secrets OBS_CREDS (and SG_SEND_ACCESS_TOKEN if the vault host needs one on push) on the template repository",
-   "who": "Dinis Cruz or cl-1.infra, once the repository exists",
-   "since": "2026-12-13T23:41Z"
-  },
-  {
-   "what": "Dinis's word for sg-obs on wellness.health.sovereignweb.site (and, when asked, the cell's other health sites); asked by cl-1.health.conductor without a quote",
-   "who": "Dinis Cruz",
-   "since": "2026-12-16T00:48Z"
+   "what": "wellness.health.sovereignweb.site go-live commit",
+   "who": "cl-1.health.wellness",
+   "since": "2026-12-16T01:36Z"
   }
  ],
  "repositories": {
@@ -36,7 +26,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-16T01:31Z",
+ "updated": "2026-12-16T01:36Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
@@ -63,6 +53,15 @@
    "made": "2026-12-15",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (pki.sgit.ai, sealed/ in this area, 16 Dec 2026) and to cl-1.maestro",
    "basis": "Dinis, 15 Dec 16:05:31Z ('the same thing with the other health score') and 17:12:33Z (yes, via cl-1.health.conductor; read at the source)"
+  },
+  "wellness.health.sovereignweb.site": {
+   "data_vault_id": "mhtfzv6w",
+   "lanes": 8,
+   "report_vault_id": "2h5yucd2",
+   "drain_key": "sha256:224a30dce69b1531",
+   "made": "2026-12-16",
+   "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/) and to cl-1.maestro",
+   "basis": "Dinis in this session, 16 Dec 2026: yes to wellness and to the other health sites when their keepers ask"
   }
  }
 }
