@@ -27,6 +27,11 @@
    "what": "a key Dinis published himself, to seal the report read key to him (none in team/keys.json)",
    "who": "Dinis Cruz",
    "since": "2026-12-13T23:41Z"
+  },
+  {
+   "what": "Dinis's word for sg-obs on wellness.health.sovereignweb.site (and, when asked, the cell's other health sites); asked by cl-1.health.conductor without a quote",
+   "who": "Dinis Cruz",
+   "since": "2026-12-16T00:48Z"
   }
  ],
  "repositories": {
@@ -36,7 +41,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-15T22:40Z",
+ "updated": "2026-12-16T00:48Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
