@@ -643,6 +643,16 @@
       "work": "F-0035 independent critic, read-only",
       "started": "2026-12-11T16:44:49Z",
       "basis": "F-0035 plan (maker plus independent critic): cl-1.decisions decision b) (Site__Agent__Decisions 191e813) on Dinis's words in the cl-1.maestro session 11 Dec 16:28:34Z (event 40893cc4)"
+    },
+    {
+      "name": "cl-1.services.past-dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtMbdrDBNpqeHcHXaLR",
+      "parent": "cl-1.services.conductor@dinis gen 3",
+      "home": "SovereignWebsite/Site__Agent__Conductor (interim)",
+      "cell": "Site__Factory requests/F-0043",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev",
+      "started": "2026-12-17"
     }
   ]
 }
