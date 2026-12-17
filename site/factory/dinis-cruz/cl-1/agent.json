@@ -653,6 +653,42 @@
       "cell": "Site__Factory requests/F-0043",
       "workplace": "SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev",
       "started": "2026-12-17"
+    },
+    {
+      "name": "cl-1.services.riskmandate.journalist@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPHzXMdiHXh9fvrLGd",
+      "parent": "cl-1.services.conductor@dinis gen 3",
+      "cell": "Site__Factory requests/F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+      "started": "2026-12-17"
+    },
+    {
+      "name": "cl-1.services.riskmandate.editor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtM1UJ46D76cN3rsheA",
+      "parent": "cl-1.services.conductor@dinis gen 3",
+      "cell": "Site__Factory requests/F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+      "started": "2026-12-17"
+    },
+    {
+      "name": "cl-1.services.riskmandate.outreach@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNZ8Zd7F57nu5o23Uk",
+      "parent": "cl-1.services.conductor@dinis gen 3",
+      "cell": "Site__Factory requests/F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+      "started": "2026-12-17"
+    },
+    {
+      "name": "cl-1.services.riskmandate.dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtR5FMofMawEsdjNZEL",
+      "parent": "cl-1.services.conductor@dinis gen 3",
+      "cell": "Site__Factory requests/F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+      "started": "2026-12-17"
     }
   ]
 }
