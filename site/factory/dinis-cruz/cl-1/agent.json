@@ -689,6 +689,28 @@
       "cell": "Site__Factory requests/F-0044",
       "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
       "started": "2026-12-17"
+    },
+    {
+      "name": "cl-1.send.dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLwcNFcGjpzds8BjmC",
+      "parent": "cl-1.send.conductor@dinis gen 1",
+      "home": "SovereignWebsite/Site__Agent__Dev",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "workplace": "send.sgit.ai repositories and app (read only until SEND-R1)",
+      "started": "2026-12-20T22:41Z",
+      "basis": "Dinis in cl-1.send.conductor's session ~22:40Z 20 Dec (relayed)"
+    },
+    {
+      "name": "cl-1.send.website@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
+      "parent": "cl-1.send.conductor@dinis gen 1",
+      "home": "SovereignWebsite/Site__Agent__Sites",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "workplace": "SGit-AI/SGit-AI__Website__Send",
+      "started": "2026-12-20T22:41Z",
+      "basis": "Dinis in cl-1.send.conductor's session ~22:40Z 20 Dec (relayed)"
     }
   ]
 }
