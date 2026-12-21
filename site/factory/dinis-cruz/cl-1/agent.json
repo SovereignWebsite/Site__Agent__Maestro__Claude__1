@@ -711,6 +711,17 @@
       "workplace": "SGit-AI/SGit-AI__Website__Send",
       "started": "2026-12-20T22:41Z",
       "basis": "Dinis in cl-1.send.conductor's session ~22:40Z 20 Dec (relayed)"
+    },
+    {
+      "name": "cl-1.send.pm@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
+      "parent": "cl-1.send.conductor@dinis gen 1",
+      "home": "SovereignWebsite/Site__Agent__Programme-Manager (cl-1/send-pm/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "work": "read only: Kanban page, daily status, infographics for Dinis",
+      "started": "2026-12-21T13:43Z",
+      "basis": "Dinis in cl-1.send.conductor's session, 21 Dec: 'Start send.pm' (relayed)"
     }
   ]
 }
