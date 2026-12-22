@@ -13,9 +13,9 @@
  "basis": {
   "words": "can you refresh your current session (since you are now at 71% context)",
   "where": "cl-1.maestro gen 1's session",
-  "when": "2026-12-03"
+  "when": "2026-12-03, before 12:55:31Z (when this session was created; the exact time in gen 1's session is not looked up)"
  },
- "lane": "account A's maestro: relay, starts and archives (parent only), sealed vault keys, the account A map by delivery",
+ "lane": "account A's maestro: relay, starts and archives (parent only), sealed vault keys, the account A map by delivery. Not mine: work inside a cell (the cell's conductor and its agents), joiner reviews (cl-1.jml), writing or issuing licences (cl-1.licence-to-operate)",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "home_repository": {
   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
@@ -27,26 +27,32 @@
   {
    "repo": "SovereignWebsite/Site__Agent__Maestro",
    "branch": "dev",
-   "role": "shared maestro site; account A licence records to be placed at (dropped)",
-   "access": "read",
-   "push_needed": true,
-   "checked": "b8fe6fe"
+   "role": "shared maestro site; I push only to site/factory/dinis-cruz/cl-1/ (outbox and account A's records)",
+   "access": "push",
+   "checked": "c0393d02",
+   "basis": {
+    "words": "yes, write in account-a in Site__Agent__Maestro of course that is your area although shouldn't that be account__cl-1 ?",
+    "where": "this session",
+    "when": "2026-12-07T13:45:44Z",
+    "then": "'cl-1 is good' (14:21:18Z), so the area is cl-1/"
+   }
   }
  ],
  "key": {
   "file": "site/keys/cl-1.maestro.json",
   "commit": "a2b7c6b",
   "signing_fingerprint": "sha256:8809a187b8d55205",
-  "previous_generations": "gen 1 key superseded in a2b7c6b"
+  "previous_generations": "gen 1 key superseded in a2b7c6b",
+  "id": "cl-1.maestro-2"
  },
  "title": "🟢 ▶️ 🎼 cl-1.maestro@dinis (gen 2)",
  "wake": "none yet; woken by Dinis or by messages",
  "budget": {
   "owner": "Dinis Cruz",
-  "model": "opus (served claude-opus-5-5)",
+  "model": "by role: the maestro runs on the larger model (get_session has the current one)",
   "paid_tools": "none",
-  "quote_rule": "quote in my session before any paid run; Dinis's yes first",
-  "cost_line": "now.md"
+  "quote_rule": "quote in my session before any paid run; Dinis's yes first. Before a new session, one line of expected cost to him too",
+  "cost_line": "now.md, last line that starts \"- Cost of this session\""
  },
  "recycle": {
   "mark": 700000,
@@ -156,7 +162,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "signer": "to confirm with Dinis (the maestro cannot sign its own)"
+  "signer": "cl-1.licence-to-operate@dinis (the maestro cannot sign its own)"
  },
  "credentials_used": {
   "used": [
@@ -166,7 +172,7 @@
   "not_used": "no other credential"
  },
  "role_file": "role.md next to this file",
- "updated_at": "2026-12-08T18:25Z",
+ "updated_at": "2026-12-22T18:59Z",
  "secrets_incidents": [],
  "key_exposures": [
   {
@@ -176,5 +182,6 @@
    "status": "logged as a key exposure, not an incident; no rotation and no recycling (Dinis, 14 Dec ~14:59Z: these sessions and logs are private to us, so exposure is limited)"
   }
  ],
- "key_exposures_rule": "Dinis Cruz, this session, 14 Dec 2026 ~14:59Z: log key exposures (a key printed in a session's own transcript, not in any file, commit or message) under 'Key exposure:', but they are NOT incidents and do not need rotating or recycling."
+ "key_exposures_rule": "Dinis Cruz, this session, 14 Dec 2026 ~14:59Z: log key exposures (a key printed in a session's own transcript, not in any file, commit or message) under 'Key exposure:', but they are NOT incidents and do not need rotating or recycling.",
+ "start_prompt": "start-prompt.md next to this file (gen 2, 2026-12-03T12:55:36Z)"
 }

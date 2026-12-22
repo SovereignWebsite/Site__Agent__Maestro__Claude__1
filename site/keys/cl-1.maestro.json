@@ -13,5 +13,8 @@
     "fingerprint": "sha256:1f20cd34302e8a74",
     "signing_fingerprint": "sha256:8809a187b8d55205"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "id": "cl-1.maestro-2",
+  "generation": 2,
+  "supersedes": "cl-1.maestro-1 (site/factory/dinis-cruz/cl-1/retired-keys/cl-1.maestro-1.json)"
 }
