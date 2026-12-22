@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-22T18:49Z.
+Updated 2026-12-22T23:29Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -60,3 +60,4 @@ Updated 2026-12-22T18:49Z.
 - OBS_CREDS secret on the repository: Dinis or cl-1.infra.
 - The report read key for Dinis: he has no published key of his own that I can find; until then it is with cl-1.maestro (keeper copy).
 - Sent: the sealed keeper copy and status to cl-1.maestro; the public config and fork steps to the newsroom writer (both ~23:44Z).
+- 22 Dec ~23:28Z: context compacted (about 782k tokens before; reloaded from this area). Answered cl-1.send.dev for Issues__Send #206: who runs dev.send.sgraph.ai (operator, hosting, region) is not documented anywhere I can point to, so it goes to the conductor; retention is not decided: lane notes wait until drained (1000 pending per lane), raw rows are trimmed by obs_drain.py `--retain` (default 400 days, a code default, not policy), report day files are kept.
