@@ -11,8 +11,14 @@
   "commit": "eb4151e",
   "template_repo_commit": "068d6fd"
  },
- "state": "health observability handed over (health cell moves to cl-8; handover-health.md); keeps newsroom.sgit.ai; reactive",
- "waiting_on": [],
+ "state": "keeps newsroom.sgit.ai and send.sgit.ai; health handed over to cl-8; reactive",
+ "waiting_on": [
+  {
+   "what": "send.sgit.ai: visitor id on or off; who runs the daily drain he asked for (schedules off, CI ruled out); the dev's published key to seal the keeper set to if the dev drains",
+   "who": "Dinis Cruz / cl-1.send.conductor",
+   "since": "2026-12-22T18:49Z"
+  }
+ ],
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
   "working": [
@@ -20,7 +26,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-16T01:52Z",
+ "updated": "2026-12-22T18:49Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
@@ -109,6 +115,15 @@
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis Cruz (sealed/)",
    "basis": "keeper's request under Dinis's yes in this session, 16 Dec 2026",
    "handed_over": "2026-12-16: to the health cell on cl-8 (handover-health.md); sealed to Dinis and cl-1.maestro"
+  },
+  "send.sgit.ai": {
+   "data_vault_id": "ug9ljyzp",
+   "lanes": 8,
+   "report_vault_id": "ceis0ap3",
+   "drain_key": "sha256:05537fb50aa15f4d",
+   "made": "2026-12-22",
+   "credentials": "outside every repository in clear; sealed (keeper) to Dinis and cl-1.maestro (sealed/)",
+   "basis": "Dinis, 22 Dec 18:29:48Z in cl-1.send.conductor's session (read at the source)"
   }
  }
 }

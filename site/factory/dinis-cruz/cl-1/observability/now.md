@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-16T01:52Z.
+Updated 2026-12-22T18:49Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -47,6 +47,7 @@ Updated 2026-12-16T01:52Z.
 - wellness.health.sovereignweb.site: data vault mhtfzv6w (8 lanes, drain key sha256:224a30dce69b1531), report vault 2h5yucd2, site.json as Health (template df8d134); keeper sealed to Dinis (sealed/) and cl-1.maestro.
 - 16 Dec ~01:45Z: health sites set up at their keepers' request (Dinis's yes): elbow, shoulder (89fc3ae), platform, ankle, skeleton (this push); each with its own private vaults, keeper sealed to Dinis. Wellness on review branch a869cf4. My first QR (a plain vault web address) was wrong: pki.sgit.ai needs a pki.sgit.ai/qr/sealed/v1 QR made with its pki-agent.mjs; running that tool was blocked by auto mode, so I asked Dinis. The wrong image was deleted from my scratchpad.
 - 16 Dec ~01:55Z: Dinis (via cl-1.maestro): the health cell moves to account cl-8; this account is preserved. Health observability work stopped and handed over: handover-health.md (eight health sites' vault ids, states, where credentials are sealed). All health keeper sets sealed to Dinis and to cl-1.maestro in sealed/. I keep newsroom.sgit.ai only.
+- 22 Dec ~18:50Z: send.sgit.ai set up (Dinis, 18:29:48Z in cl-1.send.conductor's session, read at the source): data vault ug9ljyzp (8 lanes, drain key sha256:05537fb50aa15f4d), report vault ceis0ap3; site.json country true, visitor false (template commit after 6c57829); keeper sealed to Dinis and cl-1.maestro. Open: visitor id for send, and who runs the daily drain.
 - To watch: reads are few against views (3 of 40). Early hours UTC and crawlers that never leave a page may explain it; if it stays low with daytime readers, check whether the leaving note is cut short on mobile (it is sealed before it is sent).
 
 ## A slip, recorded
