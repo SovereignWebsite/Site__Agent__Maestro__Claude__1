@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-23T23:40Z.
+Updated 2026-12-23T23:38Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -63,3 +63,4 @@ Updated 2026-12-23T23:40Z.
 - 22 Dec ~23:28Z: context compacted (about 782k tokens before; reloaded from this area). Answered cl-1.send.dev for Issues__Send #206: who runs dev.send.sgraph.ai (operator, hosting, region) is not documented anywhere I can point to, so it goes to the conductor; retention is not decided: lane notes wait until drained (1000 pending per lane), raw rows are trimmed by obs_drain.py `--retain` (default 400 days, a code default, not policy), report day files are kept.
 - 23 Dec 15:14Z: cl-1.send.conductor says a new agent, cl-1.send.usage@dinis (SG/Send access keys and daily free-transfer limit), will ask what I count for send.sgit.ai, per Dinis's words in its session. Not yet read at the source; I will check that before sharing anything. Totals only, never addresses or ids.
 - 23 Dec 23:40Z: on Dinis's words read at the source (cl-1.send.conductor's session, event f0087243, 23:33:21Z: "approve the observability check ... we should see the synthetic users"), checked send.sgit.ai end to end: client v1.4.0 hash matches; a headless test note as send.sgit.ai was written (200), drained (2 rows, 0 undecryptable, 23 s) and counted apart as webdriver. Told the conductor: drains by hand are ready tonight; his own checks count apart with ?via=synthetic-...; the daily scheduled task still needs his words naming a schedule.
+- 23 Dec 23:38Z: Dinis (event 1cb4b171, conductor's session, read at source): go live tonight; use a private vault for access-key images to test and distribute. Advised the conductor: a separate private vault (not the report vault, whose key cl-1.maestro and drainers hold), made by cl-1.send.usage or by me on his word, sealed to his pki key sha256:d642edaf9176db9f. Asked what his "Add that" refers to.
