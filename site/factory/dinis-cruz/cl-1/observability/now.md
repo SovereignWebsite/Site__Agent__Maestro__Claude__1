@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-24T16:21Z.
+Updated 2026-12-24T16:22Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -79,3 +79,4 @@ Updated 2026-12-24T16:21Z.
 - 24 Dec 16:04Z: report UI v0.8.1 (drain details, parallel marking) and v0.9.0 (Explore: every chart a filter, from the linked data vault's rows; automated steps apart; per-site step notes) in UI vault pzbh8snk and template 855ddba; tested in SG/App. Journeys empty on send because visitor is off (Dinis's decision); people took no steps yet. newsroom.sgit.ai: all 8 lanes FULL (8000 pending, 1000 each) since the schedules stopped on 15 Dec, so new notes were refused; full drain running, then its lanes move to the derived enum key and it gets the two-vault report and the 4-hourly schedule.
 - 24 Dec 16:12Z: Dinis: yes to the visitor id; identity by the person's choice (email, account id; off, opt-in or on by default per deployment); near real-time view; apply to send and the newsroom. Built: client v1.6.0 (sha256 489d40f8...79a2), obs_lib identity (kept only when the site turns it on), report UI v0.10.0 (Explore: Live drain every 30 s, notes not yet folded, shared identity), send and newsroom site.json visitor true and identity opt-in (template 9d7128d, 569225d). Tested: test_obs.py, three identity modes in Chromium, Live in SG/App. Sent wiring to the conductor (for cl-1.send.dev) and the newsroom writer. Newsroom 8000-note drain running.
 - 24 Dec 16:21Z: #408 part 2 (cl-1.send.conductor): tested erasure with a made-up person in throwaway vaults. Row removal leaves her in history; a fresh vault plus delete-on-remote of the old erases her (old key fails). The lane-bound data vault cannot be swapped, so the plan is a separate rotatable people vault for emails, purge of processed lane notes, and no emails in the report vault; part 2 not live until built and tested. Slip: a throwaway test vault's read key printed by sgit clone into my transcript (made-up data only; vault deleted).
+- 24 Dec 16:22Z (scheduled): send.sgit.ai drain: 30 from lanes and 35 from the report vault's inbox/, 65 rows kept, 0 undecryptable, 0 rejected; write address 400, no redirect.
