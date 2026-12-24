@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-24T15:15Z.
+Updated 2026-12-24T15:27Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -74,3 +74,4 @@ Updated 2026-12-24T15:15Z.
 - 24 Dec 13:59Z: Dinis (event 51e7f828, conductor's session, read at source) asked for drains every 4h and an image with the vault key, signed and encrypted to his key. Made: the send report vault key (ceis0ap3) sealed to his pki.sgit.ai key, signed, as a pki.sgit.ai sealed QR (sealed/send.sgit.ai.report-key.to-dinis.cruz.qr.png). The 4-hourly scheduled task was blocked by auto mode; asked Dinis here.
 - 24 Dec 15:09Z: Dinis in this session: "Yes create it". Created the scheduled task: send.sgit.ai drain every 4 hours at :17 UTC, into this session (daily report to the conductor; alarm only on trouble).
 - 24 Dec 15:15Z: Dinis's pki.sgit.ai key confirmed live (dinis.cruz, d642edaf9176db9f). A Send picture locked to it cannot be opened yet (Send cannot use a private key held by pki.sgit.ai); on Dinis's word, asked cl-1.send.conductor to file the issue. Waiting for his Send key (open-lock picture) to make a Send picture of the report vault key.
+- 24 Dec 15:27Z: Dinis: "yes, build the two-vault report for send.sgit.ai". Built: shared report UI v0.7.0 (template 94dcbec, report-ui/) in its own vault pzbh8snk, linked read-only into send's report vault ceis0ap3 (ui.link.json, .vault/owner/ro-links.json, report.json, loader dashboard.html, .vault/app.json); keeper keys in keeper/obs-keeper.json; SG/Send access token embedded in both vaults (.vault/access-token.json) on his word. Tested in SG/App: report renders from the linked UI, writable, drain panel loads the keys. In-app drain blocked: the app frame allows no network (connect-src blob: data:) and sg.append reaches only the app's own vault; fix = run the drain in the data vault via sg.append with the host-derived enum key. Not done yet.

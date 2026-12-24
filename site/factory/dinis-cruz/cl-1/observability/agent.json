@@ -26,7 +26,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-24T15:09Z",
+ "updated": "2026-12-24T15:27Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
@@ -124,6 +124,10 @@
    "made": "2026-12-22",
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis and cl-1.maestro (sealed/)",
    "basis": "Dinis, 22 Dec 18:29:48Z in cl-1.send.conductor's session (read at the source)"
+  },
+  "report-ui (shared)": {
+   "vault": "pzbh8snk",
+   "what": "shared sg-obs report UI, linked read-only (ViV) into report vaults; key in ~/.sg-send/obs/report-ui/creds.json"
   }
  },
  "wake": "send.sgit.ai drain every 4 hours at :17 UTC (scheduled task in this session, created 2026-12-24T15:09Z on Dinis's yes in this session; cadence from his words, event 51e7f828); otherwise reactive"
