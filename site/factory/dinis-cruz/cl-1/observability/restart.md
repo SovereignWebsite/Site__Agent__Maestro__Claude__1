@@ -6,7 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - send.sgit.ai live since 24 Dec 10:17Z; I drain by hand when woken. A daily scheduled drain waits for Dinis's words naming a schedule (asked through cl-1.send.conductor).
-- Licence round gen 1 open (Site__Agent__Licence-to-Operate 8781922); JML conditions OB1 to OB4 (Site__Agent__JML eee2a14). OB4 (event id of the 13 Dec basis) asked of cl-1.maestro.
+- Licence round gen 1 open (Site__Agent__Licence-to-Operate 8781922); JML conditions OB1 to OB4 met (basis event e7e80a69 read at source).
 - Retention policy and the operator of dev.send.sgraph.ai: undecided, with the conductor.
 
 ## After every compaction

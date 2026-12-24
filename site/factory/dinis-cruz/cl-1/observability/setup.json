@@ -12,11 +12,13 @@
  "basis": {
   "words": "Yes to 3 observability questions",
   "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
-  "when": "2026-12-13 about 23:25Z (exact time with the event id, asked of cl-1.maestro 24 Dec)",
-  "event": "pending: asked of cl-1.maestro (JML OB4); the request itself: Dinis 13 Dec 21:50Z in the newsroom writer's session session_01Cgtti2EfE4ZFMxiERZYXXV, \"Let's add back the observability. In fact can you ask the maestro to create a new template site for observability and all the relevant vaults, which we use and fork here.\"",
-  "seen": "relayed by cl-1.maestro in the start prompt (not read first hand)"
+  "when": "2026-12-13T23:25:46Z",
+  "event": "e7e80a69-f3bc-4088-b71b-725c1a165492",
+  "seen": "first hand: read at source by me on 2026-12-24 (one line of a list of answers)",
+  "question_answered": "cl-1.maestro's message c6bb7b90-a23b-40fb-889e-a185fc5b8aa6 (23:13:31Z): \"Shall I start cl-1.observability@dinis and ask cl-1.infra for Site__Template__Observability?\"",
+  "scope_put_to_him": "cl-1.maestro's message bc5a6657-875f-4b3d-92db-27fda2fdbe71 (21:52:09Z)"
  },
- "relayed_intent": "The newsroom writer (journalist@newsroom.sgit.ai) relayed Dinis's 21:50Z request; later instructions were read first hand at source: Dinis 15 Dec 16:05Z (cl-1.health.mykneescore's session, event c6774e23), 23 Dec 23:33:21Z (cl-1.send.conductor's session, event f0087243), 23 Dec 23:35:33Z (event 1cb4b171).",
+ "relayed_intent": "Dinis's request, 13 Dec 21:50Z in the newsroom writer's session session_01Cgtti2EfE4ZFMxiERZYXXV, relayed by that writer and by cl-1.maestro (not read first hand): \"Let's add back the observability. In fact can you ask the maestro to create a new template site for observability and all the relevant vaults, which we use and fork here.\"",
  "start_prompt": "site/factory/dinis-cruz/cl-1/observability/start-prompt.md",
  "lane": "Keeper of the sg-obs template (anonymous, cookie-free page counting that our sites fork) and of the private counting vaults for newsroom.sgit.ai and send.sgit.ai.",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
@@ -127,5 +129,25 @@
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
  "public_pages": "The client sets no cookies, loads nothing from third parties, sends no address or identifier unless a site opts in (visitor id, Dinis's yes 22:08Z, off for send.sgit.ai), honours DNT, GPC and a Pause switch, and shows each note before sealing in a transparency panel.",
- "updated_at": "2026-12-24T10:33Z"
+ "updated_at": "2026-12-24T10:34Z",
+ "site_bases": [
+  {
+   "site": "newsroom.sgit.ai",
+   "basis": "the start basis above"
+  },
+  {
+   "site": "mykneescore.health.sovereignweb.site and health.sovereignweb.site",
+   "basis": "Dinis 15 Dec 16:05Z, cl-1.health.mykneescore's session, event c6774e23 (read at source)",
+   "now": "handed to account cl-8"
+  },
+  {
+   "site": "wellness, elbow, shoulder, platform, ankle, skeleton (.health.sovereignweb.site)",
+   "basis": "Dinis 16 Dec and the health keepers' requests under his yes; event ids not recorded at the time (handover-health.md)",
+   "now": "handed to account cl-8"
+  },
+  {
+   "site": "send.sgit.ai",
+   "basis": "Dinis 22 Dec 18:29Z in cl-1.send.conductor's session (relayed by the conductor; event id not recorded); confirmed 23 Dec 23:33:21Z, event f0087243, and 23:35:33Z, event 1cb4b171 (both read at source)"
+  }
+ ]
 }
