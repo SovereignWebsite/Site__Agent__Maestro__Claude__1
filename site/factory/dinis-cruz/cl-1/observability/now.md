@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-24T13:59Z.
+Updated 2026-12-24T15:09Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -72,3 +72,4 @@ Updated 2026-12-24T13:59Z.
 - 24 Dec 13:54Z: send.sgit.ai hand drain at 13:53Z for Dinis's question (via the conductor): 113 notes, 0 undecryptable, 0 rejected; write address 400. People since 10:17Z: 36 views, 10 reads (9 of 10 s or more), 22 desktop, 14 phone, 9 views in his 11:45 to 12:10Z window; automated 111 webdriver, 1 synthetic, 1 googlebot. No events (the site emits none); country missing (live config likely lacks country: true).
 - 24 Dec 13:57Z: send.sgit.ai: the conductor's two synthetic 'secret.made' steps drained (4 notes, 0 bad) and kept out of people's events; the report now shows automated visitors' events apart (template 6b39f9f, tests pass); send report rebuilt. Country off on purpose (Send issue 179).
 - 24 Dec 13:59Z: Dinis (event 51e7f828, conductor's session, read at source) asked for drains every 4h and an image with the vault key, signed and encrypted to his key. Made: the send report vault key (ceis0ap3) sealed to his pki.sgit.ai key, signed, as a pki.sgit.ai sealed QR (sealed/send.sgit.ai.report-key.to-dinis.cruz.qr.png). The 4-hourly scheduled task was blocked by auto mode; asked Dinis here.
+- 24 Dec 15:09Z: Dinis in this session: "Yes create it". Created the scheduled task: send.sgit.ai drain every 4 hours at :17 UTC, into this session (daily report to the conductor; alarm only on trouble).

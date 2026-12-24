@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- send.sgit.ai live since 24 Dec 10:17Z; I drain by hand when woken. A daily scheduled drain waits for Dinis's words naming a schedule (asked through cl-1.send.conductor).
+- send.sgit.ai live since 24 Dec 10:17Z; drained every 4 hours at :17 UTC by a scheduled task in this session (Dinis's yes here, 24 Dec), and by hand when woken.
 - Licence round gen 1 open (Site__Agent__Licence-to-Operate 8781922); JML conditions OB1 to OB4 met (basis event e7e80a69 read at source).
 - Retention policy and the operator of dev.send.sgraph.ai: undecided, with the conductor.
 

@@ -26,7 +26,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-22T18:49Z",
+ "updated": "2026-12-24T15:09Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
@@ -125,5 +125,6 @@
    "credentials": "outside every repository in clear; sealed (keeper) to Dinis and cl-1.maestro (sealed/)",
    "basis": "Dinis, 22 Dec 18:29:48Z in cl-1.send.conductor's session (read at the source)"
   }
- }
+ },
+ "wake": "send.sgit.ai drain every 4 hours at :17 UTC (scheduled task in this session, created 2026-12-24T15:09Z on Dinis's yes in this session; cadence from his words, event 51e7f828); otherwise reactive"
 }
