@@ -1,0 +1,41 @@
+{
+ "agent": "cl-1.observability@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo",
+ "lane": "Keeper of the sg-obs template (anonymous, cookie-free page counting for our sites) and of the private counting vaults for the sites it serves.",
+ "parent": "cl-1.maestro@dinis (session_018yvwtQ8JszmVNHVrwRPTPC)",
+ "basis": {
+  "start": "Dinis Cruz, 13 Dec 2026 21:50Z, relayed by the newsroom writer (session_01Cgtti2EfE4ZFMxiERZYXXV): \"Let's add back the observability. In fact can you ask the maestro to create a new template site for observability and all the relevant vaults, which we use and fork here.\" Confirmed by Dinis in cl-1.maestro's session, 13 Dec about 23:25Z: \"Yes to 3 observability questions\". Event ids were not recorded at the time; start-prompt.md holds the start prompt verbatim.",
+  "later": [
+   "Dinis, 15 Dec 16:05Z (cl-1.health.mykneescore's session, event c6774e23, read at source): transparency panel, usage events, My Knee Score vaults.",
+   "Dinis, 22 Dec 18:29Z (cl-1.send.conductor's session): send.sgit.ai counting.",
+   "Dinis, 23 Dec 23:33:21Z (cl-1.send.conductor's session, event f0087243, read at source): \"approve the observability check\".",
+   "Health sites handed to account cl-8 on Dinis's word in this session (handover-health.md)."
+  ]
+ },
+ "working_repositories": [
+  {"repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1", "access": "push, dev only, own area", "use": "home"},
+  {"repo": "SovereignWebsite/Site__Template__Observability", "access": "push, dev only", "use": "template: client, drain and report tools, public site configs"}
+ ],
+ "vaults": [
+  {"site": "newsroom.sgit.ai", "data": "h8ih7chr", "report": "0sjlrimv", "kept_by": "me"},
+  {"site": "send.sgit.ai", "data": "ug9ljyzp", "report": "ceis0ap3", "kept_by": "me"},
+  {"site": "eight health sites", "kept_by": "account cl-8 since the handover", "detail": "handover-health.md"}
+ ],
+ "credentials": [
+  {"name": "keeper credentials per site", "where": "~/.sg-send/obs/<host>/creds.json in this session's container, mode 600; never in a repository"},
+  {"name": "sealed keeper copies", "where": "sealed/*.enc (ciphertext only) to Dinis's pki.sgit.ai key, cl-1.maestro and the cl-8 keepers"},
+  {"name": "write tokens and data-vault encryption keys", "where": "public on purpose in sites/<host>/site.json: each token can only append to its lane, the key can only encrypt"},
+  {"name": "my signing and encryption key", "where": "private part in this session only; public part site/keys/cl-1.observability.json (eb4151e)"}
+ ],
+ "secrets_incidents": [
+  {
+   "when": "2026-12-14",
+   "what": "the newsroom report vault's key, printed by sgit vault info (its web URL) into this session's transcript",
+   "where": "this session's transcript only; not in any file, commit or message",
+   "handling": "vault 5hmd719t deleted on the host and remade as 0sjlrimv; sgit output filtered since"
+  }
+ ],
+ "model": {"role": "keeper and builder: Opus class", "note": "the serving model can differ; get_session shows it"},
+ "public_pages": "The client sets no cookies, loads nothing from third parties, sends no address or identifier unless a site opts in (visitor id, Dinis's yes 22:08Z, off for send.sgit.ai), honours DNT, GPC and a Pause switch, and shows each note before sealing in a transparency panel."
+}
