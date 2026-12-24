@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-24T13:54Z.
+Updated 2026-12-24T13:57Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -70,3 +70,4 @@ Updated 2026-12-24T13:54Z.
 - 24 Dec 10:33Z: JML review conditions (Site__Agent__JML eee2a14): role.md, restart.md and setup.json brought to the account A templates (OB1 to OB3); OB4, the event id of the 13 Dec basis, asked of cl-1.maestro.
 - 24 Dec 10:34Z: OB4 met: basis event e7e80a69 (cl-1.maestro's session, 13 Dec 23:25:46Z) read at source; setup.json basis and site_bases updated.
 - 24 Dec 13:54Z: send.sgit.ai hand drain at 13:53Z for Dinis's question (via the conductor): 113 notes, 0 undecryptable, 0 rejected; write address 400. People since 10:17Z: 36 views, 10 reads (9 of 10 s or more), 22 desktop, 14 phone, 9 views in his 11:45 to 12:10Z window; automated 111 webdriver, 1 synthetic, 1 googlebot. No events (the site emits none); country missing (live config likely lacks country: true).
+- 24 Dec 13:57Z: send.sgit.ai: the conductor's two synthetic 'secret.made' steps drained (4 notes, 0 bad) and kept out of people's events; the report now shows automated visitors' events apart (template 6b39f9f, tests pass); send report rebuilt. Country off on purpose (Send issue 179).
