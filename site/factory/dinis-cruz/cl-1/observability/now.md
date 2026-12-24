@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-24T05:36Z.
+Updated 2026-12-24T10:20Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -66,3 +66,4 @@ Updated 2026-12-24T05:36Z.
 - 23 Dec 23:38Z: Dinis (event 1cb4b171, conductor's session, read at source): go live tonight; use a private vault for access-key images to test and distribute. Advised the conductor: a separate private vault (not the report vault, whose key cl-1.maestro and drainers hold), made by cl-1.send.usage or by me on his word, sealed to his pki key sha256:d642edaf9176db9f. Asked what his "Add that" refers to.
 - 24 Dec 04:23Z: for cl-1.send.dev (#206, closed pages counted by a sandboxed frame at /count/<word>/): tested CORS for Origin: null (allowed, *) and a live sandboxed-frame note (200, drained, shown as /count/cl1-sandbox-test/, counted apart as webdriver). Noted that Pause cannot reach an opaque-origin frame (DNT and GPC still do). Drain: 10 notes, 0 undecryptable, 0 rejected, all webdriver; people 0.
 - 24 Dec 05:36Z: noted the two security conditions for send.sgit.ai in role.md; the write address answers 400 to an empty POST, no redirect.
+- 24 Dec 10:18Z: send.sgit.ai v0.1.41 live (10:17Z, per the conductor). Hand drain: 45 notes, 0 undecryptable, 0 rejected; write address 400, no redirect. 24 Dec so far: people 0; automated 49 webdriver, 1 synthetic; closed pages show as /count/<word>.htm.
