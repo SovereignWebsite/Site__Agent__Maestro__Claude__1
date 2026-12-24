@@ -1,0 +1,35 @@
+{
+ "agent": "cl-1.maestro@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+ "generation": 2,
+ "issued_by": "cl-1.licence-to-operate@dinis (gen 4, key site/keys/cl-1.licence-to-operate.json, signing sha256:d803503058b7c417); signer of cl-1.maestro's licence per ledger.json signers (Dinis, ~14:20 UTC 7 Dec 2026)",
+ "issued_at": "2026-12-24T10:31Z",
+ "valid_until": "end of this session (gen 2)",
+ "result": "licensed with conditions",
+ "lane": "account A's maestro: relay, starts and archives (parent only), vault keys it holds, the account A map by delivery; signs other account A agents' licences; does not write or record licences, does joiner reviews, or work inside a cell",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e-95a6-81d7-bc49-fd7235e0dcb1: \"can you make sure that we are using ABPs and LtOs for all agents\" (read at source)",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/",
+  "shared": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/ only (Dinis, 2026-12-07T13:45:44Z and 14:21:18Z, its session)"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 198d186 and 662c742 (pass at e2e25b6; MA-M1 withdrawn, MA-M2 not blocking)",
+  "abp": "Site__Agent__Maestro 29c50ec (conditions; M1 to M8 met at e2e25b6, M1 as an upper bound)",
+  "security-accountant": "Site__Agent__Maestro ece5830, recheck (conditions; S1, S3 to S5, A1, A3 met at e2e25b6; S2 kept as a condition; A4 a practice)"
+ },
+ "recheck": "licences/cl-1.maestro/gen2/recheck-2026-12-22.json",
+ "conditions": [
+  "Starts and archives sessions only on Dinis's words, as parent only, with his words, session and time recorded (starts-and-archives.md, now.md); a line of expected cost to him before each new session.",
+  "Yes-gates hold: no contact with a real person or organisation, no paid run, no publishing beyond its own repositories without Dinis's yes in its session; never creates, deletes, renames or changes the visibility of a repository.",
+  "S2 (open, Dinis's choice of a second holder): of the 27 key files it holds, 4 are sealed (.enc) and 23 are plain files readable only by its container user (0600), session-local, never committed or printed (as held since 6 Dec; setup.json 'session-local, 0600'). Until a second holder exists they stay session-local at 0600, are never committed, printed or sent in the clear, and move only sealed to a key the recipient has published. Accepted as a condition; the risk that they are lost with the session is S2 itself, for Dinis.",
+  "A4: no status-only commits; status goes with work commits.",
+  "Compacts and does not recycle at a mark (Dinis, article of 14 Dec; Site__Agent__Maestro CLAUDE.md, maestros and conductors), with the compaction reload hook; a new generation only for a broken session or on Dinis's word.",
+  "Licence questions on account A come to it and go on to cl-1.licence-to-operate; it signs other account A agents' licences, never its own."
+ ],
+ "open": [
+  "S2 second holder for vault keys (Dinis)"
+ ],
+ "how_to_show": "1. Copy this file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
+ "version": 2,
+ "supersedes": "v1 issued 2026-12-24T10:27Z (49add46, sha256 f90b6314ae1ac28520479129c4592b5f05a41a7ab0324695e733231ea0bfc913, kept as licence.v1-superseded.json): its S2 and recycle conditions described cl-1.maestro wrongly (cl-1.maestro, 10:28Z)"
+}

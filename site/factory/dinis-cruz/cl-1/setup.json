@@ -45,7 +45,7 @@
   "previous_generations": "gen 1 key superseded in a2b7c6b",
   "id": "cl-1.maestro-2"
  },
- "title": "🟢 ▶️ 🎼 cl-1.maestro@dinis (gen 2)",
+ "title": "🟢 ▶️ 🪪 🎼 cl-1.maestro@dinis (gen 2)",
  "wake": "none yet; woken by Dinis or by messages",
  "budget": {
   "owner": "Dinis Cruz",
@@ -160,9 +160,9 @@
   "held_note": "27 key files on 24 Dec 2026: 4 still sealed (.enc), 23 as plain files at 0600 in this session only. No second holder yet (licence item S2, Dinis's choice)."
  },
  "licence": {
-  "file": "",
-  "commit": "",
-  "signer": "cl-1.licence-to-operate@dinis (the maestro cannot sign its own)"
+  "file": "licence/licence.json",
+  "commit": "Site__Agent__Licence-to-Operate d99c381 (version 2)",
+  "signer": "cl-1.licence-to-operate@dinis (the maestro never signs its own)"
  },
  "credentials_used": {
   "used": [
@@ -172,7 +172,7 @@
   "not_used": "no other credential"
  },
  "role_file": "role.md next to this file",
- "updated_at": "2026-12-24T10:30Z",
+ "updated_at": "2026-12-24T10:32Z",
  "secrets_incidents": [],
  "key_exposures": [
   {
