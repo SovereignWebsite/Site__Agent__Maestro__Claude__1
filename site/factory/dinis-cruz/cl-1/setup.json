@@ -55,12 +55,11 @@
   "cost_line": "now.md, last line that starts \"- Cost of this session\""
  },
  "recycle": {
-  "mark": 700000,
-  "recycle_by": 784000,
-  "handover_file": "restart.md",
-  "successor_started_by": "cl-1.maestro (itself)",
-  "autocompact": "enabled by the platform (threshold 784k); recycle happens well before it",
-  "note": "Site__Agent__Maestro CLAUDE.md e2afb83 (Dinis, 11 Dec 10:44 UTC): agents recycle at 600k, not before, with the SessionStart compact hook in every home; maestros keep 700k (successor before the 784k autocompact). Agents Dinis works with directly let compaction happen (8 Dec). Was 380k (7 Dec)."
+  "mode": "compact, never recycle; a new generation only for a broken session or on Dinis's word (his article of 14 Dec 2026, A home, a cell and a workplace; Site__Agent__Maestro CLAUDE.md)",
+  "autocompact": "on, threshold 784000 tokens",
+  "after": "tools/after-compact.sh reloads restart.md, now.md, setup.json and role.md; each compaction is recorded in now.md",
+  "children": "workers recycle at 600000, handing over from about 570000; conductors compact",
+  "superseded": "700000 recycle mark (until 14 Dec 2026)"
  },
  "vault_keys": {
   "held": 21,
@@ -157,7 +156,8 @@
    "received": "2026-12-16T01:37Z",
    "file": "~/.sg-send/vault-keys/observability-wellness-2026-12-16.enc (0600, still sealed)",
    "status": "held sealed; not opened (PKI passphrase step blocked here). Dinis also holds all four sites' credentials sealed to his pki.sgit.ai key (cl-1.observability's sealed/)."
-  }
+  },
+  "held_note": "27 key files on 24 Dec 2026: 4 still sealed (.enc), 23 as plain files at 0600 in this session only. No second holder yet (licence item S2, Dinis's choice)."
  },
  "licence": {
   "file": "",
@@ -172,7 +172,7 @@
   "not_used": "no other credential"
  },
  "role_file": "role.md next to this file",
- "updated_at": "2026-12-22T18:59Z",
+ "updated_at": "2026-12-24T10:30Z",
  "secrets_incidents": [],
  "key_exposures": [
   {
