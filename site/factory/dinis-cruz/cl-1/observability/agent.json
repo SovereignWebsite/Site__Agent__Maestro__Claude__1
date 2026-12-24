@@ -26,7 +26,7 @@
   ]
  },
  "basis": "start-prompt.md",
- "updated": "2026-12-24T15:27Z",
+ "updated": "2026-12-24T16:31Z",
  "vaults": {
   "newsroom.sgit.ai": {
    "data_vault_id": "h8ih7chr",
@@ -130,5 +130,5 @@
    "what": "shared sg-obs report UI, linked read-only (ViV) into report vaults; key in ~/.sg-send/obs/report-ui/creds.json"
   }
  },
- "wake": "send.sgit.ai drain every 4 hours at :17 UTC (scheduled task in this session, created 2026-12-24T15:09Z on Dinis's yes in this session; cadence from his words, event 51e7f828); otherwise reactive"
+ "wake": "send.sgit.ai and newsroom.sgit.ai drains every 4 hours at :17 UTC (scheduled task in this session, Dinis's yes 24 Dec; newsroom added on his words the same day); otherwise reactive"
 }
