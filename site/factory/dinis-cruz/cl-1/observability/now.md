@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-25T04:23Z.
+Updated 2026-12-25T08:23Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -85,3 +85,4 @@ Updated 2026-12-25T04:23Z.
 - 24 Dec 20:21Z (scheduled): send.sgit.ai 16 rows, newsroom.sgit.ai 298 rows (lanes at most 50 pending), all 0 undecryptable, 0 rejected; write address 400, no redirect.
 - 25 Dec 00:21Z (scheduled): send.sgit.ai 1 row, newsroom.sgit.ai 7 rows, 0 undecryptable, 0 rejected; write address 400, no redirect. Earlier: country turned on in both site configs on Dinis's word (template 29ee48a), relayed to the conductor and the newsroom writer.
 - 25 Dec 04:21Z (scheduled): send.sgit.ai 17 rows, newsroom.sgit.ai 390 rows, 0 undecryptable, 0 rejected; write address 400. Country check (v0.1.50 live 01:53Z): 17 new notes, all webdriver, no country (UTC test browsers), none from /count/, no bad values; not yet proven with a real browser. Earlier: country_min 5 for send.sgit.ai (template e1b1656, security read round 56).
+- 25 Dec 08:21Z (scheduled): send.sgit.ai 93 rows, newsroom.sgit.ai 339 rows, 0 undecryptable, 0 rejected; write address 400. Country proven on send (US 49, PT 2 of 110 since v0.1.50). Daily report sent to the conductor (24 Dec: people 59 views, 30 reads, 19 of 10 s+, file.sent 1; automated 246; improvement: tag their own checks ?via=synthetic-checks).
