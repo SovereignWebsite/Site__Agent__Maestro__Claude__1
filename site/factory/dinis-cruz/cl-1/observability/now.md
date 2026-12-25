@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-24T20:22Z.
+Updated 2026-12-25T00:21Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -83,3 +83,4 @@ Updated 2026-12-24T20:22Z.
 - 24 Dec 16:31Z: newsroom.sgit.ai: drained the 8000 that had filled its lanes (7301 rows kept, 0 undecryptable, 0 rejected; lanes accept again), lanes moved to the host-derived enum key, two-vault report wired (report vault 0sjlrimv linked to UI vault pzbh8snk and data vault h8ih7chr; access token embedded), in-app drain tested in SG/App (29 records, 17.2 s); added to the 4-hourly scheduled task.
 - 24 Dec 17:00Z: #408 part 2 for testers (Dinis 16:53Z, event 51b01492, read at source): client v1.7.0 (name as person_name, synthetic mark, identity_control page; sha256 a2bb1167...1438), tools/obs_people.py (people vault bound to no lane; forget rebuilds it without history, deletes the old one, removes rows, purges lanes), report UI v0.11.0 (Explore joins who is who). Removal tried end to end with made-up testers on a throwaway site: old people key opens nothing, new history clean, data history never held a name or email; test vaults deleted (template 407f149, ea94ecc removes a stray __pycache__ I committed).
 - 24 Dec 20:21Z (scheduled): send.sgit.ai 16 rows, newsroom.sgit.ai 298 rows (lanes at most 50 pending), all 0 undecryptable, 0 rejected; write address 400, no redirect.
+- 25 Dec 00:21Z (scheduled): send.sgit.ai 1 row, newsroom.sgit.ai 7 rows, 0 undecryptable, 0 rejected; write address 400, no redirect. Earlier: country turned on in both site configs on Dinis's word (template 29ee48a), relayed to the conductor and the newsroom writer.
