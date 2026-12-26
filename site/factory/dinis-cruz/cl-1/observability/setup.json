@@ -61,7 +61,7 @@
   "paid_tools": "none",
   "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
   "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing",
-  "cost_now": "2026-12-26T13:05Z: cost_usd 216.99, used_tokens 611260 (get_session, whole session since 13 Dec)"
+  "cost_now": "2026-12-26 about 13:01Z: cost_usd 216.99, used_tokens 611260 (get_session, whole session since 13 Dec)"
  },
  "recycle": {
   "mark": 600000,
