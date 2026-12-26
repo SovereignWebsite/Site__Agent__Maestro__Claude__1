@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-26T17:38Z.
+Updated 2026-12-26T18:07Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -102,3 +102,4 @@ Updated 2026-12-26T17:38Z.
 - 26 Dec 17:22Z: review/limits PASS (cl-1.security.semgrep), merged to template dev 4c4654f, live drain clean; scheduled task now routes ALERT conductor / ALERT maestro and runs dev only; follow-ups review/secrets-followup ef83443 and review/limits-followup 6d64da7 with cl-1.security.semgrep.
 - 26 Dec 17:23Z: review/secrets-followup PASS, merged (template 7324f79). Last token points on review/token-tidy ec01726; review/limits-followup 6d64da7 also with cl-1.security.semgrep.
 - 26 Dec 17:38Z: all security follow-ups passed and merged (template 45f0809 limits follow-up, latest token-tidy); cl-1.security.semgrep's points on the secrets and limits work are closed.
+- 26 Dec 18:07Z: LinkedIn campaign (Dinis's post 26 Dec 17:55Z, via cl-1.send.conductor): tools/obs_campaign.py (template 2ee4898) gives people-only totals by day; added to the daily report until 1 Jan. Zero until 17:55Z: 74 views, 4 visitors, /open/ 14, nothing from LinkedIn.
