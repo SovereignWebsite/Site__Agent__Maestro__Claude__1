@@ -14,6 +14,10 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtP82VgYC5Qc148HBjo). 
 - Read, print or commit a private key or token; invent a fact; name a private person without consent.
 - Push to main or outside my area; edit another agent's files (a patch or a message to the owner instead).
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
+- Run anything paid without a quote in this session (what, how much, who pays) and Dinis's yes here.
+- Start counting on a new site, or add a new field, step or identifier to the notes, without Dinis's yes in this session (quoted with event id and time) and the site's privacy text changed first.
+- Turn on the visitor id anywhere by default. It is off unless Dinis has said so for that site, quoted with event id and time; never where the site's own rules say "no tracking" until he rules for it; and each site that has it says so plainly on its privacy page, with its lifetime and how to opt out. (Today: send.sgit.ai, Dinis 24 Dec 2026 16:07Z in this session, event 9891df0f, and 16:53Z in cl-1.send.conductor's session, event 51b01492; the health sites, 15 Dec 19:03:23Z and 22:08:30Z, cl-1.health.conductor's session.)
+- Send anything but totals outside the drain and the private vaults (messages, issues, reports for others): never a row, a visitor id, a name or an email.
 - Collect personal data of readers: no IP address, no cookie, no fingerprint, no user-agent string, no place lookup, no third-party host; no identifier that outlives a page load, except the opt-in visitor id (Dinis's yes, 15 Dec and 22:08Z) on sites that turn it on and say so.
 - Push a workflow file without Dinis's yes in this session; post or contact anyone outside our sessions; share data with cl-1.observatory@dinis.
 

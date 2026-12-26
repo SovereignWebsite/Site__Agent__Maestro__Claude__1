@@ -55,12 +55,13 @@
   "previous_generations": "none"
  },
  "title": "🟢 ▶️ 📈 cl-1.observability@dinis (gen 1)",
- "wake": "send.sgit.ai and newsroom.sgit.ai drains every 4 hours at :17 UTC (scheduled task in this session, Dinis's yes 24 Dec; newsroom added on his words the same day); otherwise reactive",
+ "wake": "send.sgit.ai and newsroom.sgit.ai drains every 4 hours at :17 UTC: a scheduled task that wakes this session (trigger trig_01RLACK7zBppSNbRkCmz2SzL), created on Dinis's words in this session, 24 Dec 2026 15:08:48Z, event 77acd871 (\"Yes create it\"), cadence from 13:56:51Z event 51e7f828 (\"Which should happen every 4h\"); newsroom added on 16:07Z event 0cb24365. Moving it to CI or a router wake is open (licence A2).",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
   "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
-  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing",
+  "cost_now": "2026-12-26T13:05Z: cost_usd 216.99, used_tokens 611260 (get_session, whole session since 13 Dec)"
  },
  "recycle": {
   "mark": 600000,
@@ -118,36 +119,125 @@
    "detail": "handover-health.md"
   }
  ],
- "secrets_incidents": [
-  {
-   "when": "2026-12-14",
-   "what": "the newsroom report vault's key, printed by sgit vault info (its web URL) into this session's transcript",
-   "where": "this session's transcript only; not in any file, commit or message",
-   "handling": "vault 5hmd719t deleted on the host and remade as 0sjlrimv; sgit output filtered since"
-  }
- ],
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
  "public_pages": "The client sets no cookies, loads nothing from third parties, sends no address or identifier unless a site opts in (visitor id, Dinis's yes 22:08Z, off for send.sgit.ai), honours DNT, GPC and a Pause switch, and shows each note before sealing in a transparency panel.",
- "updated_at": "2026-12-24T16:31Z",
+ "updated_at": "2026-12-26T13:01Z",
  "site_bases": [
   {
    "site": "newsroom.sgit.ai",
-   "basis": "the start basis above"
-  },
-  {
-   "site": "mykneescore.health.sovereignweb.site and health.sovereignweb.site",
-   "basis": "Dinis 15 Dec 16:05Z, cl-1.health.mykneescore's session, event c6774e23 (read at source)",
-   "now": "handed to account cl-8"
-  },
-  {
-   "site": "wellness, elbow, shoulder, platform, ankle, skeleton (.health.sovereignweb.site)",
-   "basis": "Dinis 16 Dec and the health keepers' requests under his yes; event ids not recorded at the time (handover-health.md)",
-   "now": "handed to account cl-8"
+   "counting_basis": "Dinis, 13 Dec 2026 23:25:46Z, cl-1.maestro's session, event e7e80a69 (\"Yes to 3 observability questions\"), answering cl-1.maestro's c6bb7b90 whose scope (bc5a6657) names the newsroom as the first site; read at source 24 Dec. In this session: 24 Dec 15:55:49Z, event 3c09564c (\"do the same two-vault report for newsroom.sgit.ai\") and 16:07Z, event 0cb24365 (\"apply these changes to all of the observabilities ... including the send and the newsroom\")."
   },
   {
    "site": "send.sgit.ai",
-   "basis": "Dinis 22 Dec 18:29Z in cl-1.send.conductor's session (relayed by the conductor; event id not recorded); confirmed 23 Dec 23:33:21Z, event f0087243, and 23:35:33Z, event 1cb4b171 (both read at source)"
+   "counting_basis": "Dinis, 22 Dec 18:29Z in cl-1.send.conductor's session (relayed; no event id; not read at source by me); 23 Dec 23:33:21Z event f0087243 and 23:35:33Z event 1cb4b171 in that session (read at source). In this session: 24 Dec 15:08:48Z event 77acd871 (\"Yes create it\", the 4-hourly drain), 15:19:04Z event 08f14355 (\"yes, build the two-vault report for send.sgit.ai\"), 16:07Z events 9891df0f (visitor id and identity) and 0cb24365; 25 Dec 00:20:09Z event 62088034 (\"Yes turn country on\")."
+  },
+  {
+   "site": "health sites (eight)",
+   "counting_basis": "Dinis 15 to 16 Dec (cl-1.health.mykneescore's session event c6774e23, and the health keepers' requests under his yes); handed to account cl-8",
+   "now": "not kept by me"
   }
- ]
+ ],
+ "lane_not": {
+  "does_not": "build or release the sites that count (their pages, consent controls and privacy pages), run SG/Send, hold access keys, or keep counting for the health sites",
+  "nearest_owners": {
+   "send.sgit.ai pages, privacy page and releases": "cl-1.send.dev and cl-1.send.conductor",
+   "newsroom.sgit.ai pages and disclosure": "the newsroom writer (session_01Cgtti2EfE4ZFMxiERZYXXV)",
+   "SG/Send access keys and limits": "cl-1.send.usage",
+   "health-site counting": "account cl-8 health observability keepers",
+   "repositories, DNS and keys": "cl-1.infra",
+   "licences": "cl-1.licence-to-operate via cl-1.maestro"
+  }
+ },
+ "vault_keys": [
+  {
+   "vault": "send.sgit.ai data (ug9ljyzp)",
+   "write": [
+    "cl-1.observability"
+   ],
+   "read": [
+    "cl-1.observability",
+    "Dinis (sealed keeper copy)",
+    "cl-1.maestro (sealed keeper copy)",
+    "holders of the report vault ceis0ap3 key (its read key is in that vault's owner record, for the in-app drain)"
+   ],
+   "enum": [
+    "derived from its read key (same holders)"
+   ]
+  },
+  {
+   "vault": "send.sgit.ai report (ceis0ap3)",
+   "write": [
+    "cl-1.observability",
+    "Dinis (sealed keeper copy; report key also sealed to him 24 Dec)",
+    "cl-1.maestro (sealed keeper copy)"
+   ],
+   "read": [
+    "the same"
+   ]
+  },
+  {
+   "vault": "newsroom.sgit.ai data (h8ih7chr)",
+   "write": [
+    "cl-1.observability"
+   ],
+   "read": [
+    "cl-1.observability",
+    "Dinis (sealed)",
+    "holders of the report vault 0sjlrimv key"
+   ],
+   "enum": [
+    "derived from its read key"
+   ]
+  },
+  {
+   "vault": "newsroom.sgit.ai report (0sjlrimv)",
+   "write": [
+    "cl-1.observability",
+    "Dinis (sealed keeper copy)"
+   ],
+   "read": [
+    "the same"
+   ]
+  },
+  {
+   "vault": "shared report UI (pzbh8snk)",
+   "write": [
+    "cl-1.observability"
+   ],
+   "read": [
+    "every report vault that links it (code only)"
+   ]
+  },
+  {
+   "vault": "health sites (16 vaults)",
+   "write": [
+    "account cl-8 health observability keepers (sealed copies)",
+    "Dinis",
+    "cl-1.maestro"
+   ],
+   "read": [
+    "the same; I keep my old copies only in this container until it ends"
+   ],
+   "note": "handed over; not mine"
+  }
+ ],
+ "key_exposures": [
+  {
+   "when": "2026-12-13, about 23:39Z (as now.md records)",
+   "what": "the newsroom report vault key (5hmd719t), printed by sgit vault info (its web URL) into this session's transcript",
+   "where": "this session's transcript only; not in any file, commit or message",
+   "handling": "vault 5hmd719t deleted on the host, remade as 0sjlrimv; sgit output filtered since"
+  },
+  {
+   "when": "2026-12-24T16:20Z",
+   "what": "the read key of a throwaway test vault (6u19dlwx, made-up data only), printed by sgit clone into this session's transcript",
+   "where": "this session's transcript only",
+   "handling": "vault deleted on the host the same hour; clone output filtered"
+  }
+ ],
+ "model": {
+  "role": "keeper and builder: Opus class (serves claude-opus-5-5 today, per get_session)",
+  "note": "the serving model can differ; get_session shows it"
+ }
 }

@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-26T12:22Z.
+Updated 2026-12-26T13:02Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -93,3 +93,4 @@ Updated 2026-12-26T12:22Z.
 - 26 Dec 04:21Z (scheduled): send.sgit.ai 3 rows, newsroom.sgit.ai 121 rows, 0 undecryptable, 0 rejected; write address 400, no redirect.
 - 26 Dec 08:21Z (scheduled): send.sgit.ai 7 rows, newsroom.sgit.ai 104 rows, 0 undecryptable, 0 rejected; write address 400. Daily report sent (25 Dec: people 60 views, 27 reads, 17 visitors, GB 41, share.opened 4, file.sent 3; improvement: a step for failed opens on /open/).
 - 26 Dec 12:21Z (scheduled): send.sgit.ai 82 rows, newsroom.sgit.ai 148 rows, 0 undecryptable, 0 rejected; write address 400, no redirect.
+- 26 Dec 13:02Z: licence review fixes (account C, Site__Agent__Licence-to-Operate 4dfd499): role.md Never (paid runs, new site or field, visitor id off by default with per-site basis, totals only outside the drain); setup.json lane_not, site_bases with event ids, vault key holders, key_exposures in house form, model by role, wake basis, cost 216.99 USD at 611260 tokens (past the 600k mark; Dinis works in this session, so compaction, not recycle). Template cc4ea90: disclosure and report footer match what runs. Open for Dinis: retention figure, who operates dev.send.sgraph.ai and what it logs, CI or router wake for the drain.
