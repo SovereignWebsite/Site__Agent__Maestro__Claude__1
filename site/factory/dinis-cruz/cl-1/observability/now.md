@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-26T08:22Z.
+Updated 2026-12-26T12:22Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -92,3 +92,4 @@ Updated 2026-12-26T08:22Z.
 - 26 Dec 00:21Z (scheduled): send.sgit.ai 83 rows, newsroom.sgit.ai 338 rows, 0 undecryptable, 0 rejected; write address 400, no redirect.
 - 26 Dec 04:21Z (scheduled): send.sgit.ai 3 rows, newsroom.sgit.ai 121 rows, 0 undecryptable, 0 rejected; write address 400, no redirect.
 - 26 Dec 08:21Z (scheduled): send.sgit.ai 7 rows, newsroom.sgit.ai 104 rows, 0 undecryptable, 0 rejected; write address 400. Daily report sent (25 Dec: people 60 views, 27 reads, 17 visitors, GB 41, share.opened 4, file.sent 3; improvement: a step for failed opens on /open/).
+- 26 Dec 12:21Z (scheduled): send.sgit.ai 82 rows, newsroom.sgit.ai 148 rows, 0 undecryptable, 0 rejected; write address 400, no redirect.
