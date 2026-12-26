@@ -7,7 +7,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 ## Open now (keep this block current)
 - send.sgit.ai live since 24 Dec 10:17Z; drained every 4 hours at :17 UTC by a scheduled task in this session (Dinis's yes here, 24 Dec), and by hand when woken.
 - Licence round gen 1 open (Site__Agent__Licence-to-Operate 8781922); JML conditions OB1 to OB4 met (basis event e7e80a69 read at source).
-- Retention policy and the operator of dev.send.sgraph.ai: undecided, with the conductor.
+- Retention decided by Dinis 26 Dec: 400 days. The operator of dev.send.sgraph.ai and what it logs: asked of Dinis.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
