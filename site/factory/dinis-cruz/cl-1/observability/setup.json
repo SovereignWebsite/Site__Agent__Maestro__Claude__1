@@ -122,7 +122,7 @@
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
  "public_pages": "The client sets no cookies, loads nothing from third parties, sends no address or identifier unless a site opts in (visitor id, Dinis's yes 22:08Z, off for send.sgit.ai), honours DNT, GPC and a Pause switch, and shows each note before sealing in a transparency panel.",
- "updated_at": "2026-12-26T13:01Z",
+ "updated_at": "2026-12-26T17:14Z",
  "site_bases": [
   {
    "site": "newsroom.sgit.ai",
@@ -228,6 +228,12 @@
    "what": "the newsroom report vault key (5hmd719t), printed by sgit vault info (its web URL) into this session's transcript",
    "where": "this session's transcript only; not in any file, commit or message",
    "handling": "vault 5hmd719t deleted on the host, remade as 0sjlrimv; sgit output filtered since"
+  },
+  {
+   "when": "2026-12-16",
+   "what": "a key in this session's own transcript and scratchpad, not public",
+   "where": "this session's transcript and scratchpad only",
+   "handling": "logged at account C's review (S7), 26 Dec; held keys are handled with the keepers who hold them"
   },
   {
    "when": "2026-12-24T16:20Z",
