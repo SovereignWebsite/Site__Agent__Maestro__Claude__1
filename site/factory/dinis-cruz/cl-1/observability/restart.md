@@ -6,7 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - send.sgit.ai live since 24 Dec 10:17Z; drained every 4 hours at :17 UTC by a scheduled task in this session (Dinis's yes here, 24 Dec), and by hand when woken.
-- Licence round gen 1 open; account C points: S7.3 and S5 on review branches with cl-1.security.semgrep (secrets-off-argv, limits); S7.2 waits on cl-1.maestro; OBS7, S2, A2 with Dinis. Scheduled drains run dev only.
+- Licence round gen 1 open; account C: S7.3 and S5 merged after review (d9ab9c9, 4c4654f); two follow-up branches with cl-1.security.semgrep; S7.2 waits on cl-1.maestro; OBS7, S2, A2 with Dinis. Scheduled drains run dev only.
 - Retention decided by Dinis 26 Dec: 400 days. The operator of dev.send.sgraph.ai and what it logs: asked of Dinis.
 
 ## After every compaction
