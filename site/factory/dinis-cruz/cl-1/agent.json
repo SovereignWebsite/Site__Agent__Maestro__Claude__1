@@ -744,6 +744,17 @@
       "work": "use of the SG/Send service: access keys, the daily limit of free transfers, totals; in its own environment",
       "started": "2026-12-23T15:13Z",
       "basis": "Dinis by voice in cl-1.send.conductor's session, 23 Dec 15:10:26Z (event 4105abfc, read at source): 'if you create a new session here for the SG send ... that agent can control basically'"
+    },
+    {
+      "name": "cl-1.send.crm@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
+      "parent": "cl-1.send.conductor@dinis gen 1",
+      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/send.crm/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "work": "the relations of SGit Send: records, a daily follow-up list, what we learn; made-up people only until Dinis answers and it is licensed",
+      "started": "2026-12-26T12:49Z",
+      "basis": "Dinis in cl-1.send.conductor's session, 26 Dec 12:48:07Z (event 0b57f472, read at source): 'do we have a CRM agent for this send project? If not can you start one?'"
     }
   ]
 }
