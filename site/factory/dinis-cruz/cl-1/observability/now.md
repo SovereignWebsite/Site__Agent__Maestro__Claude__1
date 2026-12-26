@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-26T17:15Z.
+Updated 2026-12-26T17:17Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -97,3 +97,4 @@ Updated 2026-12-26T17:15Z.
 - 26 Dec 15:38Z: Dinis in this session: "Keep 400 days" (retention decided: notes 400 days, daily totals kept; no yearly fresh vault). Relayed to the conductor and cl-1.licence-to-operate. Hand drain 15:36Z: send 208 rows, newsroom 115 rows, 0 bad. Newsroom now sends visitor ids and countries (its new client is live); today's views look mostly automated (86 new ids, 119 direct, 4 reads).
 - 26 Dec 16:22Z (scheduled): send.sgit.ai 126 rows (103 from an in-app drain in the report vault's inbox/), newsroom.sgit.ai 31 rows, 0 undecryptable, 0 rejected; write address 400, no redirect.
 - 26 Dec 17:15Z: account C's sealed points opened by cl-1.maestro with Dinis's yes: S7.1 logged in setup.json (a08164e); S7.3 vault keys and tokens off the command line, template branch review/secrets-off-argv 5715810, for cl-1.security.semgrep; S7.2 waiting on cl-1.maestro; S5 proposal sent to cl-1.maestro by message.
+- 26 Dec 17:17Z: S5 limits built on template review/limits d1bf08a (flood dropped and counted, bursts kept apart, row cap, drops per day and reason, alerts for conductor and cl-1.maestro, thresholds in site.json); both review branches sent to cl-1.security.semgrep; scheduled drains back on dev until read; host caps asked of the Send service via the conductor.
