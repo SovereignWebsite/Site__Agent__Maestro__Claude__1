@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-26T17:17Z.
+Updated 2026-12-26T17:19Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -98,3 +98,4 @@ Updated 2026-12-26T17:17Z.
 - 26 Dec 16:22Z (scheduled): send.sgit.ai 126 rows (103 from an in-app drain in the report vault's inbox/), newsroom.sgit.ai 31 rows, 0 undecryptable, 0 rejected; write address 400, no redirect.
 - 26 Dec 17:15Z: account C's sealed points opened by cl-1.maestro with Dinis's yes: S7.1 logged in setup.json (a08164e); S7.3 vault keys and tokens off the command line, template branch review/secrets-off-argv 5715810, for cl-1.security.semgrep; S7.2 waiting on cl-1.maestro; S5 proposal sent to cl-1.maestro by message.
 - 26 Dec 17:17Z: S5 limits built on template review/limits d1bf08a (flood dropped and counted, bursts kept apart, row cap, drops per day and reason, alerts for conductor and cl-1.maestro, thresholds in site.json); both review branches sent to cl-1.security.semgrep; scheduled drains back on dev until read; host caps asked of the Send service via the conductor.
+- 26 Dec 17:19Z: cl-1.security.semgrep PASS on review/secrets-off-argv; merged to dev (template d9ab9c9), so scheduled drains now keep keys and tokens off the command line. Its info points on review/secrets-followup ef83443 (trimmed env, clear token error, token removed after push), for its read; review/limits still waiting.
