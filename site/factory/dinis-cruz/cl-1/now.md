@@ -167,3 +167,4 @@ Updated 2026-12-12T11:05Z.
 - 26 Dec 13:09Z: signed cl-1.decisions gen 1, the ninth licence on account A.
 - 26 Dec 14:16Z: three schedules are on now (restart.md). cl-1.send.pm may change issues and wakes daily, on Dinis's words (events e72cf9d2, 7a9751da); its licence is being reissued. Account B confirmed the three CRM gaps; no real person's record in cl-1.send.crm's vault until erasure is settled.
 - 26 Dec 14:18Z: signed version 2 of cl-1.send.pm's licence (curator of issues/ on Issues__Send, one daily wake), on Dinis's words.
+- 26 Dec 16:33Z: registered cl-1.send.dev-ops gen 1 (started 16:17Z by cl-1.send.conductor on Dinis's words there, relayed); reviews asked of account C. cl-1.send.crm waits only on account C's two reviews, put first in the note to it. Dinis agreed SovereignWebsite/Issues__CRM (14:34:57Z, event f4112658); its keeper waits on his answer on account B.
