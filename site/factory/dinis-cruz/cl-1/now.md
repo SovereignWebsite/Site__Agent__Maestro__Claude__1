@@ -165,3 +165,4 @@ Updated 2026-12-12T11:05Z.
 - 26 Dec 13:00Z: signed cl-1.licence-to-operate gen 4 (seventh licence on account A), after checking its fixes myself. Account C's blocking conditions on cl-1.send.usage (S1 to S3, 23 Dec) also read only today: Dinis told not to save the control key until they are met.
 - 26 Dec 13:02Z: signed cl-1.jml gen 9, the eighth licence on account A.
 - 26 Dec 13:09Z: signed cl-1.decisions gen 1, the ninth licence on account A.
+- 26 Dec 14:16Z: three schedules are on now (restart.md). cl-1.send.pm may change issues and wakes daily, on Dinis's words (events e72cf9d2, 7a9751da); its licence is being reissued. Account B confirmed the three CRM gaps; no real person's record in cl-1.send.crm's vault until erasure is settled.
