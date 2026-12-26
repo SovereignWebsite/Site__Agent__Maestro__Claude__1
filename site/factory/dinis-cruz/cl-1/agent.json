@@ -765,7 +765,7 @@
       "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
       "work": "how Send is tested, built and put live; its own branches only",
       "started": "2026-12-26T16:17Z",
-      "basis": "Dinis in cl-1.send.conductor's session, 26 Dec about 16:16:50Z (relayed): 'create a new cl-1.send/dev-ops agent'"
+      "basis": "Dinis in cl-1.send.conductor's session, 26 Dec 16:16:50Z (event b7bd1d24, read at source by cl-1.licence-to-operate): 'create a new cl-1.send/dev-ops agent'"
     }
   ]
 }
