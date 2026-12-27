@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-26T20:25Z.
+Updated 2026-12-27T00:23Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -104,3 +104,4 @@ Updated 2026-12-26T20:25Z.
 - 26 Dec 17:38Z: all security follow-ups passed and merged (template 45f0809 limits follow-up, latest token-tidy); cl-1.security.semgrep's points on the secrets and limits work are closed.
 - 26 Dec 18:07Z: LinkedIn campaign (Dinis's post 26 Dec 17:55Z, via cl-1.send.conductor): tools/obs_campaign.py (template 2ee4898) gives people-only totals by day; added to the daily report until 1 Jan. Zero until 17:55Z: 74 views, 4 visitors, /open/ 14, nothing from LinkedIn.
 - 26 Dec 20:21Z (scheduled, dev): send.sgit.ai 88 rows, newsroom.sgit.ai 1225 rows, 0 undecryptable, 0 rejected, no alerts; write address 400. Campaign since 17:55Z: people 27 views, 7 from LinkedIn, /open/ 9.
+- 27 Dec 00:21Z (scheduled, dev): send.sgit.ai 500 rows (first ALERT conductor: 5x usual; 253 webdriver, 116 bots, 80 synthetic, 51 people; told the conductor), newsroom.sgit.ai 105 rows; 0 undecryptable, 0 rejected; write address 400.
