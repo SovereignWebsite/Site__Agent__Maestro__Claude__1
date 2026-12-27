@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-27T15:05Z.
+Updated 2026-12-27T16:26Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -110,3 +110,4 @@ Updated 2026-12-27T15:05Z.
 - 27 Dec 12:21Z (scheduled, dev): send.sgit.ai 285 rows, newsroom.sgit.ai 252 rows, 0 undecryptable, 0 rejected, no alerts; write address 400.
 - 27 Dec 14:49Z: client v1.6.1 (template a51b519, sha256 b1f0595f...a965): SGObs.forget() for send.sgit.ai's 'Remove everything' (found by cl-1.send.dev); tested in Chromium; sent to cl-1.send.dev and the conductor instead of a local change to sg-obs.js.
 - 27 Dec 15:05Z: context compacted (about 782k tokens before, as get_session reported; reloaded from this area). The conductor confirmed send.sgit.ai v0.2.32 live since about 14:58Z with secret.read and picture.unread; the scheduled daily report already compares them with views of /secret/ and secret.opened (synthetic-checks excluded).
+- 27 Dec 16:20Z (scheduled, dev): send.sgit.ai 584 rows, newsroom.sgit.ai 257 rows, 0 undecryptable, 0 rejected, no alerts; write address 400. v0.2.32 steps kept: secret.read and picture.unread pass the event name check (today: secret.read 5 people, 65 webdriver; picture.unread 2 webdriver).
