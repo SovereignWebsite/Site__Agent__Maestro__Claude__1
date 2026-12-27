@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-27T14:49Z.
+Updated 2026-12-27T15:05Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -109,3 +109,4 @@ Updated 2026-12-27T14:49Z.
 - 27 Dec 08:21Z (scheduled, dev): send.sgit.ai 52 rows, newsroom.sgit.ai 120 rows, 0 bad, no alerts. Daily report sent (26 Dec: people 110 views, 82 reads, 10 visitors, LinkedIn 7, secret.opened 2; campaign by day; improvement: a step before the last button on /secret/). Campaign pages corrected to the framed paths /count/secret.htm and /count/tools-cards.htm in the scheduled task.
 - 27 Dec 12:21Z (scheduled, dev): send.sgit.ai 285 rows, newsroom.sgit.ai 252 rows, 0 undecryptable, 0 rejected, no alerts; write address 400.
 - 27 Dec 14:49Z: client v1.6.1 (template a51b519, sha256 b1f0595f...a965): SGObs.forget() for send.sgit.ai's 'Remove everything' (found by cl-1.send.dev); tested in Chromium; sent to cl-1.send.dev and the conductor instead of a local change to sg-obs.js.
+- 27 Dec 15:05Z: context compacted (about 782k tokens before, as get_session reported; reloaded from this area). The conductor confirmed send.sgit.ai v0.2.32 live since about 14:58Z with secret.read and picture.unread; the scheduled daily report already compares them with views of /secret/ and secret.opened (synthetic-checks excluded).
