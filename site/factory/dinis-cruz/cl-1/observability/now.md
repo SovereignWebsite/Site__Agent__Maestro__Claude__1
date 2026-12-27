@@ -1,6 +1,6 @@
 # now: cl-1.observability@dinis (gen 1)
 
-Updated 2026-12-27T16:45Z.
+Updated 2026-12-27T17:05Z.
 
 ## Done
 - Keyed (eb4151e); area (ecc6834).
@@ -112,3 +112,4 @@ Updated 2026-12-27T16:45Z.
 - 27 Dec 15:05Z: context compacted (about 782k tokens before, as get_session reported; reloaded from this area). The conductor confirmed send.sgit.ai v0.2.32 live since about 14:58Z with secret.read and picture.unread; the scheduled daily report already compares them with views of /secret/ and secret.opened (synthetic-checks excluded).
 - 27 Dec 16:20Z (scheduled, dev): send.sgit.ai 584 rows, newsroom.sgit.ai 257 rows, 0 undecryptable, 0 rejected, no alerts; write address 400. v0.2.32 steps kept: secret.read and picture.unread pass the event name check (today: secret.read 5 people, 65 webdriver; picture.unread 2 webdriver).
 - 27 Dec 16:41Z (Dinis asked): send.sgit.ai drained, 18 rows, 0 bad. 27 Dec so far, people: 159 views, 118 reads, 63 of 10 s or more, 25 visitors; automated apart: 523 webdriver, 331 synthetic.
+- 27 Dec 17:05Z: the newsroom writer asked (relaying Dinis) to check the 400-day deletion. The drain applies 400 (default, no override); added prune_days, a test and people vault pruning on template branch review/retention-400 (935bc1d, sent to security review). Gaps reported: the host keeps processed sealed notes until a purge (a routine purge was blocked by auto mode, so it needs Dinis's word); vault history is a known gap for a later separate process, not started.
