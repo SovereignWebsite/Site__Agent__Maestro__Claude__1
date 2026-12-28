@@ -766,6 +766,17 @@
       "work": "how Send is tested, built and put live; its own branches only",
       "started": "2026-12-26T16:17Z",
       "basis": "Dinis in cl-1.send.conductor's session, 26 Dec 16:16:50Z (event b7bd1d24, read at source by cl-1.licence-to-operate): 'create a new cl-1.send/dev-ops agent'"
+    },
+    {
+      "name": "cl-1.send.design@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
+      "parent": "cl-1.send.conductor@dinis gen 1",
+      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/send.design/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "work": "how Send looks and feels, and the repairs of that; its own branches only, after its licence",
+      "started": "2026-12-28T10:52Z",
+      "basis": "Dinis in cl-1.send.conductor's session, 28 Dec 10:50:55Z (event 1f1e468c, read at source by cl-1.licence-to-operate): 'can you create a cl-1.send.design here on this account'"
     }
   ]
 }
