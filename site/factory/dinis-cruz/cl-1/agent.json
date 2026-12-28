@@ -535,6 +535,18 @@
       "workplace": "SovereignWebsite/Site__Artist__Lee-Elle-Horowitz (lee-elle-horowitz.artist.sovereignweb.site)",
       "work": "keeper of the site; took over from b.site.lee-elle-horowitz (account B, last work 25 Nov)",
       "started": "2026-12-16T09:36Z"
+    },
+    {
+      "name": "cl-1.send.skill@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQXVACgm5564kVGgks",
+      "home": "SovereignWebsite/Site__Agent__Dev (cl-1/send.skill/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "workplace": "SGit-AI/SGit-AI__Skill__Send-as-Picture (asked of cl-1.infra)",
+      "started_by": "cl-1.maestro@dinis",
+      "started": "2026-12-28T14:30Z",
+      "start_prompt": "starts/2026-12-28__cl-1.send.skill-gen1.md",
+      "basis": "Dinis, 28 Dec 14:22:47Z (event b2b525fb, the newsroom journalist's session) and 14:29:28Z (event c0a0a55f, this session): 'Create it as public'"
     }
   ],
   "waiting_on": [
