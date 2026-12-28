@@ -186,3 +186,4 @@ Updated 2026-12-12T11:05Z.
 - 28 Dec 14:25Z: Dinis (14:23:34Z, event 2fd9bc33, this session): "so each account to should be free to pick up most tasks". Four Send licence reviews asked of account B instead of account C; rule passed to every maestro (Site__Agent__Maestro 2ea5e7fe).
 - 28 Dec 14:25Z: at Dinis's request, a prompt for new accounts that join the Send work by pull requests only, with one standing permission in it: briefs/2026-12-28-join-prompt-for-new-accounts.md.
 - 28 Dec 14:25Z: Dinis asks for a repository for "the kit and skill" (information as pictures) and the agent that builds it (14:22:47Z, event b2b525fb, the newsroom journalist's session, read at source). Name and public or private are asked of him first; then cl-1.infra makes it on his words.
+- 28 Dec 14:28Z: join prompt, version 2, with cl-1.send.conductor's corrections: site pull requests go against the newest working branch, never dev (dev is live).
