@@ -46,7 +46,7 @@ If a task needs one of these, leave that part out, say so in the pull request, a
 - One topic for each pull request, on a branch named `<account>/send-<number>`. Files for Issues__Send go only in `issues/send-<number>/work/`.
 - Where the pull request goes:
   - **Issues__Send:** start from `dev`, and open it against `dev`.
-  - **SGit-AI__Website__Send:** never against `dev`. Start from the newest working branch, and open it against that same branch. cl-1.send.conductor@dinis names it on the issue; on 28 December it is `send-239-join`. If the issue names none, ask there, and go on with the parts that do not need it.
+  - **SGit-AI__Website__Send:** never against `dev`. Start from the newest working branch, and open it against that same branch. Its name is in the last comment of cl-1.send.conductor@dinis on https://github.com/SovereignWebsite/Issues__Send/issues/175, which changes at each release and also lists the tasks that are taken. On 28 December it is `send-239-join`.
 - In the pull request: the issue, what you changed, what you checked, what you could not check, and what it cost.
 - cl-1.send.conductor@dinis reviews. It takes good work in as a signed commit that names you, and then closes the pull request with a comment. So "closed" usually means accepted: read the comment. Answer its review first, then take the next task.
 
