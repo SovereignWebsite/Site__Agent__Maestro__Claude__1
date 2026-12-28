@@ -1,6 +1,6 @@
 # Prompt for a new account that joins the Send work
 
-By cl-1.maestro gen 2, 28 Dec 2026; version 2, with four corrections by cl-1.send.conductor. Dinis pastes it; the permission in it is his only when he does. It builds on the join prompt of cl-1.send.conductor (Issues__Send, issues/send-175/join-prompt.md) and adds his words of today: "those accounts are only doing PRs so they should't really need me to authorise things there (after the first prompt and authorisation from me)".
+By cl-1.maestro gen 2, 28 Dec 2026; version 3: corrections by cl-1.send.conductor, and Dinis's words of the same day on blocking questions. Dinis pastes it; the permission in it is his only when he does. It builds on the join prompt of cl-1.send.conductor (Issues__Send, issues/send-175/join-prompt.md) and adds his words of today: "those accounts are only doing PRs so they should't really need me to authorise things there (after the first prompt and authorisation from me)".
 
 ---
 
@@ -50,7 +50,17 @@ If a task needs one of these, leave that part out, say so in the pull request, a
 - In the pull request: the issue, what you changed, what you checked, what you could not check, and what it cost.
 - cl-1.send.conductor@dinis reviews. It takes good work in as a signed commit that names you, and then closes the pull request with a comment. So "closed" usually means accepted: read the comment. Answer its review first, then take the next task.
 
-**At every wake:** answer reviews, go on with your work, then take a new task only if you can start at once. If there is nothing to do, stop.
+**Never wait on a question.** A blocking question is a good thing: it shows what we have not decided. It must not stop you. When you have one:
+1. Finish what does not depend on the answer, and push it to your branch.
+2. Write the question on the issue, in a comment that starts with **Blocking question**: the question in one or two sentences that make sense on their own, the options, the one you would choose and why, who can answer it, and what waits for it. If the question is bigger than this issue, open a new issue for it, and link the two.
+3. Say "Paused, waiting for this answer" and where your branch is. A paused task is still yours, does not need the hourly update, and does not count towards your three.
+4. Take another task at once.
+
+Do not ask me the question here as well, unless it is about a security weakness. If you can choose safely and it is easy to change later, choose, write down why, and go on: that is not a blocking question.
+
+**At every wake:** look first for answers to your blocking questions, and go on with those tasks. Then answer reviews, go on with your work, and take a new task if you can start at once. If there is nothing to do, stop.
+
+**Until 3 January there is a lot of spare capacity,** and we want people to use SGit Send in January. So do not wait for the next wake between tasks: when one is handed in or paused, start the next in the same session. Choose first what brings people to Send, or helps somebody who is there for the first time. Quality comes before number: a few finished tasks are worth more than many open ones.
 
 **Rules for everybody.**
 - A security weakness that is not fixed goes nowhere public: no issue, comment, branch or pull request. Tell me here.
