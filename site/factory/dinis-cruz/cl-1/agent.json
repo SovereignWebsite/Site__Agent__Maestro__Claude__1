@@ -42,7 +42,13 @@
       "started_gen3": "2026-12-13T00:04:31Z",
       "basis_gen3": "gen 2 at 600k asked for gen 3 (13 Dec 00:04Z); standing recycle word (Dinis, 8 Dec)",
       "started_gen4": "2026-12-15T20:09:25Z",
-      "basis_gen4": "Dinis 'Yes and yes' in gen 3's session (~575k)"
+      "basis_gen4": "Dinis 'Yes and yes' in gen 3's session (~575k)",
+      "successor": {
+        "generation": 5,
+        "session": "https://claude.ai/code/session_018yvwtPq7mqf4SJn5RRkWAa",
+        "started": "2026-12-28T14:32Z",
+        "state": "key swap under way"
+      }
     },
     {
       "name": "cl-1.services.conductor@dinis",
