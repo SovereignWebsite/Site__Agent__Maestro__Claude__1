@@ -132,3 +132,4 @@ Updated 2026-12-27T16:47Z.
 - 28 Dec 14:44Z: client v1.6.2 (Issues__Send #648) merged to template dev (2b39c44) after security review (nit folded in: own classes only); sha256 e474f966...be89; sent to the conductor and cl-1.send.dev to adopt.
 - 28 Dec 14:45Z (Dinis asked): send.sgit.ai drained, 165 rows kept, 68 dropped as flood (one page load past 30 notes), 0 bad. 28 Dec so far, people: 46 views, 37 reads, 8 visitors; automated apart: 409 synthetic, 187 webdriver.
 - 28 Dec 16:20Z (scheduled, dev 2b39c44): send.sgit.ai 223 rows (114 notes dropped as flood today, told the conductor; first next.pressed from people), newsroom.sgit.ai 495 rows; 0 undecryptable, 0 rejected, no alerts; write address 400.
+- 28 Dec 16:27Z: flood drops now counted by class (template d04f674, security review passed, merged to dev); asked by the send conductor.
