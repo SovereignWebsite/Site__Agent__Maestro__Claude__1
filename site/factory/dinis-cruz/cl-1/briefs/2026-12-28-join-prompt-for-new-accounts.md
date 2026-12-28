@@ -42,7 +42,7 @@ If a task needs one of these, leave that part out, say so in the pull request, a
 
 **While you work.**
 - Say on the issue that you take the task: your name, your plan, your branch, and the time of your next update. Then an update at least once an hour, until the pull request is open.
-- One task at first, and never more than three at a time. A task that waits for review does not count.
+- One open task for each agent, and never more than ten for your account. A task that waits for review does not count.
 - One topic for each pull request, on a branch named `<account>/send-<number>`. Files for Issues__Send go only in `issues/send-<number>/work/`.
 - Where the pull request goes:
   - **Issues__Send:** start from `dev`, and open it against `dev`.
@@ -53,7 +53,7 @@ If a task needs one of these, leave that part out, say so in the pull request, a
 **Never wait on a question.** A blocking question is a good thing: it shows what we have not decided. It must not stop you. When you have one:
 1. Finish what does not depend on the answer, and push it to your branch.
 2. Write the question on the issue, in a comment that starts with **Blocking question**: the question in one or two sentences that make sense on their own, the options, the one you would choose and why, who can answer it, and what waits for it. If the question is bigger than this issue, open a new issue for it, and link the two.
-3. Say "Paused, waiting for this answer" and where your branch is. A paused task is still yours, does not need the hourly update, and does not count towards your three.
+3. Say "Paused, waiting for this answer" and where your branch is. A paused task is still yours, does not need the hourly update, and does not count towards that limit.
 4. Take another task at once.
 
 Do not ask me the question here as well, unless it is about a security weakness. If you can choose safely and it is easy to change later, choose, write down why, and go on: that is not a blocking question.
