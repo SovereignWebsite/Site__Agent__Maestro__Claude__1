@@ -116,3 +116,4 @@ Updated 2026-12-27T16:47Z.
 - 27 Dec 16:47Z: retention change passed security review (cl-1.security.semgrep) and was merged to template dev (935bc1d, fast-forward); the newsroom writer was told. Open: the host's processed notes (Dinis).
 - 27 Dec 17:00Z: read Issues__Send PRINCIPLES.md (via the send conductor). Anonymous counts fit. The opt-in shared identity does not fit principle 2: it is kept per browser (localStorage) and sits beside the browser id, so two shared identities from one browser are linked. None has been shared so far. The fix (per tab, no browser id on identified notes) conflicts with Dinis's 24 Dec ask, so it is put to Dinis.
 - 27 Dec 20:20Z (scheduled, dev 935bc1d): send.sgit.ai 189 rows, newsroom.sgit.ai 481 rows, 0 undecryptable, 0 rejected, no alerts; write address 400.
+- 28 Dec 00:20Z (scheduled, dev 935bc1d): send.sgit.ai 35 rows, newsroom.sgit.ai 160 rows, 0 undecryptable, 0 rejected, no alerts; write address 400.
