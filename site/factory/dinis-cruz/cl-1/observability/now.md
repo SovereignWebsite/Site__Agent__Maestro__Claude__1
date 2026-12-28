@@ -118,3 +118,4 @@ Updated 2026-12-27T16:47Z.
 - 27 Dec 20:20Z (scheduled, dev 935bc1d): send.sgit.ai 189 rows, newsroom.sgit.ai 481 rows, 0 undecryptable, 0 rejected, no alerts; write address 400.
 - 28 Dec 00:20Z (scheduled, dev 935bc1d): send.sgit.ai 35 rows, newsroom.sgit.ai 160 rows, 0 undecryptable, 0 rejected, no alerts; write address 400.
 - 28 Dec 03:16Z: send.sgit.ai v0.2.34 live since about 03:13Z with client v1.6.1 (forget() on 'Remove everything'), per the conductor; watching the next drains.
+- 28 Dec 04:20Z (scheduled, dev 935bc1d): send.sgit.ai 468 rows (28 Dec so far all automated: 175 synthetic, 52 webdriver; no people yet since v0.2.34), newsroom.sgit.ai 673 rows; 0 undecryptable, 0 rejected, no alerts; write address 400.
