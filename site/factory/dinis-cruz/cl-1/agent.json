@@ -777,6 +777,17 @@
       "work": "how Send looks and feels, and the repairs of that; its own branches only, after its licence",
       "started": "2026-12-28T10:52Z",
       "basis": "Dinis in cl-1.send.conductor's session, 28 Dec 10:50:55Z (event 1f1e468c, read at source by cl-1.licence-to-operate): 'can you create a cl-1.send.design here on this account'"
+    },
+    {
+      "name": "cl-1.send.drive@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQYLkeAvLsuRAuGgNv",
+      "parent": "cl-1.send.conductor@dinis gen 1",
+      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/send.drive/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "work": "what Send does with Google Drive in the browser; its own branches only, after its licence",
+      "started": "2026-12-28T11:49Z",
+      "basis": "Dinis in cl-1.send.conductor's session, 28 Dec 11:49:19Z (event e08ecdb3, read at source by cl-1.licence-to-operate): 'Start cl-1.send.drive'"
     }
   ]
 }
