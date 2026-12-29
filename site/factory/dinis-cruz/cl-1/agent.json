@@ -71,7 +71,8 @@
       "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
       "home": "SovereignWebsite/Site__Agent__Decisions",
       "area": "site/factory/dinis-cruz/cl-1/",
-      "started": "2026-12-08T18:23Z"
+      "started": "2026-12-08T18:23Z",
+      "note": "handing over to gen 2 since 2026-12-29T23:57Z"
     },
     {
       "name": "cl-1.ios.crm@dinis",
@@ -572,6 +573,15 @@
       "started": "2026-12-29T23:50Z",
       "start_prompt": "starts/2026-12-29__cl-1.skills.conductor-gen1.md",
       "basis": "Dinis, 29 Dec 23:48:04Z (event 304bef7b, this session): 'Yes start those conductor agents'"
+    },
+    {
+      "name": "cl-1.decisions@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
+      "home": "SovereignWebsite/Site__Agent__Decisions (cl-1/)",
+      "started_by": "cl-1.maestro@dinis",
+      "started": "2026-12-29T23:56Z",
+      "basis": "Dinis, 29 Dec 23:56:34Z (event 1c7905fb, this session): 'Yes to all 3'"
     }
   ],
   "waiting_on": [
