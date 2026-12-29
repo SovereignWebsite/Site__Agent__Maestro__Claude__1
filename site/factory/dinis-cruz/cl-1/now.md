@@ -214,3 +214,4 @@ Updated 2026-12-12T11:05Z.
 - 29 Dec 15:15Z: cl-1.infra gen 5 created the six Site__Tool__* repositories on Dinis's direct word (e2b2552d; IaC f30148d, fe5e200), before my amendment; recorded in its licence as an exception. Repositories appearing at 15:15Z; certificates to watch.
 - 29 Dec 15:22Z: account C had reviewed cl-1.send.tools at 13:37Z, three minutes after my request; I saw it at 15:22Z (my miss). Draft asked of cl-1.licence-to-operate. Rule for me: at every turn, not only at the checks, look at account-c/outbox.
 - 29 Dec 15:23Z: signed cl-1.send.tools gen 1, the fifteenth licence on account A, with a narrow exception for three build files in its six repositories.
+- 29 Dec 16:09Z: the build rule for fixed releases is live in all six Site__Tool__* repositories (Kit 7805196 and five more), read by cl-1.security.semgrep, reported by cl-1.send.tools.
