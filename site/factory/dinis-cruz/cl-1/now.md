@@ -233,3 +233,4 @@ Updated 2026-12-12T11:05Z.
 - 29 Dec 23:33Z: cl-1.rm.conductor prepared the seed of Issues__RiskMandate (Site__Agent__Conductor 59ec405); it may add Send's two workflows once licensed and read by semgrep. Skills site (Dinis, 23:26:31Z, event be099e50, journalist's session, read at source): cl-1.infra asks him for the address; I propose cl-1.send.tools as keeper.
 - 29 Dec 23:42Z: cl-1.infra's licence amended for one certificate nudge of uk-driving-test.tool.sovereignweb.site (Dinis, 23:42:08Z, event 49459096).
 - 29 Dec 23:44Z: skills site, Site__Skills at skills.sovereignweb.site (Dinis, 23:42:50Z, event 68231f98, read at source). Amended: cl-1.infra (one push, on semgrep's yes) and cl-1.send.tools (keeper).
+- 29 Dec 23:46Z: Dinis (23:45:04Z, event 82f2b35d): should skills have a team too, cl-1.skills.conductor, with an issues repository and other accounts; each team is really an Agile Cell. Draft start prompt written; asked him for the yes.
