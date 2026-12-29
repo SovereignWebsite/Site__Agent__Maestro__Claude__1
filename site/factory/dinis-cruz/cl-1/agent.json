@@ -548,6 +548,18 @@
       "started": "2026-12-28T14:30Z",
       "start_prompt": "starts/2026-12-28__cl-1.send.skill-gen1.md",
       "basis": "Dinis, 28 Dec 14:22:47Z (event b2b525fb, the newsroom journalist's session) and 14:29:28Z (event c0a0a55f, this session): 'Create it as public'"
+    },
+    {
+      "name": "cl-1.rm.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/rm/)",
+      "cell": "RiskMandate (new, multi-account)",
+      "workplace": "SovereignWebsite/Issues__RiskMandate (asked of cl-1.infra)",
+      "started_by": "cl-1.maestro@dinis",
+      "started": "2026-12-29T22:48Z",
+      "start_prompt": "starts/2026-12-29__cl-1.rm.conductor-gen1.md",
+      "basis": "Dinis, 29 Dec 22:45:11Z (event 639855c6, this session): 'You can start with cl-1.rm.conductor'"
     }
   ],
   "waiting_on": [
