@@ -134,3 +134,4 @@ Updated 2026-12-27T16:47Z.
 - 28 Dec 16:20Z (scheduled, dev 2b39c44): send.sgit.ai 223 rows (114 notes dropped as flood today, told the conductor; first next.pressed from people), newsroom.sgit.ai 495 rows; 0 undecryptable, 0 rejected, no alerts; write address 400.
 - 28 Dec 16:27Z: flood drops now counted by class (template d04f674, security review passed, merged to dev); asked by the send conductor.
 - 28 Dec 20:20Z (scheduled, dev d04f674): send.sgit.ai 497 rows (first flood by class: 52 undeclared, 10 googlebot dropped this run; likely crawlers with a fixed random, told the conductor), newsroom.sgit.ai 623 rows; 0 undecryptable, 0 rejected, no alerts; write address 400.
+- 29 Dec 00:20Z (scheduled, dev d04f674): send.sgit.ai 1235 rows (mostly automated: 28 Dec final 990 webdriver, 581 synthetic; people 127 views, 48 visitors, 47 of them new), newsroom.sgit.ai 488 rows; 0 undecryptable, 0 rejected, no alerts; write address 400.
