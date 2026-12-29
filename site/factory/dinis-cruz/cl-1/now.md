@@ -236,3 +236,4 @@ Updated 2026-12-12T11:05Z.
 - 29 Dec 23:46Z: Dinis (23:45:04Z, event 82f2b35d): should skills have a team too, cl-1.skills.conductor, with an issues repository and other accounts; each team is really an Agile Cell. Draft start prompt written; asked him for the yes.
 - 29 Dec 23:46Z: Dinis approved the RiskMandate plan (23:46:21Z, event 9ee30864, this session; plan at d2a4ffe1). Licence reviews asked of account B too, since account C is silent since 15:15Z. Skills team and the cell repositories: still his answer.
 - 29 Dec 23:48Z: Site__Skills created (IaC 07a074c, 23:46Z), certificate pending. One nudge sent for uk-driving-test at 23:45Z, state to be reported at 00:45Z. Two failed scheduled Org applies passed to account B.
+- 29 Dec 23:49Z: Dinis (23:48:04Z, event 304bef7b): start the conductors (cl-1.skills.conductor; cl-1.rm.conductor runs since 22:48Z), and brief the other accounts to replicate the set-up and work on RiskMandate and Skills issues.
