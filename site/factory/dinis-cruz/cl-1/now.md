@@ -215,3 +215,4 @@ Updated 2026-12-12T11:05Z.
 - 29 Dec 15:22Z: account C had reviewed cl-1.send.tools at 13:37Z, three minutes after my request; I saw it at 15:22Z (my miss). Draft asked of cl-1.licence-to-operate. Rule for me: at every turn, not only at the checks, look at account-c/outbox.
 - 29 Dec 15:23Z: signed cl-1.send.tools gen 1, the fifteenth licence on account A, with a narrow exception for three build files in its six repositories.
 - 29 Dec 16:09Z: the build rule for fixed releases is live in all six Site__Tool__* repositories (Kit 7805196 and five more), read by cl-1.security.semgrep, reported by cl-1.send.tools.
+- 29 Dec 16:15Z: compacted (just before 16:15Z) and reloaded. Answered the newsroom journalist, who asked on Dinis's behalf for pointers on signing documents: account B's signing work (Site__Agent__AWS cl-2/sign/plan.md), Send's proposal, where public keys are, and what must not be published.
