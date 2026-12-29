@@ -801,6 +801,17 @@
       "work": "what Send does with Google Drive in the browser; its own branches only, after its licence",
       "started": "2026-12-28T11:49Z",
       "basis": "Dinis in cl-1.send.conductor's session, 28 Dec 11:49:19Z (event e08ecdb3, read at source by cl-1.licence-to-operate): 'Start cl-1.send.drive'"
+    },
+    {
+      "name": "cl-1.send.tools@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ",
+      "parent": "cl-1.send.conductor@dinis gen 1",
+      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/send.tools/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "work": "the tools pages of SGit Send; its own branches only, after its licence",
+      "started": "2026-12-29T13:29Z",
+      "basis": "Dinis in cl-1.send.design's session, 29 Dec 13:17:51Z (event 3d4dfbf5, read at source by cl-1.licence-to-operate): 'I think we should have a tools agent, ask the conductor to create one'"
     }
   ]
 }
