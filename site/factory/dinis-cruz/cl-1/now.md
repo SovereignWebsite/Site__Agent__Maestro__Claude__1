@@ -234,3 +234,4 @@ Updated 2026-12-12T11:05Z.
 - 29 Dec 23:42Z: cl-1.infra's licence amended for one certificate nudge of uk-driving-test.tool.sovereignweb.site (Dinis, 23:42:08Z, event 49459096).
 - 29 Dec 23:44Z: skills site, Site__Skills at skills.sovereignweb.site (Dinis, 23:42:50Z, event 68231f98, read at source). Amended: cl-1.infra (one push, on semgrep's yes) and cl-1.send.tools (keeper).
 - 29 Dec 23:46Z: Dinis (23:45:04Z, event 82f2b35d): should skills have a team too, cl-1.skills.conductor, with an issues repository and other accounts; each team is really an Agile Cell. Draft start prompt written; asked him for the yes.
+- 29 Dec 23:46Z: Dinis approved the RiskMandate plan (23:46:21Z, event 9ee30864, this session; plan at d2a4ffe1). Licence reviews asked of account B too, since account C is silent since 15:15Z. Skills team and the cell repositories: still his answer.
