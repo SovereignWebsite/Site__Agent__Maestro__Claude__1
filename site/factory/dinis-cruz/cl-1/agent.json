@@ -554,12 +554,24 @@
       "generation": 1,
       "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
       "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/rm/)",
-      "cell": "RiskMandate (new, multi-account)",
-      "workplace": "SovereignWebsite/Issues__RiskMandate (asked of cl-1.infra)",
+      "cell": "AgileCell__Product__RiskMandate (asked of cl-1.infra)",
+      "workplace": "SovereignWebsite/Issues__RiskMandate",
       "started_by": "cl-1.maestro@dinis",
       "started": "2026-12-29T22:48Z",
       "start_prompt": "starts/2026-12-29__cl-1.rm.conductor-gen1.md",
       "basis": "Dinis, 29 Dec 22:45:11Z (event 639855c6, this session): 'You can start with cl-1.rm.conductor'"
+    },
+    {
+      "name": "cl-1.skills.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8",
+      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/skills/)",
+      "cell": "AgileCell__Service__Skills (asked of cl-1.infra)",
+      "workplace": "SovereignWebsite/Issues__Skills (asked of cl-1.infra) and Site__Skills",
+      "started_by": "cl-1.maestro@dinis",
+      "started": "2026-12-29T23:50Z",
+      "start_prompt": "starts/2026-12-29__cl-1.skills.conductor-gen1.md",
+      "basis": "Dinis, 29 Dec 23:48:04Z (event 304bef7b, this session): 'Yes start those conductor agents'"
     }
   ],
   "waiting_on": [
