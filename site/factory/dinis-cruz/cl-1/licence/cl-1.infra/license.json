@@ -80,6 +80,14 @@
    "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:50Z, event 68231f98-10fe-80d8-baea-b23008768708: 'Yes create a skills site in sovereign web.site' (read at source), in answer to the question that named the repository, the address and the keeper. The patch was read by cl-1.maestro and its SHA-256 checked.",
    "condition": "Valid only once cl-1.security.semgrep has said yes to this exact text. If dev has moved, the same two changes go on top and nothing else.",
    "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
+  },
+  {
+   "at": "2026-12-29T23:53Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one push only: Site__Agent__Infra 0b73112 drafts/skills-team-and-cells.patch (SHA-256 364e5dff77d836213c8fd7c8d2723bcadb96daa70d58b90f5dce8e52846d2d59), one entry in org/repos.json and two request files, which make Issues__Skills, AgileCell__Product__RiskMandate and AgileCell__Service__Skills; then reading the runs.",
+   "basis": "Dinis: cl-1.infra's session, 2026-12-29T23:48:50Z, event 438559d0-322c-82ba-b0c5-e98255288673, 'Yes create those repos for skiils and missing agile cells'; cl-1.maestro's session, 2026-12-29T23:48:04Z, event 304bef7b-b4c9-815b-a22a-77bb50e3bce2, 'Yes start those conductor agents ...' (both read at source). The patch was read by cl-1.maestro and its SHA-256 checked.",
+   "condition": "If dev has moved, the same changes go on top and nothing else. If Dinis asks for another topic than Service before the push, a new text and a new reading.",
+   "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
   }
  ]
 }
