@@ -228,3 +228,4 @@ Updated 2026-12-12T11:05Z.
 - 29 Dec 22:50Z: cl-1.infra's licence amended for Issues__RiskMandate, valid only once Dinis confirms the name and public (asked in this session and in cl-1.infra's).
 - 29 Dec 22:55Z: cl-1.rm.conductor: key da36617, area and plan of one page pushed (Site__Agent__Conductor cl-1/rm/plan.md), shown to Dinis in its session. What of F-0044 can be reused: asked of account B by outbox. Waiting: Dinis on the plan, and on Issues__RiskMandate (name, public).
 - 29 Dec 22:56Z: my start prompt for cl-1.rm.conductor missed four template lines and three setup fields (cl-1.jml, bc749ef); corrected. Licence round open; ABP and security-accountant asked of account C.
+- 29 Dec 22:57Z: https://tool.sovereignweb.site is up (checked). cl-1.rm.conductor passes jml (753e6d1). Its plan went to Dinis directly, as my prompt said; from now on its pending questions go through cl-1.decisions first.
