@@ -266,3 +266,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec: account C is awake again since 13:00Z (its weekly limit had been reached). Its reviewers accept the wider scope of cl-1.send.tools, on conditions; cl-1.send.usage stays blocked until Dinis names it and the key can do less. cl-1.send.llm passes the cost review.
 - 30 Dec 14:42Z: signed account C's conditions (TK1 to TK6, A4, A5) into the licence of cl-1.send.tools; the exception for .github/ci/ ends.
 - 30 Dec 14:43Z: signed the licence line for one public evidence vault and one private lane (cl-1.rm.conductor).
+- 30 Dec 14:45Z: started cl-1.rm.evidence gen 1 (14:45Z) on Dinis's words of 14:37:14Z (event 1873ebb9). It will hold the vault and the lane; their creating moves from the conductor's licence to its own. Dinis's page with the pictures is up: conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/
