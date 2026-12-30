@@ -281,3 +281,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 16:46Z: cl-1.observability made the counting vaults of riskmandate.ai on Dinis's word in its session (about 16:42Z), switched off until the release that he says yes to; its keeper credentials are held here, sealed and not opened. The skills gate waits for a new patch: the question of 15:31Z to Dinis is taken back.
 - 30 Dec 17:09Z: the skills gate is final, patch 80f95e86, semgrep's yes at 17:07Z; asked Dinis again, in place of the question of 15:31Z. Five yeses and two namings are open with him.
 - 30 Dec 17:12Z: the earlier keeper of abp.sgit.ai is a session on this account, idle since 4 October, with one question to Dinis still open. Told him. Not woken, not archived.
+- 30 Dec 17:55Z: Dinis: "Push the skills check" (17:54:35Z, event 5bca0551, cl-1.infra's session): amended its licence for that one push. He confirmed cl-1.send.llm for Ask Send (17:54:09Z, event fd6f6bb5, its session).

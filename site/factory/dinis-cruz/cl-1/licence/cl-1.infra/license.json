@@ -88,6 +88,14 @@
    "basis": "Dinis: cl-1.infra's session, 2026-12-29T23:48:50Z, event 438559d0-322c-82ba-b0c5-e98255288673, 'Yes create those repos for skiils and missing agile cells'; cl-1.maestro's session, 2026-12-29T23:48:04Z, event 304bef7b-b4c9-815b-a22a-77bb50e3bce2, 'Yes start those conductor agents ...' (both read at source). The patch was read by cl-1.maestro and its SHA-256 checked.",
    "condition": "If dev has moved, the same changes go on top and nothing else. If Dinis asks for another topic than Service before the push, a new text and a new reading.",
    "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
+  },
+  {
+   "at": "2026-12-30T17:55Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/Site__Skills: attach with push, and ONE push to dev: Site__Agent__Infra drafts/skills-gate.patch at SHA-256 80f95e86335dda5f5810eb480d387dc333b9c313bdbce682b0950b0b7560b077, on d172249; then reading the runs.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-30T17:54:35Z, event 5bca0551-d9bf-418d-bd1f-3f18d651c396: 'Push the skills check' (read at source), in answer to 'May I get push access to Site__Skills and push the approved skills check there?'. The patch was read by cl-1.maestro, its SHA-256 checked, and it applies on d172249.",
+   "condition": "cl-1.security.semgrep's yes to this exact text is of 30 Dec 17:07Z. If dev has moved, stop and tell cl-1.maestro.",
+   "limits": "No other push there and no other file. If a run goes red, nothing is changed without coming back; a repair is a new patch, with its own reading. The review rule for .github/ and tools/ there, the seed change and abp.sgit.ai are not in this yes."
   }
  ]
 }
