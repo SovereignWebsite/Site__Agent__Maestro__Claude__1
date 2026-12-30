@@ -256,3 +256,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 12:13Z: the note on the Gmail page of riskmandate.ai is live (0f8de7e), at Dinis's word in cl-1.rm.conductor's session; page looked at. Counting there: "like we do on send.sgit.ai" (12:10:36Z, event ad182815). Three home page designs shown to him. The accountant passes cl-1.rm.site and cl-1.rm.picture; cl-1.send.llm has one condition.
 - 30 Dec 12:14Z: signed the licence of cl-1.send.llm gen 1 (nothing live; C2 checked by me at 9e19b32).
 - 30 Dec 12:14Z: signed the licences of cl-1.rm.site and cl-1.rm.picture gen 1 (nothing live, work by pull request).
+- 30 Dec 12:18Z: compacted (12:17Z; 776k tokens before) and reloaded. Home page design D shown to Dinis. Contact form of riskmandate.ai: no record here of who empties it; asked Dinis who holds the key; the conductor sends no new page to that form until then. Account B confirms its hold does not stand in the way of cl-1.infra's seed change, and cl-1.infra goes first.

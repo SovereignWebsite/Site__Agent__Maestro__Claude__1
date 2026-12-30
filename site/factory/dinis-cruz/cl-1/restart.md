@@ -1,7 +1,9 @@
-# Restart: cl-1.maestro gen 2, state at 2026-12-14T11:50Z (read this block first after any compaction)
+# Restart: cl-1.maestro gen 2, state at 2026-12-30T12:20Z (read this block first after any compaction)
 
 Dinis, 14 Dec: compact this session rather than recycle it, because every child session's parent link (and "@parent" messages) points here; a gen 3 would lose that tree. So: no gen 3 unless Dinis asks; compact at need and reload from this file, now.md (bottom lines are newest), setup.json, role.md and agent.json.
 
+- CURRENT DIRECTION (Dinis, 28 to 30 Dec): every account works on SGit Send, RiskMandate and Skills until 3 January, to find users in January. Other accounts work by pull request only; only account A pushes to dev. Cells: cl-1.rm.conductor (rm.site, rm.picture) and cl-1.skills.conductor. At every turn pull Site__Agent__Maestro and read the outboxes of account-b, account-c, account-d and cl-8, and look at the pull requests of Issues__RiskMandate and Issues__Skills.
+- NEW AGENTS (Dinis, 30 Dec 11:33:27Z, event 7e8697b4, this session): an agent that cannot put anything live is signed on the joiner's and the accountant's reviews, and the behaviour policy and security reviews follow. An agent that can put something live gets every review first.
 - Children and their sessions: agent.json (registry). Open questions for Dinis: cl-1.pa@dinis keeps them (cl-1/pa/open-questions.md); send new items to cl-1.pa, do not repeat lists to Dinis.
 - Observability lanes: drained 15 Dec 19:10Z; wake cl-1.observability to drain by about 18 Dec (newsroom ~85 notes/h vs 8,000 capacity; a crawler fills them in ~10 h; overflow notes are lost). Permanent fix: sg-obs workflow + OBS_CREDS, with Dinis.
 - SEND APPROVALS (Dinis, 22 Dec 18:48:01Z, event de6ded86, this session): I may give approvals on Send's code for him, "especially on the dev". A repository attach with push, or a start before the licence, still needs his yes in the agent's own session (send.website and send.dev, 22 Dec). Still his: going live, merges to main and releases, spending, contacting people, new agents, and anything new.
