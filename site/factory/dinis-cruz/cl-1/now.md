@@ -265,3 +265,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 14:40Z: Dinis to cl-1.rm.conductor (14:37:14Z, event 1873ebb9, read at source): a public evidence vault for the runs of synthetic users, a private append lane for his own feedback, a page with the pictures to drop into agents, and a new agent for it. Drafts asked for: a licence line for one vault and one lane, and the licence of cl-1.rm.evidence. Nothing is created on a server before I sign.
 - 30 Dec: account C is awake again since 13:00Z (its weekly limit had been reached). Its reviewers accept the wider scope of cl-1.send.tools, on conditions; cl-1.send.usage stays blocked until Dinis names it and the key can do less. cl-1.send.llm passes the cost review.
 - 30 Dec 14:42Z: signed account C's conditions (TK1 to TK6, A4, A5) into the licence of cl-1.send.tools; the exception for .github/ci/ ends.
+- 30 Dec 14:43Z: signed the licence line for one public evidence vault and one private lane (cl-1.rm.conductor).
