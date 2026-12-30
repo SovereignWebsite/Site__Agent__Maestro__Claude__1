@@ -284,3 +284,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 17:55Z: Dinis: "Push the skills check" (17:54:35Z, event 5bca0551, cl-1.infra's session): amended its licence for that one push. He confirmed cl-1.send.llm for Ask Send (17:54:09Z, event fd6f6bb5, its session).
 - 30 Dec 17:56Z: signed cl-1.send.llm as keeper of ask.send.sgit.ai (first commit cf19964e). Dinis makes the empty repository by hand (17:55:23Z, event efeb0bc8, cl-1.infra's session); the first push needs his yes.
 - 30 Dec 17:57Z: cl-1.infra pushed the skills gate (Site__Skills ccb8a44); its first run is going. Dinis made SGit-AI__Website__Send__Ask, with a first commit; cl-1.send.llm's goes on top, the same tree.
+- 30 Dec 18:00Z: Ask Send's first version is pushed (3f4ffc5, tree cf19964e), on Dinis's yes in cl-1.send.llm's session; green. The address waits for the domain and DNS, by his hand. The skills gate is live, first run green (Site__Skills ccb8a44).
