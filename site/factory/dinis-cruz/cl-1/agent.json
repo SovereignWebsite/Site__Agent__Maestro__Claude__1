@@ -582,6 +582,30 @@
       "started_by": "cl-1.maestro@dinis",
       "started": "2026-12-29T23:56Z",
       "basis": "Dinis, 29 Dec 23:56:34Z (event 1c7905fb, this session): 'Yes to all 3'"
+    },
+    {
+      "name": "cl-1.rm.site@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtMVhuzTAsgTXYzHhwD",
+      "home": "SovereignWebsite/Site__Agent__Dev (cl-1/rm.site/)",
+      "cell": "AgileCell__Product__RiskMandate, led by cl-1.rm.conductor",
+      "workplace": "SovereignWebsite/Issues__RiskMandate, by pull request (the pages of the new riskmandate.ai)",
+      "started_by": "cl-1.maestro@dinis",
+      "started": "2026-12-30T12:01Z",
+      "start_prompt": "Site__Agent__Conductor cl-1/rm/starts/2026-12-30__cl-1.rm.site-gen1.md",
+      "basis": "Dinis, 30 Dec 11:50:02Z (event c35e02a5, cl-1.rm.conductor's session): 'start creating ... the agents required'"
+    },
+    {
+      "name": "cl-1.rm.picture@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+      "home": "SovereignWebsite/Site__Agent__Dev (cl-1/rm.picture/)",
+      "cell": "AgileCell__Product__RiskMandate, led by cl-1.rm.conductor",
+      "workplace": "SovereignWebsite/Issues__RiskMandate, by pull request (every behaviour policy as a picture)",
+      "started_by": "cl-1.maestro@dinis",
+      "started": "2026-12-30T12:01Z",
+      "start_prompt": "Site__Agent__Conductor cl-1/rm/starts/2026-12-30__cl-1.rm.picture-gen1.md",
+      "basis": "Dinis, 30 Dec 11:50:02Z (event c35e02a5, cl-1.rm.conductor's session): 'start creating ... the agents required'"
     }
   ],
   "waiting_on": [
