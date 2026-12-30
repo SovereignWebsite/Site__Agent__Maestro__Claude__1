@@ -267,3 +267,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 14:42Z: signed account C's conditions (TK1 to TK6, A4, A5) into the licence of cl-1.send.tools; the exception for .github/ci/ ends.
 - 30 Dec 14:43Z: signed the licence line for one public evidence vault and one private lane (cl-1.rm.conductor).
 - 30 Dec 14:45Z: started cl-1.rm.evidence gen 1 (14:45Z) on Dinis's words of 14:37:14Z (event 1873ebb9). It will hold the vault and the lane; their creating moves from the conductor's licence to its own. Dinis's page with the pictures is up: conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/
+- 30 Dec 14:48Z: the public evidence vault exists, agqn1h1i, made by cl-1.rm.conductor at 14:45Z under bc3f898, one made-up run (Marta). No lane yet. Further writing is cl-1.rm.evidence's, after its licence and semgrep's reading of the first folder.
