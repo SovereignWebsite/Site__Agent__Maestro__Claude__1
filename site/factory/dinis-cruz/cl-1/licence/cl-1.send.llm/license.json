@@ -79,6 +79,11 @@
   "takes_effect": "only when Dinis has made SGit-AI/SGit-AI__Website__Send__Ask",
   "security_yes": "cl-1.security.semgrep, 30 Dec 17:08Z, Site__Agent__Security dev, site/factory/dinis-cruz/cl-1/semgrep/now.md; confirmed to cl-1.maestro at 17:55Z",
   "signed_at": "2026-12-30T17:56Z",
-  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "clarified": {
+   "at": "2026-12-30T17:57Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "text": "Dinis made the repository with a first commit of its own (331a2f8: README, LICENSE, .gitignore), as cl-1.infra reports. So this agent's commit goes on top of it; no history is rewritten. The tree after it is exactly cf19964ee515d70dad16f79bff77b5f0e3516025, and nothing else is pushed."
+  }
  }
 }

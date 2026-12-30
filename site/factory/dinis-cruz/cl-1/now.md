@@ -283,3 +283,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 17:12Z: the earlier keeper of abp.sgit.ai is a session on this account, idle since 4 October, with one question to Dinis still open. Told him. Not woken, not archived.
 - 30 Dec 17:55Z: Dinis: "Push the skills check" (17:54:35Z, event 5bca0551, cl-1.infra's session): amended its licence for that one push. He confirmed cl-1.send.llm for Ask Send (17:54:09Z, event fd6f6bb5, its session).
 - 30 Dec 17:56Z: signed cl-1.send.llm as keeper of ask.send.sgit.ai (first commit cf19964e). Dinis makes the empty repository by hand (17:55:23Z, event efeb0bc8, cl-1.infra's session); the first push needs his yes.
+- 30 Dec 17:57Z: cl-1.infra pushed the skills gate (Site__Skills ccb8a44); its first run is going. Dinis made SGit-AI__Website__Send__Ask, with a first commit; cl-1.send.llm's goes on top, the same tree.
