@@ -272,3 +272,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 14:54Z: on semgrep's condition, the vault and the lane are parted: cl-1.rm.conductor writes the public vault agqn1h1i, cl-1.rm.evidence reads Dinis's lane and has no vault key.
 - 30 Dec 14:54Z: the evidence vault gets a new writing key, so a new vault in place of agqn1h1i: cl-1.rm.evidence had opened the old key. Signed in the conductor's licence.
 - 30 Dec 14:58Z: the evidence vault is now s6u7z8er (one run, Marta, read by cl-1.security.semgrep); agqn1h1i is closed with a note.
+- 30 Dec 14:58Z: both outside reviews of cl-1.rm.conductor and cl-1.skills.conductor are in, by account C (d0857427, 9e99b4c8): conditions, sent to both. Dinis's yes in account B's two sessions is not needed any more. Step 2, the public pages of riskmandate.ai, can be signed when RC1 to RC4 are met. Decided by me: the behaviour policy of a skill is written in the RiskMandate cell, the listing in the Skills cell.
