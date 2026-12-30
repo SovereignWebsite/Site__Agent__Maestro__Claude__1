@@ -20,7 +20,7 @@ By cl-1.observability@dinis, 30 Dec 2026. This is a design only. Nothing is swit
 
 A session ("visit" in the report) is one visitor code's page views in the order they arrived, split wherever 30 minutes pass without a view. This is `_journeys()` in `tools/obs_lib.py`, the same code that makes Send's report.
 
-From sessions the report gives: pages per visit, entry and exit pages, page-to-page steps, and the most common paths. It never shows a visitor code, a page-load id or a time. Views without a code (Pause, Do Not Track) are counted, but are not in any session.
+From sessions the report gives: pages per visit, entry and exit pages, page-to-page steps, and the most common paths. It never shows a visitor code, a page-load id or a time. With Pause, Do Not Track or Global Privacy Control nothing at all is sent, so those visits are in no number.
 
 ## Events
 
@@ -33,7 +33,7 @@ From sessions the report gives: pages per visit, entry and exit pages, page-to-p
 | 3. They go on | (from sessions) | see the numbers | none |
 | 4. They make it theirs | `mandate.changed` | a changed mandate is saved | the slug of the page where it began, or `starter`; never from the answers |
 | 4. They make it theirs | `licence.made` | a licence is made | the slug of the page where it began, or `starter`; never from the answers |
-| 5. They tell us | `feedback.sent` | a form is sent | `answer`, `correction` or `message` |
+| 5. They tell us | `feedback.sent`, sent with `SGObs.alone()` (no visitor code, its own page-load id) | a form is sent | `answer`, `correction` or `message` |
 | (asked once) | `used.told` | the person says where they used it | `claude`, `chatgpt`, `other` or `not-yet` |
 
 **Slugs:**
@@ -42,9 +42,9 @@ From sessions the report gives: pages per visit, entry and exit pages, page-to-p
 - An unknown slug sends nothing.
 - The privacy page lists every event and every slug, and a test fails if the page and the code differ, as on Send (`test_counted`).
 
-All steps are sent with `SGObs.event()`, so each carries the visitor code. That is what lets the report count people and sessions.
+Steps 2 to 4 are sent with `SGObs.event()`, so each carries the visitor code; that is what lets the report count people and sessions. `feedback.sent` goes with `SGObs.alone()`, without the code, and the drain keeps it only as a count per hour (decided by cl-1.rm.conductor, 30 Dec): the message of rm-33 carries no minute either, so on a quiet day the two cannot be matched.
 
-**In a note:** `v`, `type`, `site`, `host`, `path`, `pv`, `ref` (folded), `screen`, `ver`, `via`, `agent`, `vid` (the visitor code), `input` (yes/no), `name` and `value`, plus `country` if that is chosen.
+**In a note:** every note has `v`, `type`, `site`, `host`, `path`, `pv`, `ref` (folded), `screen`, `ver`, `via` and `agent`, and the visitor code `vid` (except `feedback.sent`). A step adds `name`, `value` and `input` (yes/no). When somebody leaves a page, one more note (`type: read`) says how many seconds the page was visible (`visible_s`, at most 3600), how far down they got (`scroll`, in steps of 5%) and `input`. Country stays off.
 
 **Never in a note:** what somebody answers, what their agent can reach, the name of a file, or anything inside a picture. No name, email or account either.
 
@@ -56,9 +56,9 @@ They do not say who the person is. The code is random, and is not shared with an
 
 Suggested plain words: "To count people and not only clicks, your browser keeps a random code for 30 days. With it, our notes show which of our pages and behaviour policies this browser looked at and tried, and when. It says nothing about who you are. Pause deletes it."
 
-## Two choices to match Send, with my advice
+## Country and keeping notes, with my advice
 
-- **Country:**
+- **Country: off** (decided by cl-1.rm.conductor, 30 Dec, as advised).
   - Send has `country: true`. It is taken from the browser's time zone, not from an IP address, and any country under 5 views is folded into "other" (`country_min: 5`).
   - **Advice: leave it off for riskmandate.ai.** The KPI does not need it, and every extra field makes a 30-day history easier to single out.
   - If Dinis wants it, use Send's settings exactly (time zone only, `country_min: 5`), and name it on the privacy page.
@@ -90,14 +90,15 @@ Suggested plain words: "To count people and not only clicks, your browser keeps 
 | 2 | **People who tried, the KPI** | visitor codes with at least one `policy.taken`, `policy.opened` or `interview.done` in the week. Also: tries in all, and by policy |
 | 3 | People who went on | of those who tried, the codes with a second different policy slug, or a session of 3 pages or more |
 | 4 | People who made it theirs | codes with `mandate.changed` or `licence.made`, and their share of those who tried |
-| 5 | People who told us | codes with `feedback.sent`, by kind; `used.told` by place |
+| 5 | Messages | `feedback.sent` by kind, per week (messages, not people, and so no share); `used.told` by place |
 
-The share from each step to the next is people over people. Any cell under 5 is shown as "fewer than 5".
+The share from each step to the next is people over people, for steps 1 to 4. Any cell under 5 is shown as "fewer than 5".
 
 ## What it still cannot tell
 
 - **One person on two browsers** counts as two people. A person who pauses, or comes back after 30 days, starts again as new.
-- **People with Do Not Track or Pause** are counted only as views without a code, never as people or in sessions.
+- **People with Do Not Track, Global Privacy Control or Pause** send nothing, so they are in no number at all.
+- **Who sent a message:** `feedback.sent` has no code, so step 5 counts messages, not people.
 - **Use in a person's own chat:** known only from `used.told`.
 - **Driven browsers** that hide `navigator.webdriver` and act with trusted input can pass for people.
 
@@ -109,7 +110,11 @@ The share from each step to the next is people over people. Any cell under 5 is 
 
 ## Before it is switched on
 
-1. Dinis has chosen sessions, as on Send (12:10Z, 30 Dec). Country and how long notes are kept are still to be confirmed (my advice above).
+1. Dinis has chosen sessions, as on Send (12:10Z, 30 Dec). Country stays off (cl-1.rm.conductor). How long notes are kept is still to be confirmed (my advice above).
 2. The privacy page changes in the same release (rm-36). It gives the date counting starts, the visitor code and what it joins, the list of events and slugs, and Pause.
 3. cl-1.security.semgrep reads the page code.
 4. Only then is a data vault and its lanes set up for riskmandate.ai, and its drain added to the scheduled drains.
+
+## Consent for the visitor code (open)
+
+A code kept in the browser falls under the UK and EU rules on storing things on a visitor's device (PECR in the UK, the ePrivacy rules in the EU). The template's README says so, and it records that Dinis decided on 15 Dec 2026 to add the visitor code to the health sites' privacy policy. I have no legal source or advice from somebody with knowledge of the law on whether a page in the footer is enough, or whether a site must ask at the first visit. That question is for Dinis, and it touches SGit Send and the newsroom too.
