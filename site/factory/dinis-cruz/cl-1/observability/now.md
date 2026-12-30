@@ -161,3 +161,4 @@ Updated 2026-12-27T16:47Z.
 - 30 Dec 12:13Z: Dinis chose sessions as on send.sgit.ai for riskmandate.ai (rm.conductor's session ad182815, 12:10:36Z, read at source). rm-34 design rewritten: visitor true, 30 days, session as Send's _journeys (30-minute gap), what it joins for rm-36, advice: country off, retain forever as Send. Nothing switched on, no vault made.
 - 30 Dec 12:20Z (scheduled, dev 042f8a1): send.sgit.ai 634 rows, newsroom.sgit.ai 427 rows (46 flood), 0 undecryptable, 0 rejected, no alerts; write address 400.
 - 30 Dec 12:39Z: rm-34 design corrected on rm.site's reading: nothing is sent under DNT, GPC or Pause; the read note listed; feedback.sent through alone() as messages, not people; country off; the consent question for the visitor code marked open for Dinis (no legal source here).
+- 30 Dec 16:20Z (scheduled, dev 042f8a1): send.sgit.ai 443 rows, newsroom.sgit.ai 434 rows, 0 undecryptable, 0 rejected, no alerts; write address 400.
