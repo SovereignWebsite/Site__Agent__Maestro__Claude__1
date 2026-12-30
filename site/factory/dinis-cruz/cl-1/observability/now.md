@@ -162,3 +162,4 @@ Updated 2026-12-27T16:47Z.
 - 30 Dec 12:20Z (scheduled, dev 042f8a1): send.sgit.ai 634 rows, newsroom.sgit.ai 427 rows (46 flood), 0 undecryptable, 0 rejected, no alerts; write address 400.
 - 30 Dec 12:39Z: rm-34 design corrected on rm.site's reading: nothing is sent under DNT, GPC or Pause; the read note listed; feedback.sent through alone() as messages, not people; country off; the consent question for the visitor code marked open for Dinis (no legal source here).
 - 30 Dec 16:20Z (scheduled, dev 042f8a1): send.sgit.ai 443 rows, newsroom.sgit.ai 434 rows, 0 undecryptable, 0 rejected, no alerts; write address 400.
+- 30 Dec 16:39Z: Dinis decided in this session: a privacy page is enough for the 30-day visitor code (no question at the first visit), for riskmandate.ai, Send and the newsroom. rm-34 design updated; told rm.conductor, the send conductor and the newsroom writer.

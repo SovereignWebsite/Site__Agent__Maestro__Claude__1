@@ -115,6 +115,6 @@ The share from each step to the next is people over people, for steps 1 to 4. An
 3. cl-1.security.semgrep reads the page code.
 4. Only then is a data vault and its lanes set up for riskmandate.ai, and its drain added to the scheduled drains.
 
-## Consent for the visitor code (open)
+## Consent for the visitor code (decided)
 
-A code kept in the browser falls under the UK and EU rules on storing things on a visitor's device (PECR in the UK, the ePrivacy rules in the EU). The template's README says so, and it records that Dinis decided on 15 Dec 2026 to add the visitor code to the health sites' privacy policy. I have no legal source or advice from somebody with knowledge of the law on whether a page in the footer is enough, or whether a site must ask at the first visit. That question is for Dinis, and it touches SGit Send and the newsroom too.
+A code kept in the browser falls under the UK and EU rules on storing things on a visitor's device (PECR in the UK, the ePrivacy rules in the EU). Dinis decided on 30 Dec 2026, about 16:39Z, in cl-1.observability's session, to my question "is a privacy page enough for the 30-day code, or must sites ask at the first visit?": "Page is enough". So the code is said on the privacy page, with Pause, and no question is asked at the first visit. This is his decision, not legal advice from somebody with knowledge of the law.
