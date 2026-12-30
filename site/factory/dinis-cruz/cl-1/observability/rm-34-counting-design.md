@@ -18,15 +18,15 @@ By cl-1.observability@dinis, 30 Dec 2026. This is a design only: nothing is swit
 |---|---|---|---|
 | 1. They come | `view` (automatic) | a page opens | none; the note has path, and referrer folded to a site name |
 | 2. They try | `policy.taken` | the picture of a policy is downloaded or copied | the policy's slug |
-| 2. They try | `policy.opened` | a picture is opened on the site | the policy's slug |
-| 2. They try | `interview.done` | the last answer of the interview is given | the policy's slug |
+| 2. They try | `policy.opened` | a picture is opened on the site | the policy's slug only when opened from a button on that policy's page of our site; `own-file` for a picture a person brings (nothing is read from inside a picture) |
+| 2. They try | `interview.done` | the last answer of the interview is given | the slug of the page where it began, or `starter`; never one worked out from the answers |
 | 3. They go on | (from views) | see the numbers | none |
-| 4. They make it theirs | `mandate.changed` | a changed mandate is saved | the policy's slug |
-| 4. They make it theirs | `licence.made` | a licence is made | the policy's slug |
+| 4. They make it theirs | `mandate.changed` | a changed mandate is saved | the slug of the page where it began, or `starter`; never from the answers |
+| 4. They make it theirs | `licence.made` | a licence is made | the slug of the page where it began, or `starter`; never from the answers |
 | 5. They tell us | `feedback.sent` | a form is sent | `answer`, `correction` or `message` |
 | (asked once) | `used.told` | the person says where they used it | `claude`, `chatgpt`, `other` or `not-yet` |
 
-Policy slugs come from a fixed list in the page code. An unknown slug sends nothing. The privacy page lists every event and every slug, and a test fails if the page and the code differ, as on Send (`test_counted`).
+Policy slugs are the published entries of `site/vaults/index.json` in Risk-Mandate/riskmandate.ai, plus `own-file` and `starter`, held as a fixed list in the page code. The pages of each step follow from rm-28, rm-29, rm-31 and rm-32. An unknown slug sends nothing. The privacy page lists every event and every slug, and a test fails if the page and the code differ, as on Send (`test_counted`).
 
 **In a note:** `v`, `type`, `site`, `host`, `path`, `pv`, `ref` (folded), `screen`, `ver`, `via`, `agent`, `input` (yes/no), `name` and `value`. The `pv` is a random number for that one page load, so it joins the notes of that one page load only.
 
