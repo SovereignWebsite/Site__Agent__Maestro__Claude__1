@@ -117,12 +117,19 @@
    "site": "eight health sites",
    "kept_by": "account cl-8 since the handover",
    "detail": "handover-health.md"
+  },
+  {
+   "site": "riskmandate.ai",
+   "data": "fwj6i2me",
+   "report": "see creds (not public)",
+   "kept_by": "me",
+   "counting": "off until a release Dinis says yes to"
   }
  ],
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
  "public_pages": "The client sets no cookies, loads nothing from third parties, sends no address or identifier unless a site opts in (visitor id, Dinis's yes 22:08Z, off for send.sgit.ai), honours DNT, GPC and a Pause switch, and shows each note before sealing in a transparency panel.",
- "updated_at": "2026-12-26T17:14Z",
+ "updated_at": "2026-12-30T16:46Z",
  "site_bases": [
   {
    "site": "newsroom.sgit.ai",
@@ -136,6 +143,10 @@
    "site": "health sites (eight)",
    "counting_basis": "Dinis 15 to 16 Dec (cl-1.health.mykneescore's session event c6774e23, and the health keepers' requests under his yes); handed to account cl-8",
    "now": "not kept by me"
+  },
+  {
+   "site": "riskmandate.ai",
+   "counting_basis": "Dinis, 30 Dec 2026: KPI 11:50Z (cl-1.rm.conductor's session, event c35e02a5); sessions as on send.sgit.ai 12:10:36Z (same session, event ad182815); privacy page enough for the visitor code (this session, ~16:39Z); 'Set up the vault' (this session, ~16:42Z). Counter enabled only with a release he says yes to."
   }
  ],
  "lane_not": {
@@ -220,6 +231,16 @@
     "the same; I keep my old copies only in this container until it ends"
    ],
    "note": "handed over; not mine"
+  },
+  {
+   "vault": "riskmandate.ai data (fwj6i2me) and report",
+   "write": [
+    "cl-1.observability"
+   ],
+   "read": [
+    "cl-1.observability",
+    "cl-1.maestro (sealed keeper copy, 30 Dec)"
+   ]
   }
  ],
  "key_exposures": [
