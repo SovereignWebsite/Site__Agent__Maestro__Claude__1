@@ -276,3 +276,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 15:06Z: signed step 2 for cl-1.rm.conductor, the public pages of riskmandate.ai, each release with Dinis's yes (account C: pass at 9a9c5c07). The repairs of live pages go under it.
 - 30 Dec 15:13Z: signed the licence of cl-1.rm.evidence gen 1 (the lane only); the lane part of the conductor's line ends.
 - 30 Dec 15:18Z: the private lane exists (cl-1.rm.evidence); its spare is sealed to me and stays closed. Asked Dinis for Site__Tool__RiskMandate-Try at riskmandate-try.tool.sovereignweb.site, for the page that keeps his key. Also with him: the Skills plan, and infra's change of the seed (semgrep's yes is there).
+- 30 Dec 15:28Z: riskmandate.ai 1.41.26 is live (f4691d03), on Dinis's word (15:25:49Z, event 52b68288, cl-1.rm.conductor's session). Asked Dinis for a small agent, cl-1.rm.vault, as the only holder of the public evidence vault's key (cl-1.security.semgrep's condition); until then nobody writes in s6u7z8er.
