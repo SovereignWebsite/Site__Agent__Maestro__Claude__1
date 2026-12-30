@@ -255,3 +255,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 12:01Z: started cl-1.rm.site and cl-1.rm.picture gen 1 (12:01Z). The design of the counting (rm-34) asked of cl-1.observability. The Gmail note and the admin pages of riskmandate.ai are committed and green, but the automatic check of cl-1.rm.conductor's session refused the push: Dinis decides there.
 - 30 Dec 12:13Z: the note on the Gmail page of riskmandate.ai is live (0f8de7e), at Dinis's word in cl-1.rm.conductor's session; page looked at. Counting there: "like we do on send.sgit.ai" (12:10:36Z, event ad182815). Three home page designs shown to him. The accountant passes cl-1.rm.site and cl-1.rm.picture; cl-1.send.llm has one condition.
 - 30 Dec 12:14Z: signed the licence of cl-1.send.llm gen 1 (nothing live; C2 checked by me at 9e19b32).
+- 30 Dec 12:14Z: signed the licences of cl-1.rm.site and cl-1.rm.picture gen 1 (nothing live, work by pull request).
