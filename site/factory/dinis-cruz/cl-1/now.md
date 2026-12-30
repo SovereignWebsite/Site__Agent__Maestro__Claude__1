@@ -289,3 +289,4 @@ Updated 2026-12-12T11:05Z.
 - 30 Dec 18:55Z: Dinis approved the Skills plan and sgit 0.2.1 going online (18:54:47Z, event 57dad172, cl-1.skills.conductor's session). Signed: cl-1.skills.conductor keeps Site__Skills, cl-1.send.tools no more.
 - 30 Dec 18:59Z: Dinis: "Yes infra can create it" (18:58:42Z, event 52e18381, this session): Site__Tool__RiskMandate-Try, for his feedback page. Waiting for infra's patch to sign.
 - 30 Dec 19:01Z: the first skill is live, https://skills.sovereignweb.site/list/sgit/0.2.1/ (Site__Skills 4e936b4). Account B is asked to get it from the page alone.
+- 30 Dec 19:01Z: signed cl-1.infra's one push for Site__Tool__RiskMandate-Try (patch 778f4b38).
