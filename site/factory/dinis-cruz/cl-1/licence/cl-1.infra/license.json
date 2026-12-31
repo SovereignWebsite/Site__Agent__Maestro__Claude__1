@@ -104,6 +104,14 @@
    "basis": "Dinis, cl-1.maestro's session, 2026-12-30T18:58:42Z, event 52e18381-3f9c-875d-8da5-f6df10756d13: 'Yes infra can create it', in answer to the question that named the repository and the address. The patch was read by cl-1.maestro, its SHA-256 checked, and it applies on 199f61a.",
    "condition": "If dev has moved, the same one file goes on top and nothing else.",
    "limits": "No other push there. The seed change (9b4c7626) is not in this yes. If the plan of the certificate run shows any action besides the nudge, stop and tell cl-1.maestro."
+  },
+  {
+   "at": "2026-12-31T13:21Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one push only: the change of the templates whose diff has the SHA-256 9b4c76267e87057b415a980319aca807401ce9d6736e4b6cc36a2d040bbf6fff, on 3da6bc7; then reading the runs, the first full sweep after it among them.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-31T13:20:31Z, event 24dbc8e9-94de-4c0a-b3c4-0cac7f49adf9: 'Push template change', to 'May I push the approved safety change to the templates in SovereignWebsite__IaC?' (the words read at source by cl-1.maestro; the question as cl-1.infra quotes it)",
+   "condition": "cl-1.security.semgrep said yes to exactly this diff (30 Dec 2026, 12:14Z). cl-1.maestro has not read the text; it compares the published commit with this hash after the push. If dev has moved in a file that the change touches, or one byte differs, both read again first.",
+   "limits": "No dispatch, no other file, nothing in existing repositories by hand. If a run goes red it stops and says so. The next push there needs Dinis's yes and an amendment first."
   }
  ]
 }
