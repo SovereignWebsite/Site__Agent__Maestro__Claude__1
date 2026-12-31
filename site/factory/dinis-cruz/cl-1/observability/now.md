@@ -188,3 +188,4 @@ Updated 2026-12-27T16:47Z.
 - 31 Dec 13:26Z: Dinis moves all work apart from send.* to cl-2 (cl-1.maestro's session 1d081f12, 13:22:59Z, read at source); hand-over written (handover-cl-2.md). Draining continues until cl-2.observability shows a good round; open question for Dinis whether send.sgit.ai's counting stays on cl-1.
 - 31 Dec 13:28Z: cl-1.maestro: all three sites move to cl-2 (send.sgit.ai too); daily report to go through an Issues__Send issue; private list of program visits sealed to cl-2's key; question to Dinis withdrawn. Hand-over updated.
 - 31 Dec 15:25Z: #1108 numbers by day since 24 Dec sent to cl-1.send.dev-ops and the conductor (people only, '<5' for small cells); file.chosen agreed via alone(); weekly kpis.json number and file.chosen added to the hand-over.
+- 31 Dec 15:47Z: read Send's file.chosen patch 0089; drain side on review/file-chosen (b06ab18) at security review.
