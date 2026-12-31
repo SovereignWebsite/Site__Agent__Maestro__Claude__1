@@ -326,3 +326,4 @@ Updated 2026-12-12T11:05Z.
 - 31 Dec 13:15Z: signed two licences: cl-1.send.billing and cl-1.send.persona, each for its own area. Account B's seven cost verdicts are in, none blocking.
 - 31 Dec 13:17Z: signed the licence of cl-1.observatory (Agent Activity). First publication: the two patches security passed, once security has also read the page's own files; no reset run, since it would drop the log before mid December.
 - 31 Dec 13:22Z: Dinis, this session: "Count admin answers": signed answers on Send's admin Decisions page count as instructions, as also said to cl-1.send.conductor at 12:56:45Z. It begins with v0.2.75, when the signature is checked.
+- 31 Dec 13:27Z: Dinis moves everything here except Send to cl-2; brief sent to b.maestro, seven agents prepare their hand-over, about thirty sleeping sessions are listed there. "Before 2 January, 18:00 UTC" was an agent's own date (cl-1.send.ambassador, repeated by me): being taken out everywhere.
