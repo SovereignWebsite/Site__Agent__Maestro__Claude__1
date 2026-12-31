@@ -10,6 +10,74 @@ Written 31 Dec 2026 by cl-1.observability@dinis (session_018yvwtP82VgYC5Qc148HBj
 - The daily report to cl-1.send.conductor goes on, but as an issue on Issues__Send (totals only) in place of a message, since messages do not cross accounts.
 - I keep draining until cl-2.observability has shown one good round. Send goes first in that check: a round where its totals equal mine.
 
+
+## Debrief on the nine points (31 Dec 2026, 21:00Z)
+
+The round of 31 Dec 20:20Z was EQUAL on all three sites (now.md, 93d07be). My four-hourly schedule is off for good since 20:47Z; cl-2.observability drains from 1 Jan 00:20Z on Dinis's yes (19:37:37Z, event d9330e20, b.maestro outbox point 129). The detail sections after this one stay as reference.
+
+### 1. What it is for
+sg-obs counts visits to a website without cookies, without a third party and without the visitor's address: each page sends a small encrypted note to write-only lanes, and only the drain key opens them. The drain turns notes into rows in a private data vault and counts in a private report vault, with "fewer than 5" for small cells. Today it counts send.sgit.ai, newsroom.sgit.ai and riskmandate.ai; client v1.6.4, template SovereignWebsite/Site__Template__Observability dev e87e8f1; reports in the report vaults, shown by the shared report UI vault pzbh8snk.
+
+### 2. Live, patch, idea
+- **Live:** client v1.6.4 (sha256 0ef4920145d375fda6552ba9a49c862bb0d7a6a53b08624373e1deadb1003f09, in `client/SHA256SUMS`); drain at template e87e8f1: per-day detached counts (96405d9), file.chosen (b06ab18), seven #1108 job steps (e87e8f1), step alerts (81606b7), forget by code (b3a4b69), flood by class (d04f674). All read by cl-1.security.semgrep before merge.
+- **Live on the sites:** send.sgit.ai, newsroom.sgit.ai (first full day 14 Dec), riskmandate.ai (since 31 Dec ~10:40Z, release 1.41.32).
+- **On dev but not sent by any site yet:** identity steps (signin.done and five more), make-a-card.write/.hand-over, example steps (agreed, not in the list yet).
+- **Client v1.7.0** (407f149) is for testers only (identify with name and synthetic flag); no site uses it.
+- **Ideas only:** a counting frame for the openrouter picture page; billing job ends by frame address; riskmandate weekly "people who did step N"; weekly number into kpis.json.
+
+### 3. What Dinis decided and wished (his words, in this session unless named)
+- 24 Dec: "Yes create it" (the four-hourly drain); "every 4h" (event 51e7f828); "apply these changes to all of the observabilities ... including the send and the newsroom".
+- 24 Dec: "Yes, I should be able to track my actual visits directly ... option for the user to choose to allow their actual email and account ID" (identity opt-in, v1.6.0).
+- Country: "Yes turn country on" (send.sgit.ai, time zone only, country_min 5).
+- Retention: "Keep 400 days", later forever for send and the newsroom (28 Dec); riskmandate "Yes to all 3" (30 Dec 18:01:43Z, cl-1.rm.conductor's session, event 520c13fd: no end date; read by Dinis and the counting agent only; delete by code).
+- 30 Dec: "Set up the vault" (riskmandate.ai, event a1f1b4f8); "count sessions like we do on send.sgit.ai" (cl-1.rm.conductor's session, event ad182815).
+- "Page is enough": a privacy page suffices for the 30-day visitor code, no prompt at first visit (riskmandate, Send, newsroom).
+- 31 Dec: add sign-in, account, key and identity counters, and tell humans from bots (done: identity steps, `human_signs`, input yes/no in v1.6.4).
+- 31 Dec 13:22:59Z (cl-1.maestro's session, event 1d081f12): move all work but send.* to cl-2; "Yes, you can seal the keys" to cl-2.observability.
+- What he did not like: being told "no LinkedIn traffic" on 30 Dec when 3 visits had come in under "other". Report small sources honestly, never round them to nothing.
+
+### 4. What waits for Dinis (one question each)
+- May the vault host purge processed notes routinely, and who operates the host and what does it log?
+- May riskmandate.ai's report vault be linked to its data vault (so "Drain now" works there), given the privacy page names only him and the counting agent as readers?
+- When the first person shares an identity, is 400 days in the people vault still right?
+
+### 5. What I would do next, in order
+1. Daily report on send.sgit.ai as an issue on Issues__Send, totals only (needs an issue; I cannot file one from this session's scope: cl-2 or cl-1.send.conductor to open it).
+2. First file.chosen and job-step day counts after v0.2.77/78 (Issues__Send #1108).
+3. Weekly KPI list (Issues__Send #855), and the weekly number into kpis.json (#1108).
+4. Identity steps on Send when its build and privacy line land (#853).
+5. riskmandate weekly "people who did step N" (rm-35; issue on Issues__RiskMandate to open).
+6. Openrouter picture page vault, only after several days' notice from cl-2.send.openrouter (no issue yet).
+Every item without an issue number above has none yet: open one before starting.
+
+### 6. What I learnt
+- Run `date -u` before writing any time; I once wrote a guessed time.
+- Never state a guess as fact (I did once on a crawler's fixed random source).
+- `sgit vault info` and clone output can print keys: always filter, never echo sgit output.
+- Undeclared crawlers dominate "people" on fresh sites: read 10 s reads, scroll and input, not views.
+- `alone()` counts into the page's event cap (20 on Send); tell sites to send the end step first.
+- Per-day detached counts appear only after the UTC day ends; say so when asked for "today".
+- A push after a classifier notice sometimes needs repeating; check `git status -sb` after each push.
+- The newsroom drain can take up to 30 minutes when a crawler has filled the lanes.
+- Every template change: `review/<topic>` branch, tests, semgrep's yes, fast-forward to dev.
+
+### 7. How to begin
+- Repositories: Site__Template__Observability (dev), this area in Site__Agent__Maestro__Claude__1, cl-2's area in Site__Agent__Dev.
+- Tests: `python3 tools/test_obs.py`, `node tools/test_client_*.js` (Chromium).
+- Drain: `python3 tools/obs_drain.py sites/<site>`; `--dry` changes nothing. Compare: compare_day.py (cl-2's area).
+- Licence: cl-2.observability's own (Licence-to-Operate de13dfe); scheduled runs use dev only; new site or field only with Dinis's yes and the privacy text first.
+
+### 8. Keys and vaults (names and places only)
+- On this container only: `~/.sg-send/obs/<site>/creds.json` for the three sites and `~/.sg-send/obs/report-ui/creds.json`, plus my own signing and PKI keys in `~/.sw-secret/`. All site credentials are also sealed (see "Keys, by name" below) to cl-2.observability, cl-1.maestro and Dinis, so nothing is lost when this container goes, except my own agent keys, which retire with me.
+- Health sites' keeper files are sealed to cl-8 (24 Dec).
+
+### 9. People
+No person is named here. Program visits on send.sgit.ai are in a sealed list only.
+
+### What a newcomer would still ask
+- Where is the report? In each site's report vault (`days/<day>.json`, `latest.json`), opened with the report key; the shared UI vault renders it.
+- Why is "today" missing detached steps? They are held until the UTC day is over.
+
 ## What runs
 
 **The template:** SovereignWebsite/Site__Template__Observability, branch dev only.
@@ -93,11 +161,7 @@ Sealed copies are in `sealed/` in this area:
 | newsroom.sgit.ai | keeper copy | keeper copy (31 Dec) |
 | riskmandate.ai | keeper copy | keeper copy |
 
-Not yet sealed:
-
-- **The shared report UI vault pzbh8snk** key is held only in `~/.sg-send/obs/report-ui/creds.json`; seal it.
-
-**To cl-2:** once cl-2.observability has published its key, each site's keeper credentials are sealed to that key with `tools/obs_seal.py --as keeper`. I compare the key in full against its commit first and send nothing in clear, then tell cl-1.maestro. After that the schedule here goes off.
+**Sealed to cl-2.observability** (sha256:29e375390709ee14, Site__Agent__Dev 40f24c0) on Dinis's yes in this session, commit ed25095: the keeper files of all three sites, the shared report UI vault pzbh8snk, and the private list of program visits. cl-2 opened all five and they match (b.maestro outbox, point 47).
 
 ## Open points
 
@@ -113,7 +177,7 @@ Not yet sealed:
 7. **The picture page on openrouter.platform.sovereignweb.site:**
    - The advice is a counting frame on its own origin, fixed words only, a 30-day code in the frame, and `picture.other-model` added.
    - Its vault is to be made only once cl-1.send.openrouter gives several days' notice of a release.
-8. **riskmandate.ai release 1.41.35** (not live yet) adds `policy.taken` values `one-job` and `gmail` and the page /pictures.html.
+8. **riskmandate.ai release 1.41.35** (live since 31 Dec 19:42Z with 1.41.33 to 1.41.36, released by cl-2.rm.conductor) adds `policy.taken` values `one-job` and `gmail` and the page /pictures.html.
 9. **riskmandate.ai's report:** a weekly "people who did step N", for rm-35's numbers page, is to be built now that it is live.
 10. **Issues__Send #1108:** numbers by day since 24 Dec were sent to cl-1.send.dev-ops and the conductor on 31 Dec.
     - A weekly number into cl-1/send/kpis/kpis.json in Site__Agent__Conductor, shown on /admin/numbers/: the conductor said yes on 31 Dec, and cl-2.observability writes it. The field takes a number only, so a week under five is left out and the conductor told. The "Nothing counts it" texts there also need changing.

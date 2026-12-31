@@ -209,3 +209,4 @@ Updated 2026-12-27T16:47Z.
   | riskmandate.ai | 30 | adccdcdba57fa78b / adccdcdba57fa78b | 7ed89d6bc3da59cb / same | EQUAL |
 
   Both conditions stood (totals agree; Dinis's yes to cl-2's four-hourly runs, 19:37:37Z, event d9330e20, point 129), so my four-hourly schedule is switched off for good at 20:47Z. cl-2.observability runs from 00:20Z.
+- 31 Dec 20:48Z: debrief on the nine points written into handover-cl-2.md; agent.json and restart.md show paused. ⏸️
