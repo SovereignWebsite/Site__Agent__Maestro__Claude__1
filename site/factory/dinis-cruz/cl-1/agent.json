@@ -583,7 +583,8 @@
       "started_by": "cl-1.maestro@dinis",
       "started": "2026-12-29T23:50Z",
       "start_prompt": "starts/2026-12-29__cl-1.skills.conductor-gen1.md",
-      "basis": "Dinis, 29 Dec 23:48:04Z (event 304bef7b, this session): 'Yes start those conductor agents'"
+      "basis": "Dinis, 29 Dec 23:48:04Z (event 304bef7b, this session): 'Yes start those conductor agents'",
+      "archived": "2026-12-31, taken over by cl-2.skills.conductor (Site__Agent__Conductor c3c62609)"
     },
     {
       "name": "cl-1.decisions@dinis",
