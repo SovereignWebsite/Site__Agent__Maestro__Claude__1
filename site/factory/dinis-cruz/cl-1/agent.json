@@ -21,7 +21,8 @@
       "started_gen8": "2026-12-13T17:22:36Z",
       "basis_gen8": "gen 7 at 210,722 (9.79 USD) asked for gen 8; trial recycle about 250k",
       "started_gen9": "2026-12-14T15:16:06Z",
-      "basis_gen9": "recycle at ~240k under the 250k reviewer trial (standing word, Dinis 8 Dec)"
+      "basis_gen9": "recycle at ~240k under the 250k reviewer trial (standing word, Dinis 8 Dec)",
+      "archived": "2026-12-31, taken over by cl-2.jml (Site__Agent__JML c9e79cb)"
     },
     {
       "name": "cl-1.licence-to-operate@dinis",
@@ -589,7 +590,8 @@
       "home": "SovereignWebsite/Site__Agent__Decisions (cl-1/)",
       "started_by": "cl-1.maestro@dinis",
       "started": "2026-12-29T23:56Z",
-      "basis": "Dinis, 29 Dec 23:56:34Z (event 1c7905fb, this session): 'Yes to all 3'"
+      "basis": "Dinis, 29 Dec 23:56:34Z (event 1c7905fb, this session): 'Yes to all 3'",
+      "archived": "2026-12-31, taken over by b.maestro (account-b/decisions)"
     },
     {
       "name": "cl-1.rm.site@dinis",
@@ -823,7 +825,8 @@
       "home": "SovereignWebsite/Site__Agent__Conductor (interim)",
       "cell": "Site__Factory requests/F-0043",
       "workplace": "SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev",
-      "started": "2026-12-17"
+      "started": "2026-12-17",
+      "archived": "2026-12-31, F-0043 parked (Dinis, its session)"
     },
     {
       "name": "cl-1.services.riskmandate.journalist@dinis",
