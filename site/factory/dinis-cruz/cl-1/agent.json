@@ -693,7 +693,8 @@
       "workplace": "the public vault of RiskMandate's test runs, as its only writer; nothing live before its licence",
       "started_by": "cl-1.rm.conductor@dinis",
       "started": "2026-12-31T12:44Z",
-      "basis": "Dinis, 31 Dec 12:41:17Z (event 04fc7814, cl-1.maestro's session): 'yes start cl-1.rm.vault'; by the conductor, on Dinis's word of 12:41:57Z (event fe56535d)."
+      "basis": "Dinis, 31 Dec 12:41:17Z (event 04fc7814, cl-1.maestro's session): 'yes start cl-1.rm.vault'; by the conductor, on Dinis's word of 12:41:57Z (event fe56535d).",
+      "archived": "2026-12-31, taken over by cl-2.rm.vault (Site__Agent__Dev eb31fb6)"
     },
     {
       "name": "cl-1.send.persona@dinis",
