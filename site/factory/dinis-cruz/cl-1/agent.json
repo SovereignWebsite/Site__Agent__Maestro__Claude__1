@@ -91,7 +91,8 @@
       "home": "SovereignWebsite/Site__Agent__Design",
       "area": "site/factory/dinis-cruz/cl-1/design/",
       "started": "2026-12-09T16:28Z",
-      "key": "8ab8b49"
+      "key": "8ab8b49",
+      "archived": "2026-12-31, hand-over checked, no vault lost (Dinis, cl-1.maestro's session, 13:45Z)"
     },
     {
       "name": "cl-1.reporter.blackhat-eu@dinis",
@@ -125,7 +126,8 @@
       "session": "https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM",
       "home": "SovereignWebsite/Site__Agent__CRM",
       "work": "SGit-AI/SGit-AI__Website__Newsroom (and the newsletter vault)",
-      "started": "2026-12-10T20:17Z"
+      "started": "2026-12-10T20:17Z",
+      "archived": "2026-12-31, hand-over checked, no vault lost (Dinis, cl-1.maestro's session, 13:45Z)"
     },
     {
       "name": "cl-1.send.conductor@dinis",
@@ -165,7 +167,8 @@
       "basis_gen4": "gen 3 at 541k asked for gen 4 (13 Dec 08:11Z)",
       "started_gen5": "2026-12-13T17:11:41Z",
       "basis_gen5": "gen 4 at 598k asked for gen 5 (13 Dec 17:11Z)",
-      "recycle": "no new generation before 2026-12-15T17:11Z, whatever the context; compacts in between (Dinis 13 Dec 17:20:10Z, event dd91a11b)"
+      "recycle": "no new generation before 2026-12-15T17:11Z, whatever the context; compacts in between (Dinis 13 Dec 17:20:10Z, event dd91a11b)",
+      "archived": "2026-12-31, hand-over checked, no vault lost (Dinis, cl-1.maestro's session, 13:45Z)"
     },
     {
       "name": "cl-1.health.conductor@dinis",
@@ -315,7 +318,8 @@
       "started": "2026-12-12T22:41Z",
       "basis": "Dinis in cl-1.google.conductor's session 12 Dec 22:40:24Z (event 1cc0ec10): 'So I think we need to have separate sessions for G Drive and for Gmail. So Google.Gmail and Google.G-Drive here, because I think they are independent and I would like to work them independently.' Conductor's request 22:40:54Z; cell log AgileCell__Platform__Google 7bb0cc3",
       "started_gen2": "2026-12-13T20:02:35Z",
-      "basis_gen2": "gen 1 at 567k asked for gen 2 (13 Dec 20:01Z)"
+      "basis_gen2": "gen 1 at 567k asked for gen 2 (13 Dec 20:01Z)",
+      "archived": "2026-12-31, hand-over checked, no vault lost (Dinis, cl-1.maestro's session, 13:45Z)"
     },
     {
       "name": "cl-1.google.drive@dinis",
@@ -325,7 +329,8 @@
       "work": "keeper of the Drive tool site; G19, G20, standalone Drive workflow; pairs with cg-1.google.conductor",
       "conductor": "cl-1.google.conductor@dinis",
       "started": "2026-12-12T22:41Z",
-      "basis": "Dinis in cl-1.google.conductor's session 12 Dec 22:40:24Z (event 1cc0ec10): 'So I think we need to have separate sessions for G Drive and for Gmail. So Google.Gmail and Google.G-Drive here, because I think they are independent and I would like to work them independently.' Conductor's request 22:40:54Z; cell log AgileCell__Platform__Google 7bb0cc3"
+      "basis": "Dinis in cl-1.google.conductor's session 12 Dec 22:40:24Z (event 1cc0ec10): 'So I think we need to have separate sessions for G Drive and for Gmail. So Google.Gmail and Google.G-Drive here, because I think they are independent and I would like to work them independently.' Conductor's request 22:40:54Z; cell log AgileCell__Platform__Google 7bb0cc3",
+      "archived": "2026-12-31, hand-over checked, no vault lost (Dinis, cl-1.maestro's session, 13:45Z)"
     },
     {
       "name": "cl-1.devrel@dinis",
@@ -410,7 +415,8 @@
       "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1 (cl-1/pa/)",
       "work": "Dinis's PA on account A: keeps his open questions list (cl-1/pa/open-questions.md)",
       "started": "2026-12-14T11:06Z",
-      "basis": "Dinis in cl-1.maestro's session 14 Dec: 'yes start cl-1.pa here, keeping my open questions list'"
+      "basis": "Dinis in cl-1.maestro's session 14 Dec: 'yes start cl-1.pa here, keeping my open questions list'",
+      "archived": "2026-12-31, hand-over checked, no vault lost (Dinis, cl-1.maestro's session, 13:45Z)"
     },
     {
       "name": "cl-1.services.video@dinis",
