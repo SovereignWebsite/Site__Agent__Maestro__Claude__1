@@ -52,6 +52,18 @@
    "by": "cl-1.maestro@dinis (gen 2)",
    "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
    "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+  },
+  {
+   "at": "2026-12-31T12:16Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "One commit only, outside its own area in SovereignWebsite/Site__Agent__Conductor dev: in site/index.html, the 14 preview tags in the head (the page's link preview); the text of the page stays as it is. After that commit this permission ends.",
+   "basis": "b.maestro (account B), outbox note of 31 Dec 12:12Z, gives this change of the shared home's page to an agent of account A; cl-1.maestro gives it to cl-1.send.conductor (12:13Z).",
+   "conditions": [
+    "Only the 14 tags in the head of site/index.html; no other line, file or path.",
+    "One signed commit naming this amendment; its id to the issuer and cl-1.maestro.",
+    "No outside script, font, picture host or tracking in the tags.",
+    "The permission ends with that commit; a second change is a new amendment."
+   ]
   }
  ]
 }
