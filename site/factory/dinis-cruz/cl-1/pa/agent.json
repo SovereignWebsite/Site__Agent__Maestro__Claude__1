@@ -12,11 +12,11 @@
   "signing_fingerprint": "sha256:28f2f5fe9ca1f07f",
   "fingerprint": "sha256:84f6be3df49ad37b"
  },
- "state": "reactive: daily report task disabled (Dinis via cl-1.maestro 19:10Z 15 Dec: all schedules off); list built only when Dinis or cl-1.maestro asks",
+ "state": "handed over; ready to archive (handover.md)",
  "list": "site/factory/dinis-cruz/cl-1/pa/open-questions.md",
  "waiting_on": [],
  "recycle": "ask cl-1.maestro at about 570k context",
- "updated": "2026-12-15T19:10Z",
+ "updated": "2026-12-31T13:48Z",
  "vaults": [
   {
    "label": "pa-shared",

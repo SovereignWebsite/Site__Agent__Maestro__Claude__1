@@ -65,3 +65,6 @@
 
 ## 2026-12-15T19:10Z
 - cl-1.maestro (19:10Z), on Dinis's word: all schedules off, every agent reactive. My daily report task (07:39Z) is disabled (checked: enabled false). I build the list and PDF only when Dinis or cl-1.maestro asks; not re-armed.
+
+## 2026-12-31T13:48Z
+- cl-1.maestro, on Dinis's word (31 Dec ~13:46Z): archive once nothing can be lost. Wrote handover.md (state, vaults, files outside Git, open questions as last checked 15 Dec). Only vault: pa-shared (m96chfte), key already with cl-1.maestro; clone in sync; nothing else to seal. Ready to archive.
