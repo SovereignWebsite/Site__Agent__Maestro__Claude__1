@@ -673,6 +673,17 @@
       "started_by": "cl-1.send.conductor@dinis",
       "started": "2026-12-31T12:08Z",
       "basis": "Dinis, 31 Dec 12:03:32Z (event 1796243e, cl-1.send.conductor's session): 'can you also create an agent that is focused on billing? (i.e. our custom billing)'"
+    },
+    {
+      "name": "cl-1.rm.vault@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
+      "home": "Site__Agent__Dev, site/factory/dinis-cruz/cl-1/rm.vault/",
+      "cell": "the RiskMandate cell, led by cl-1.rm.conductor",
+      "workplace": "the public vault of RiskMandate's test runs, as its only writer; nothing live before its licence",
+      "started_by": "cl-1.rm.conductor@dinis",
+      "started": "2026-12-31T12:44Z",
+      "basis": "Dinis, 31 Dec 12:41:17Z (event 04fc7814, cl-1.maestro's session): 'yes start cl-1.rm.vault'; by the conductor, on Dinis's word of 12:41:57Z (event fe56535d)."
     }
   ],
   "waiting_on": [
