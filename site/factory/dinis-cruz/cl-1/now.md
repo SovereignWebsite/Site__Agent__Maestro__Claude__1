@@ -319,3 +319,4 @@ Updated 2026-12-12T11:05Z.
 - 31 Dec 12:36Z: Dinis: "Yes to both" (this session), to the button on two questions: the observatory's page is called Agent Activity, and it reads the public repositories of SGit-AI too. Still open: cl-1.rm.vault, and the change of the template.
 - 31 Dec 12:42Z: Dinis: "yes start cl-1.rm.vault" (12:41:17Z, event 04fc7814) and "shouldn't that agent be created using cl-1.rm.conductor ?" (12:41:57Z, event fe56535d). Yes: a conductor starts the agents of its own cell. cl-1.rm.conductor's licence says so now, and it starts cl-1.rm.vault.
 - 31 Dec 12:44Z: cl-1.rm.conductor started cl-1.rm.vault gen 1 (12:44Z). All its reviews come before anything public.
+- 31 Dec 12:45Z: the keys of Send's feedback lane go from cl-1.send.design to cl-1.send.feedback, on Dinis's yes in cl-1.send.design's session; I keep a sealed spare, not opened (Site__Agent__Conductor f871940).
