@@ -5,9 +5,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- send.sgit.ai live since 24 Dec 10:17Z; drained every 4 hours at :17 UTC by a scheduled task in this session (Dinis's yes here, 24 Dec), and by hand when woken.
-- Licence round gen 1 open; account C: S7.3 and S5 merged after review (d9ab9c9, 4c4654f); S7.2 waits on cl-1.maestro; OBS7, S2, A2 with Dinis. Scheduled drains run dev only.
-- Retention decided by Dinis 26 Dec: 400 days. The operator of dev.send.sgraph.ai and what it logs: asked of Dinis.
+- Moving to cl-2.observability (Dinis, 31 Dec 13:22:59Z, cl-1.maestro's session, event 1d081f12: all work except send.*; cl-1.maestro: all three sites move, send.sgit.ai too). Hand-over: handover-cl-2.md in this area. Keeper credentials, the report UI key and the private list of program visits are sealed to cl-2.observability (sha256:29e375390709ee14) in sealed/ (ed25095), on Dinis's yes in this session.
+- Drains every 4 hours at :20 UTC (scheduled task in this session) for send.sgit.ai, newsroom.sgit.ai, riskmandate.ai (live since 31 Dec ~10:40Z). Keep draining until cl-2.observability's first good round. At the start of a run, look for "ready for the round" in Site__Agent__Maestro dev site/factory/dinis-cruz/account-b/outbox/2026-12-31__to-cl-1-maestro__taking-over.md; if there before the run, skip Send that hour, then pull the report vault, rebuild the day and compare totals (Send, newsroom, riskmandate). Equal: tell cl-1.maestro, turn the schedule off, archive after "taken over". Different: keep draining.
+- Open for whoever drains: Send v0.2.75 code.missing (alert on dev), v0.2.77 file.chosen (detached on dev; first counts an hour after release, tell cl-1.send.conductor), #1108 one list (DETACHED_DAILY to build), example steps, identity steps, billing jobs, kpis.json weekly number (cl-2), riskmandate weekly people per step.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

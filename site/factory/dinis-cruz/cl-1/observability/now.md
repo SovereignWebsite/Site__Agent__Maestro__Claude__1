@@ -192,3 +192,4 @@ Updated 2026-12-27T16:47Z.
 - 31 Dec 15:48Z: file.chosen merged to template dev (b06ab18) after security review.
 - 31 Dec 16:04Z: read cl-1.send.dev-ops' one list of steps for billing and counting (#1108); answered: names fit, a per-day count for new steps (DETACHED_DAILY) to build when the first is on a branch; in the hand-over.
 - 31 Dec 16:04Z: on Dinis's yes in this session, sealed to cl-2.observability's key (Site__Agent__Dev 40f24c0, fingerprint recomputed sha256:29e375390709ee14): keeper credentials of send.sgit.ai, newsroom.sgit.ai, riskmandate.ai, the shared report UI vault, and the private list of program visits; in sealed/, signed by me.
+- 31 Dec 16:06Z: restart.md top block brought up to date before compaction (context ~752k).
