@@ -613,7 +613,8 @@
       "started_by": "cl-1.maestro@dinis",
       "started": "2026-12-30T12:01Z",
       "start_prompt": "Site__Agent__Conductor cl-1/rm/starts/2026-12-30__cl-1.rm.picture-gen1.md",
-      "basis": "Dinis, 30 Dec 11:50:02Z (event c35e02a5, cl-1.rm.conductor's session): 'start creating ... the agents required'"
+      "basis": "Dinis, 30 Dec 11:50:02Z (event c35e02a5, cl-1.rm.conductor's session): 'start creating ... the agents required'",
+      "archived": "2026-12-31, taken over by cl-2.rm.picture (Site__Agent__Dev fdc8d78)"
     },
     {
       "name": "cl-1.rm.evidence@dinis",
