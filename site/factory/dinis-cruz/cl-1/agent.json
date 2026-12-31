@@ -668,7 +668,8 @@
       "workplace": "how our sites use OpenRouter; the page of openrouter.platform.sovereignweb.site as a patch",
       "started_by": "cl-1.send.conductor@dinis",
       "started": "2026-12-31T11:53Z",
-      "basis": "Dinis, 31 Dec 11:52:38Z (event d441a12b, cl-1.send.conductor's session, as its start prompts give it): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' and 'can you also create one agent for Open Router?'"
+      "basis": "Dinis, 31 Dec 11:52:38Z (event d441a12b, cl-1.send.conductor's session, as its start prompts give it): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' and 'can you also create one agent for Open Router?'",
+      "archived": "2026-12-31, taken over by cl-2.send.openrouter"
     },
     {
       "name": "cl-1.send.issues@dinis",
