@@ -31,7 +31,8 @@
   "Coordinates with cl-2.infra and cl-8.factory on anything for the shared IaC repository, one owner per change.",
   "Least access: credentials present in its environment that this scope does not need are not used; any use is an incident for the issuer.",
   "Recycle mark 600000 (hand-over asked from about 570k, cl-1.maestro's practice); cost line with figures; model by role; no ids of scheduled tasks or environments in public files.",
-  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Repositories: it is the only agent of account A that creates a repository, and only through its route (the IaC workflow); only one that Dinis has named in answer to one complete question (name, public, address, keeper), read at source; every repository it makes is public, never private (standing condition 8.1); it never deletes, renames or changes the visibility of a repository without Dinis's words naming that change. Each new repository is named in this licence by amendment before it is made, as now."
  ],
  "open": [
   "the wider scope (IaC push and repository authority) by amendment only"
@@ -113,5 +114,12 @@
    "condition": "cl-1.security.semgrep said yes to exactly this diff (30 Dec 2026, 12:14Z). cl-1.maestro has not read the text; it compares the published commit with this hash after the push. If dev has moved in a file that the change touches, or one byte differs, both read again first.",
    "limits": "No dispatch, no other file, nothing in existing repositories by hand. If a run goes red it stops and says so. The next push there needs Dinis's yes and an amendment first."
   }
- ]
+ ],
+ "amendment_repositories": {
+  "what": "the repositories condition, seen from the one agent that creates",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate aa2dd12, licences/cl-1.infra/gen5/amendment-repositories.draft.json",
+  "signed_at": "2026-12-31T13:42Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

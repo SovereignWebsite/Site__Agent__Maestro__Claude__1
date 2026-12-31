@@ -332,3 +332,4 @@ Updated 2026-12-12T11:05Z.
 - 31 Dec 13:37Z: Agent Activity had its first good run of both jobs (13:34Z, 03cf15c; its report): 415 public repositories listed, 0 errors, stored log cleaned. cl-1.jml's template and joiner check carry the repository line (51779d9).
 - 31 Dec 13:41Z: Dinis: "Move five, close two" (13:40:55Z, event 4adaea4c, this session): cl-1.send.skill, ambassador, pm, crm and tools move to cl-2, with pm's new key and crm's sealed keys; cl-1.send.website and cl-1.send.usage are archived (nothing unpushed). Five hand-overs asked.
 - 31 Dec 13:42Z: Dinis gave the move prompt to b.maestro's session (in this session, just after 13:41Z). cl-2 begins.
+- 31 Dec 13:42Z: signed the matching repositories condition for cl-1.infra. b.maestro began the take-over on Dinis's words in its session (13:41Z, Site__Agent__Maestro ef5baaa7).
