@@ -557,7 +557,8 @@
       "started_by": "cl-1.maestro@dinis",
       "started": "2026-12-28T14:30Z",
       "start_prompt": "starts/2026-12-28__cl-1.send.skill-gen1.md",
-      "basis": "Dinis, 28 Dec 14:22:47Z (event b2b525fb, the newsroom journalist's session) and 14:29:28Z (event c0a0a55f, this session): 'Create it as public'"
+      "basis": "Dinis, 28 Dec 14:22:47Z (event b2b525fb, the newsroom journalist's session) and 14:29:28Z (event c0a0a55f, this session): 'Create it as public'",
+      "archived": "2026-12-31, taken over by cl-2.send.skill (Site__Agent__Dev 5f8ce05)"
     },
     {
       "name": "cl-1.rm.conductor@dinis",
@@ -708,7 +709,8 @@
       "workplace": "personas of SGit Send, their workflows, code and look; its own area only until it is licensed",
       "started_by": "cl-1.send.conductor@dinis",
       "started": "2026-12-31T12:54Z",
-      "basis": "Dinis, 31 Dec 12:48:52Z (event c464880b, cl-1.send.design's session), as cl-1.send.conductor gives it."
+      "basis": "Dinis, 31 Dec 12:48:52Z (event c464880b, cl-1.send.design's session), as cl-1.send.conductor gives it.",
+      "archived": "2026-12-31, taken over by cl-2.send.persona (Site__Agent__Conductor 51e3f7f0)"
     }
   ],
   "waiting_on": [
@@ -932,7 +934,8 @@
       "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
       "work": "the relations of SGit Send: records, a daily follow-up list, what we learn; made-up people only until Dinis answers and it is licensed",
       "started": "2026-12-26T12:49Z",
-      "basis": "Dinis in cl-1.send.conductor's session, 26 Dec 12:48:07Z (event 0b57f472, read at source): 'do we have a CRM agent for this send project? If not can you start one?'"
+      "basis": "Dinis in cl-1.send.conductor's session, 26 Dec 12:48:07Z (event 0b57f472, read at source): 'do we have a CRM agent for this send project? If not can you start one?'",
+      "archived": "2026-12-31, taken over by cl-2.send.crm (Site__Agent__Conductor c8112aed; both vault keys open there)"
     },
     {
       "name": "cl-1.send.dev-ops@dinis",
@@ -943,7 +946,8 @@
       "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
       "work": "how Send is tested, built and put live; its own branches only",
       "started": "2026-12-26T16:17Z",
-      "basis": "Dinis in cl-1.send.conductor's session, 26 Dec 16:16:50Z (event b7bd1d24, read at source by cl-1.licence-to-operate): 'create a new cl-1.send/dev-ops agent'"
+      "basis": "Dinis in cl-1.send.conductor's session, 26 Dec 16:16:50Z (event b7bd1d24, read at source by cl-1.licence-to-operate): 'create a new cl-1.send/dev-ops agent'",
+      "archived": "2026-12-31, taken over by cl-2.send.dev-ops (Site__Agent__Conductor 2d76294f)"
     },
     {
       "name": "cl-1.send.design@dinis",
@@ -965,7 +969,8 @@
       "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
       "work": "what Send does with Google Drive in the browser; its own branches only, after its licence",
       "started": "2026-12-28T11:49Z",
-      "basis": "Dinis in cl-1.send.conductor's session, 28 Dec 11:49:19Z (event e08ecdb3, read at source by cl-1.licence-to-operate): 'Start cl-1.send.drive'"
+      "basis": "Dinis in cl-1.send.conductor's session, 28 Dec 11:49:19Z (event e08ecdb3, read at source by cl-1.licence-to-operate): 'Start cl-1.send.drive'",
+      "archived": "2026-12-31, taken over by cl-2.send.drive (Site__Agent__Conductor 63fcef2a)"
     },
     {
       "name": "cl-1.send.tools@dinis",
