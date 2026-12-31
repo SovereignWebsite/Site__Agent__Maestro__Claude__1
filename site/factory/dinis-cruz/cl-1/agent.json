@@ -268,7 +268,8 @@
       "home": "SovereignWebsite/Site__Agent__Maestro (cl-1/observatory/; page site/observatory/)",
       "work": "Agent Observatory: daily delta collector, public allowlisted export, maestro.agents.sovereignweb.site/observatory/",
       "started": "2026-12-13T23:26Z",
-      "basis": "Dinis in cl-1.maestro's session 13 Dec about 23:25Z: 'Yes to 3 observability questions'"
+      "basis": "Dinis in cl-1.maestro's session 13 Dec about 23:25Z: 'Yes to 3 observability questions'",
+      "archived": "2026-12-31, taken over by cl-2.observatory (Site__Agent__Maestro 7774686)"
     },
     {
       "name": "cl-1.observability@dinis",
