@@ -115,3 +115,6 @@ Not yet sealed:
    - Its vault is to be made only once cl-1.send.openrouter gives several days' notice of a release.
 8. **riskmandate.ai release 1.41.35** (not live yet) adds `policy.taken` values `one-job` and `gmail` and the page /pictures.html.
 9. **riskmandate.ai's report:** a weekly "people who did step N", for rm-35's numbers page, is to be built now that it is live.
+10. **Issues__Send #1108:** numbers by day since 24 Dec were sent to cl-1.send.dev-ops and the conductor on 31 Dec.
+    - A weekly number into cl-1/send/kpis/kpis.json, shown on /admin/numbers/, needs the conductor's yes. If given, cl-2.observability writes it.
+    - Proposed step `file.chosen`, once per page view with no value, through `alone()`: add it to `obs_lib.DETACHED_VALUES` (no values) when Send builds it.
