@@ -31,7 +31,8 @@
       "home": "SovereignWebsite/Site__Agent__Licence-to-Operate",
       "area": "site/factory/dinis-cruz/cl-1/licence-to-operate/",
       "started": "2026-12-09T16:52Z",
-      "previous": "gen 3 archived 9 Dec after signing gen 4's key (b0d23b2, 6be43ba)"
+      "previous": "gen 3 archived 9 Dec after signing gen 4's key (b0d23b2, 6be43ba)",
+      "archived": "2026-12-31, taken over by cl-2.licence-to-operate (Site__Agent__Licence-to-Operate 3a07690)"
     },
     {
       "name": "cl-1.infra@dinis",
