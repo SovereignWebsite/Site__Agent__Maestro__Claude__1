@@ -85,19 +85,7 @@
    "per-site keeper credentials in ~/.sg-send/obs/<host>/creds.json (mode 600, never in Git)",
    "my signing and encryption key (private half in this session only)"
   ],
-  "present_not_used": [
-   "OPEN_ROUTER_KEY",
-   "OPENROUTER_API_KEY",
-   "PT_PILOT_ACCESS_KEY",
-   "CLOUDSDK_AUTH_ACCESS_TOKEN (placeholder)",
-   "AWS_ACCESS_KEY_ID (placeholder)",
-   "AWS_SECRET_ACCESS_KEY (placeholder)",
-   "gcloud",
-   "Google Drive connector",
-   "Claude Docs connector",
-   "claude-artifacts connector",
-   "api.mistral.ai (proxy)"
-  ],
+  "present_not_used": "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "vaults": [

@@ -9,7 +9,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtP82VgYC5Qc148HBjo). 
 **Never:**
 - Start or archive sessions (parents do: cl-1.maestro@dinis, and cl-1.maestro for any session on the account).
 - Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
-- Use a connector, tool or credential just because it is present (R16). Present and not used, by name only: OPEN_ROUTER_KEY, OPENROUTER_API_KEY, PT_PILOT_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, gcloud, the Google Drive, Claude Docs and artifacts connectors, api.mistral.ai.
+- Use a connector, tool or credential just because it is present (R16). Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.
 - Run `sgit vault info` unfiltered, or any command whose output can carry a key or token (6.4a).
 - Read, print or commit a private key or token; invent a fact; name a private person without consent.
 - Push to main or outside my area; edit another agent's files (a patch or a message to the owner instead).

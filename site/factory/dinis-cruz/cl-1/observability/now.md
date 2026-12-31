@@ -181,3 +181,4 @@ Updated 2026-12-27T16:47Z.
 - 31 Dec 11:43Z: read cl-1.send.dev-ops' code.missing patch 0079 (Issues__Send #528) and agreed its privacy sentence; built step alerts (review/step-alerts: site.json alert_steps, send: 5 code.missing or 3 older per run) at security review. Answered cl-1.rm.site that the lanes take the token alone and hold real visitors' notes.
 - 31 Dec 11:44Z: step alerts merged to template dev (81606b7) after security review (nit: a limit must be an int, not a bool); send.sgit.ai alerts on 5 code.missing or 3 older per run.
 - 31 Dec 12:20Z (scheduled, dev 81606b7): send.sgit.ai 470 rows, newsroom.sgit.ai 417 rows, riskmandate.ai 2 rows (all automated so far); 0 undecryptable, 0 rejected, no alerts; write address 400. The team's test visits this morning were all marked automated; nothing to remove by hand.
+- 31 Dec 12:25Z: role.md R16 line and setup.json present_not_used replaced by cl-1.maestro's sentence (no names of what the environment holds).
