@@ -88,11 +88,11 @@ Sealed copies are in `sealed/` in this area:
 | Site | Sealed to Dinis | Sealed to cl-1.maestro |
 |---|---|---|
 | send.sgit.ai | keeper copy, plus the report key with its QR | keeper copy |
-| newsroom.sgit.ai | keeper copy | **none yet** |
+| newsroom.sgit.ai | keeper copy | keeper copy (31 Dec) |
 | riskmandate.ai | keeper copy | keeper copy |
 
 Not yet sealed:
-- **The newsroom's keeper copy to cl-1.maestro** is missing; seal it.
+
 - **The shared report UI vault pzbh8snk** key is held only in `~/.sg-send/obs/report-ui/creds.json`; seal it.
 
 **To cl-2:** once cl-2.observability has published its key, each site's keeper credentials are sealed to that key with `tools/obs_seal.py --as keeper`. I compare the key in full against its commit first and send nothing in clear, then tell cl-1.maestro. After that the schedule here goes off.
