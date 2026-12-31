@@ -673,7 +673,8 @@
       "workplace": "the GitHub issues of Send; set by its start prompt",
       "started_by": "cl-1.send.conductor@dinis",
       "started": "2026-12-31T11:54Z",
-      "basis": "Dinis, 31 Dec 11:52:38Z (event d441a12b, cl-1.send.conductor's session, as its start prompts give it): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' and 'can you also create one agent for Open Router?'"
+      "basis": "Dinis, 31 Dec 11:52:38Z (event d441a12b, cl-1.send.conductor's session, as its start prompts give it): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' and 'can you also create one agent for Open Router?'",
+      "archived": "2026-12-31, taken over by cl-2.send.issues (Site__Agent__Conductor b465cbcf)"
     },
     {
       "name": "cl-1.send.billing@dinis",
@@ -907,7 +908,8 @@
       "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
       "work": "outreach for Send: drafts and page mock-ups; contacts nobody outside",
       "started": "2026-12-22T19:09Z",
-      "basis": "Dinis in cl-1.send.conductor's session, 22 Dec: 'Yes, you can start it, but remember that the first step is to create the pages on the website' (18:58:04Z, event 6f3a338a, read at source)"
+      "basis": "Dinis in cl-1.send.conductor's session, 22 Dec: 'Yes, you can start it, but remember that the first step is to create the pages on the website' (18:58:04Z, event 6f3a338a, read at source)",
+      "archived": "2026-12-31, taken over by cl-2.send.ambassador (Site__Agent__Outreach 12fb616)"
     },
     {
       "name": "cl-1.send.usage@dinis",
