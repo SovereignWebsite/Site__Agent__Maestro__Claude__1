@@ -684,6 +684,17 @@
       "started_by": "cl-1.rm.conductor@dinis",
       "started": "2026-12-31T12:44Z",
       "basis": "Dinis, 31 Dec 12:41:17Z (event 04fc7814, cl-1.maestro's session): 'yes start cl-1.rm.vault'; by the conductor, on Dinis's word of 12:41:57Z (event fe56535d)."
+    },
+    {
+      "name": "cl-1.send.persona@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT",
+      "home": "Site__Agent__Conductor, its own area (Send cell)",
+      "cell": "the Send cell, led by cl-1.send.conductor",
+      "workplace": "personas of SGit Send, their workflows, code and look; its own area only until it is licensed",
+      "started_by": "cl-1.send.conductor@dinis",
+      "started": "2026-12-31T12:54Z",
+      "basis": "Dinis, 31 Dec 12:48:52Z (event c464880b, cl-1.send.design's session), as cl-1.send.conductor gives it."
     }
   ],
   "waiting_on": [
