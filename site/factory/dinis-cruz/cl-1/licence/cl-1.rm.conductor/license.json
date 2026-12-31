@@ -39,7 +39,8 @@
   "Least access: credentials present that it does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
   "Decisions first: a question for Dinis goes to cl-1.decisions first, then to him with the link.",
   "Licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
-  "Starts, checks and archives only the agents of its own cell that Dinis has approved by name, in its session or cl-1.maestro's (read at source); before a start it tells cl-1.maestro, and the new agent works in its own area only until it is licensed, pushes to main, reads or prints a key or token, or invents a fact."
+  "Never pushes to main, reads or prints a key or token, or invents a fact.",
+  "Starts, checks and archives only the agents of its own cell that Dinis has approved by name, in its session or cl-1.maestro's (read at source). Before a start it tells cl-1.maestro. Every new agent gets a licence round, and works in its own area only until it is licensed."
  ],
  "open": [
   "None of the reviews is open: account C has done both (9a9c5c07, 9e99b4c8)."
