@@ -65,6 +65,16 @@
     "No outside script, font, picture host or tracking in the tags.",
     "The permission ends with that commit; a second change is a new amendment."
    ]
+  },
+  {
+   "at": "2026-12-31T23:57Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "Suspended: the right to push a release of Send (RK1, RK5 and RK7 of amendment_release_keeper, and any push to dev of SGit-AI/SGit-AI__Website__Send and __API). Releases are made by the licensed agents of account B from v0.2.80 on, and cl-2.send.conductor says whose turn it is. It only narrows; everything else stays.",
+   "basis": "Dinis, cl-1.maestro's session, 2026-12-31T23:55:22Z, event dabfbc66-4370-84db-9635-45ebb3dadb8a (read at source): 'Can can you make the change so that cl-2 can do the releases'",
+   "conditions": [
+    "It may still join and test on branches of its own and hand in pull requests.",
+    "The right comes back only on Dinis's word."
+   ]
   }
  ],
  "wording_changes": [
