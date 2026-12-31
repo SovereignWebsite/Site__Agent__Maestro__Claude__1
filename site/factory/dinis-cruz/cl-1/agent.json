@@ -53,7 +53,8 @@
       "area": "site/factory/dinis-cruz/cl-1/services/",
       "started": "2026-12-12T04:00Z",
       "previous": "gen 1 archived 9 Dec after swapping its key in 8 repositories",
-      "note": "gen 2 recycled at 602k on Dinis's request in its session (03:59:53Z, event e314e04b); archive after key hand-over"
+      "note": "gen 2 recycled at 602k on Dinis's request in its session (03:59:53Z, event e314e04b); archive after key hand-over",
+      "archived": "2026-12-31, hand-over checked, no vault lost (Dinis, cl-1.maestro's session, 13:45Z)"
     },
     {
       "name": "cl-1.ios.sgit@dinis",
@@ -426,7 +427,8 @@
       "work": "account A's video agent, twin of cl-2.services.video; raw recordings to finished videos; one shared vault with its twin (F-0041, 1xbx1xfl)",
       "started_by": "cl-1.maestro@dinis",
       "started": "2026-12-14T13:24Z",
-      "basis": "Dinis in cl-1.maestro's session ~13:20Z 14 Dec"
+      "basis": "Dinis in cl-1.maestro's session ~13:20Z 14 Dec",
+      "archived": "2026-12-31, hand-over checked, no vault lost (Dinis, cl-1.maestro's session, 13:45Z)"
     },
     {
       "name": "cl-1.sovereignweb.site@dinis",
