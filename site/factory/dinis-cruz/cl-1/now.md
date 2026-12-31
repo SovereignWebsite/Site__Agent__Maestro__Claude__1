@@ -333,3 +333,5 @@ Updated 2026-12-12T11:05Z.
 - 31 Dec 13:41Z: Dinis: "Move five, close two" (13:40:55Z, event 4adaea4c, this session): cl-1.send.skill, ambassador, pm, crm and tools move to cl-2, with pm's new key and crm's sealed keys; cl-1.send.website and cl-1.send.usage are archived (nothing unpushed). Five hand-overs asked.
 - 31 Dec 13:42Z: Dinis gave the move prompt to b.maestro's session (in this session, just after 13:41Z). cl-2 begins.
 - 31 Dec 13:42Z: signed the matching repositories condition for cl-1.infra. b.maestro began the take-over on Dinis's words in its session (13:41Z, Site__Agent__Maestro ef5baaa7).
+- 31 Dec 13:46Z: Dinis on the ten sleeping sessions: archive, but "make sure we don't lose any vaults that they might have, and that all have written their handover". All ten asked: keys sealed to me, files outside Git named, handover.md pushed. Each is archived only after I have checked both.
+- Dinis also points to account cl-8 (2% of its use). Proposed: the five Send agents go there, not to cl-2 (Site__Agent__Maestro 26b09d11). No answer yet; b.maestro waits with those five.
