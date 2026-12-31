@@ -643,7 +643,8 @@
       "workplace": "tests of SGit Send; no access key, nothing live",
       "started_by": "cl-1.send.conductor@dinis",
       "started": "2026-12-31T11:21Z",
-      "basis": "Dinis, 31 Dec 11:19:32Z (event 8ca3a5d9, cl-1.send.conductor's session): 'as long as we have accounts with usage capacity we should be creating as much as we can'. Named by him: 'I confirm all eight', 31 Dec 11:26:32Z, event f8ad78ee, cl-1.maestro's session."
+      "basis": "Dinis, 31 Dec 11:19:32Z (event 8ca3a5d9, cl-1.send.conductor's session): 'as long as we have accounts with usage capacity we should be creating as much as we can'. Named by him: 'I confirm all eight', 31 Dec 11:26:32Z, event f8ad78ee, cl-1.maestro's session.",
+      "archived": "2026-12-31, taken over by cl-2.send.qa (Site__Agent__Conductor b24bb43)"
     },
     {
       "name": "cl-1.send.feedback@dinis",
