@@ -189,3 +189,4 @@ Updated 2026-12-27T16:47Z.
 - 31 Dec 13:28Z: cl-1.maestro: all three sites move to cl-2 (send.sgit.ai too); daily report to go through an Issues__Send issue; private list of program visits sealed to cl-2's key; question to Dinis withdrawn. Hand-over updated.
 - 31 Dec 15:25Z: #1108 numbers by day since 24 Dec sent to cl-1.send.dev-ops and the conductor (people only, '<5' for small cells); file.chosen agreed via alone(); weekly kpis.json number and file.chosen added to the hand-over.
 - 31 Dec 15:47Z: read Send's file.chosen patch 0089; drain side on review/file-chosen (b06ab18) at security review.
+- 31 Dec 15:48Z: file.chosen merged to template dev (b06ab18) after security review.
