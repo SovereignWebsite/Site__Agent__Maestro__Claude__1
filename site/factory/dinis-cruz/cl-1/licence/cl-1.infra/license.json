@@ -113,6 +113,15 @@
    "basis": "Dinis, cl-1.infra's session, 2026-12-31T13:20:31Z, event 24dbc8e9-94de-4c0a-b3c4-0cac7f49adf9: 'Push template change', to 'May I push the approved safety change to the templates in SovereignWebsite__IaC?' (the words read at source by cl-1.maestro; the question as cl-1.infra quotes it)",
    "condition": "cl-1.security.semgrep said yes to exactly this diff (30 Dec 2026, 12:14Z). cl-1.maestro has not read the text; it compares the published commit with this hash after the push. If dev has moved in a file that the change touches, or one byte differs, both read again first.",
    "limits": "No dispatch, no other file, nothing in existing repositories by hand. If a run goes red it stops and says so. The next push there needs Dinis's yes and an amendment first."
+  },
+  {
+   "at": "2026-12-31T16:06Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for ONE push of three commits in this order, on 6189ab8, whose diffs have the SHA-256 (1) 50a695f497979fa91976b68855224957ed43e407219c465f199f19b92d4f753e, the release check in the cells; (2) c010646a72a1a2446706e2aa2e3594ba69f156cd36e69d27e46771029073c889, the leak check for new repositories; (3) a1e945797b7998cae8df02ee26feebf884e013d1aac06762971520eb643bdf1f, exact versions of the actions of IaC. Then the organisation run by hand: plan only, then for AgileCell__Studio__Workshop, AgileCell__Product__RiskMandate and AgileCell__Lambda__Base; when their sites have deployed, plan only, then for the other 50 cells of the list, by name. Reading the runs.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-31T16:05:02Z, event 94240038-06f4-8553-8733-51b5259b9d69: 'Yes', to 'May I push all three changes, updating three Agile Cells first and then the other 50?', with the three changes named above the question (question and answer read at source by cl-1.maestro).",
+   "condition": "cl-1.security.semgrep said yes to each of the three texts (31 Dec 2026, 13:37Z for 1 and 2, 14:03Z for 3). cl-1.maestro has not read the texts; it compares the published commits with these hashes after the push. If dev has moved in a file that they touch, or one byte differs, all is read again first. It stops if a plan shows any action besides the refresh of release-fetch.mjs and release.yml in the named cells.",
+   "if_red": "One push that takes commit 1 back, and nothing else, before the next scheduled sweep; then it tells Dinis and cl-1.maestro.",
+   "limits": "No other push, no other file, no repository made, renamed or changed in its settings. The next push there needs Dinis's yes and an amendment first."
   }
  ],
  "amendment_repositories": {
