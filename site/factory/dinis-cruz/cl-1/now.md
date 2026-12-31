@@ -325,3 +325,4 @@ Updated 2026-12-12T11:05Z.
 - 31 Dec 13:00Z: signed two changes: the longer overlap on Send's feedback lane (cl-1.send.feedback), and the agreed border in Issues__Send (cl-1.send.issues).
 - 31 Dec 13:15Z: signed two licences: cl-1.send.billing and cl-1.send.persona, each for its own area. Account B's seven cost verdicts are in, none blocking.
 - 31 Dec 13:17Z: signed the licence of cl-1.observatory (Agent Activity). First publication: the two patches security passed, once security has also read the page's own files; no reset run, since it would drop the log before mid December.
+- 31 Dec 13:22Z: Dinis, this session: "Count admin answers": signed answers on Send's admin Decisions page count as instructions, as also said to cl-1.send.conductor at 12:56:45Z. It begins with v0.2.75, when the signature is checked.
