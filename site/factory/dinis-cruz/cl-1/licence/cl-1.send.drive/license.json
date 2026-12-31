@@ -38,7 +38,6 @@
   "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
  ],
  "open": [
-  "DR1 lane confirmation naming cl-1.send.drive (Dinis)",
   "DR2 to DR5 and V6 file fixes in its area (lane_not, role.md lines, secrets_incidents and key_exposures)"
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
@@ -46,5 +45,11 @@
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.drive/license.json",
  "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
- "changed_from_draft": "The sign-out condition (V2): what happens at Google is left to cl-1.security.semgrep."
+ "changed_from_draft": "The sign-out condition (V2): what happens at Google is left to cl-1.security.semgrep.",
+ "lane_confirmed": {
+  "at": "2026-12-31T11:26Z",
+  "by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "condition": "DR1",
+  "text": "Met. Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight', in answer to a question that named cl-1.send.drive for what Send does with Google Drive: listing files, previews, details, folders, staying signed in. It confirms the lane only: releases, spending, writing to people and real contacts each still need his own yes."
+ }
 }

@@ -39,7 +39,6 @@
   "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
  ],
  "open": [
-  "DS1 lane confirmation naming cl-1.send.design (Dinis)",
   "DS2 to DS6 and G6 file fixes in its area (role.md lines, setup.json wording, secrets_incidents and key_exposures)"
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
@@ -47,5 +46,11 @@
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.design/license.json",
  "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
- "changed_from_draft": "Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'."
+ "changed_from_draft": "Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'.",
+ "lane_confirmed": {
+  "at": "2026-12-31T11:26Z",
+  "by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "condition": "DS1",
+  "text": "Met. Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight', in answer to a question that named cl-1.send.design for Send's look, pages and drawings. It confirms the lane only: releases, spending, writing to people and real contacts each still need his own yes."
+ }
 }
