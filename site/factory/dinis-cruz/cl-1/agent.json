@@ -870,7 +870,8 @@
       "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
       "workplace": "SGit-AI/SGit-AI__Website__Send",
       "started": "2026-12-20T22:41Z",
-      "basis": "Dinis in cl-1.send.conductor's session ~22:40Z 20 Dec (relayed)"
+      "basis": "Dinis in cl-1.send.conductor's session ~22:40Z 20 Dec (relayed)",
+      "archived": "2026-12-31T13:42Z, Dinis 13:40:55Z (event 4adaea4c, cl-1.maestro's session)"
     },
     {
       "name": "cl-1.send.pm@dinis",
@@ -903,7 +904,8 @@
       "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
       "work": "use of the SG/Send service: access keys, the daily limit of free transfers, totals; in its own environment",
       "started": "2026-12-23T15:13Z",
-      "basis": "Dinis by voice in cl-1.send.conductor's session, 23 Dec 15:10:26Z (event 4105abfc, read at source): 'if you create a new session here for the SG send ... that agent can control basically'"
+      "basis": "Dinis by voice in cl-1.send.conductor's session, 23 Dec 15:10:26Z (event 4105abfc, read at source): 'if you create a new session here for the SG send ... that agent can control basically'",
+      "archived": "2026-12-31T13:42Z, Dinis 13:40:55Z (event 4adaea4c, cl-1.maestro's session)"
     },
     {
       "name": "cl-1.send.crm@dinis",
