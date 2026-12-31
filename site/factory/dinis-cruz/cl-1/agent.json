@@ -662,6 +662,17 @@
       "started_by": "cl-1.send.conductor@dinis",
       "started": "2026-12-31T11:54Z",
       "basis": "Dinis, 31 Dec 11:52:38Z (event d441a12b, cl-1.send.conductor's session, as its start prompts give it): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' and 'can you also create one agent for Open Router?'"
+    },
+    {
+      "name": "cl-1.send.billing@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW",
+      "home": "Site__Agent__Conductor, its own area (Send cell)",
+      "cell": "the Send cell, led by cl-1.send.conductor",
+      "workplace": "our own billing, as words and code only; prices, Stripe and payments are Dinis's",
+      "started_by": "cl-1.send.conductor@dinis",
+      "started": "2026-12-31T12:08Z",
+      "basis": "Dinis, 31 Dec 12:03:32Z (event 1796243e, cl-1.send.conductor's session): 'can you also create an agent that is focused on billing? (i.e. our custom billing)'"
     }
   ],
   "waiting_on": [
