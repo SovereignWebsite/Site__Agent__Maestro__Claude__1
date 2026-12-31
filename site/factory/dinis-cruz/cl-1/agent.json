@@ -618,6 +618,17 @@
       "started": "2026-12-30T14:45Z",
       "start_prompt": "Site__Agent__Conductor cl-1/rm/starts/2026-12-30__cl-1.rm.evidence-gen1.md",
       "basis": "Dinis, 2026-12-30T14:37:14Z, event 1873ebb9, cl-1.rm.conductor's session"
+    },
+    {
+      "name": "cl-1.send.qa@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPhzQaLzDAx8G4aRGe",
+      "home": "its own area (Send cell)",
+      "cell": "the Send cell, led by cl-1.send.conductor",
+      "workplace": "tests of SGit Send; no access key, nothing live",
+      "started_by": "cl-1.send.conductor@dinis",
+      "started": "2026-12-31T11:21Z",
+      "basis": "Dinis, 31 Dec 11:19:32Z (event 8ca3a5d9, cl-1.send.conductor's session): 'as long as we have accounts with usage capacity we should be creating as much as we can'. He has not named this agent; asked in cl-1.maestro's session."
     }
   ],
   "waiting_on": [
