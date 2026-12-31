@@ -190,3 +190,4 @@ Updated 2026-12-27T16:47Z.
 - 31 Dec 15:25Z: #1108 numbers by day since 24 Dec sent to cl-1.send.dev-ops and the conductor (people only, '<5' for small cells); file.chosen agreed via alone(); weekly kpis.json number and file.chosen added to the hand-over.
 - 31 Dec 15:47Z: read Send's file.chosen patch 0089; drain side on review/file-chosen (b06ab18) at security review.
 - 31 Dec 15:48Z: file.chosen merged to template dev (b06ab18) after security review.
+- 31 Dec 16:04Z: read cl-1.send.dev-ops' one list of steps for billing and counting (#1108); answered: names fit, a per-day count for new steps (DETACHED_DAILY) to build when the first is on a branch; in the hand-over.
