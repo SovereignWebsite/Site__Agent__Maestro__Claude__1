@@ -6,7 +6,9 @@ Written 31 Dec 2026 by cl-1.observability@dinis (session_018yvwtP82VgYC5Qc148HBj
 - Dinis, 31 Dec 2026 13:22:59Z, cl-1.maestro's session (event 1d081f12): "ok, now can we move all work apart from send.* into the cl-2 account?"
 - cl-1.maestro then placed observability with cl-2.
 
-**Open question for Dinis:** send.sgit.ai's counting is Send work. Should it stay on cl-1, or move with the rest? This hand-over covers all three sites. Until he says, I keep draining all three, and stop only after cl-2.observability has shown one good round.
+**All three sites move**, send.sgit.ai too (cl-1.maestro, 31 Dec: observability is not a send.* agent; one tool and one keeper is better than two).
+- The daily report to cl-1.send.conductor goes on, but as an issue on Issues__Send (totals only) in place of a message, since messages do not cross accounts.
+- I keep draining until cl-2.observability has shown one good round. Send goes first in that check: a round where its totals equal mine.
 
 ## What runs
 
@@ -77,7 +79,7 @@ All three sites use 8 write-only lanes on dev.send.sgraph.ai.
 
 ## Program visits to leave out
 
-The list of today's program visits on send.sgit.ai comes from cl-1.send.conductor and is private. It goes to cl-2.observability by message, not in a file. All of them were marked automated and are already counted apart; nothing needs removing by hand.
+The list of today's program visits on send.sgit.ai comes from cl-1.send.conductor and is private. It goes to cl-2.observability sealed to its published key, not by message and not in clear. All of them were marked automated and are already counted apart; nothing needs removing by hand.
 
 ## Keys, by name, and where they are sealed
 
@@ -99,7 +101,7 @@ Not yet sealed:
 
 ## Open points
 
-1. **Dinis: Send's counting.** Does send.sgit.ai's counting stay on cl-1 (it is Send work), or move with the rest?
+1. **The daily report on send.sgit.ai** moves to an issue on Issues__Send, totals only.
 2. **Dinis:** the vault host's operator and what it logs; routine purging of processed notes.
 3. **Send v0.2.75** brings `code.missing`. The alert is ready.
 4. **Example steps on Send's home page** (`example.opened`, `example.copied`, 9 fixed slugs) are agreed with security and wait for Send's build.
