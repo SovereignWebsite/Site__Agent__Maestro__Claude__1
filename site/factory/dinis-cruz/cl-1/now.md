@@ -335,3 +335,4 @@ Updated 2026-12-12T11:05Z.
 - 31 Dec 13:42Z: signed the matching repositories condition for cl-1.infra. b.maestro began the take-over on Dinis's words in its session (13:41Z, Site__Agent__Maestro ef5baaa7).
 - 31 Dec 13:46Z: Dinis on the ten sleeping sessions: archive, but "make sure we don't lose any vaults that they might have, and that all have written their handover". All ten asked: keys sealed to me, files outside Git named, handover.md pushed. Each is archived only after I have checked both.
 - Dinis also points to account cl-8 (2% of its use). Proposed: the five Send agents go there, not to cl-2 (Site__Agent__Maestro 26b09d11). No answer yet; b.maestro waits with those five.
+- 31 Dec 13:47Z: signed the try site for cl-1.send.llm (try.ask.send.sgit.ai, dev only; security reads every page that sends to a model first). All five Send agents that move have written their hand-over.
