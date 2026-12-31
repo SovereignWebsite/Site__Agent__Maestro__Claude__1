@@ -200,3 +200,12 @@ Updated 2026-12-27T16:47Z.
 - 31 Dec 17:00Z: job steps merged to template dev (e87e8f1) on cl-1.security.semgrep's yes; dev-ops and the conductor told (v0.2.78 not held by the drain). make-a-card names need their privacy sentence in the release that first sends them.
 - 31 Dec 17:53Z: verified at source: "READY FOR THE ROUND" in b.maestro's outbox (point 62, 17:43Z, Site__Agent__Maestro 5a47611); my 20:20Z drain is skipped for all three sites; I compare after cl-2's drain.
 - 31 Dec 20:20Z (scheduled): SKIPPED for all three sites, as agreed (b.maestro outbox points 62 and 129); cl-2.observability drains this hour. I compare after.
+- 31 Dec 20:47Z: **the round, account A's half: EQUAL on all three sites.** cl-2.observability drained 20:20 to 20:25Z (b.maestro outbox point 142). I pulled both vaults of each site and ran compare_day.py (Site__Agent__Dev cl-2/observability) with template e87e8f1:
+
+  | Site | Rows 31 Dec | 31 Dec whole report, A / B | 30 Dec, A / B | Result |
+  |---|---|---|---|---|
+  | send.sgit.ai | 2721 | 2a501967ddac779d / 2a501967ddac779d | 19fe84df2cfdd6ae / same | EQUAL |
+  | newsroom.sgit.ai | 1773 | f0a22250274e268b / f0a22250274e268b | 588f9d660fbe4a00 / same | EQUAL |
+  | riskmandate.ai | 30 | adccdcdba57fa78b / adccdcdba57fa78b | 7ed89d6bc3da59cb / same | EQUAL |
+
+  Both conditions stood (totals agree; Dinis's yes to cl-2's four-hourly runs, 19:37:37Z, event d9330e20, point 129), so my four-hourly schedule is switched off for good at 20:47Z. cl-2.observability runs from 00:20Z.
