@@ -640,6 +640,28 @@
       "started_by": "cl-1.send.conductor@dinis",
       "started": "2026-12-31T11:37Z",
       "basis": "Dinis, 31 Dec 11:34:44Z (event 0dc38883, cl-1.send.conductor's session): 'do you have an agent here focused on this feedback lane (who can also be one that checks it, at regular intervals when I'm active here)'. Named by him, 31 Dec 11:50:02Z, event 65469283, cl-1.maestro's session: 'yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX'."
+    },
+    {
+      "name": "cl-1.send.openrouter@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo",
+      "home": "Site__Agent__Conductor, its own area (Send cell)",
+      "cell": "the Send cell, led by cl-1.send.conductor",
+      "workplace": "how our sites use OpenRouter; the page of openrouter.platform.sovereignweb.site as a patch",
+      "started_by": "cl-1.send.conductor@dinis",
+      "started": "2026-12-31T11:53Z",
+      "basis": "Dinis, 31 Dec 11:52:38Z (event d441a12b, cl-1.send.conductor's session, as its start prompts give it): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' and 'can you also create one agent for Open Router?'"
+    },
+    {
+      "name": "cl-1.send.issues@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPYf51HteSpfYgvV8d",
+      "home": "Site__Agent__Conductor, its own area (Send cell)",
+      "cell": "the Send cell, led by cl-1.send.conductor",
+      "workplace": "the GitHub issues of Send; set by its start prompt",
+      "started_by": "cl-1.send.conductor@dinis",
+      "started": "2026-12-31T11:54Z",
+      "basis": "Dinis, 31 Dec 11:52:38Z (event d441a12b, cl-1.send.conductor's session, as its start prompts give it): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' and 'can you also create one agent for Open Router?'"
     }
   ],
   "waiting_on": [
