@@ -323,3 +323,4 @@ Updated 2026-12-12T11:05Z.
 - 31 Dec 12:55Z: cl-1.send.conductor started cl-1.send.persona gen 1 (12:54Z). The overlap of two holders on Send's feedback lane is extended until v0.2.75 is live, 3 January 18:00Z at the latest.
 - 31 Dec 12:59Z: Dinis: "yes, agents act on what you answer on the Decisions page" and "please please release 2.75" (12:56:45Z, event f6d22a5f, cl-1.send.conductor's session). The first holds from v0.2.75 on, when the lane checks the signature; releases, money, people outside, keys, new agents and licences stay in a session. Still open with me: the change of the template.
 - 31 Dec 13:00Z: signed two changes: the longer overlap on Send's feedback lane (cl-1.send.feedback), and the agreed border in Issues__Send (cl-1.send.issues).
+- 31 Dec 13:15Z: signed two licences: cl-1.send.billing and cl-1.send.persona, each for its own area. Account B's seven cost verdicts are in, none blocking.
