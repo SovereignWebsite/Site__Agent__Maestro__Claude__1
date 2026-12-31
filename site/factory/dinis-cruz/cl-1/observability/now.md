@@ -194,3 +194,5 @@ Updated 2026-12-27T16:47Z.
 - 31 Dec 16:04Z: on Dinis's yes in this session, sealed to cl-2.observability's key (Site__Agent__Dev 40f24c0, fingerprint recomputed sha256:29e375390709ee14): keeper credentials of send.sgit.ai, newsroom.sgit.ai, riskmandate.ai, the shared report UI vault, and the private list of program visits; in sealed/, signed by me.
 - 31 Dec 16:06Z: restart.md top block brought up to date before compaction (context ~752k).
 - 31 Dec 16:20Z (scheduled, dev b06ab18): cl-2 not ready (its outbox), so ran as usual. send.sgit.ai 1279 rows, newsroom.sgit.ai 164, riskmandate.ai 2; 0 undecryptable, 0 rejected, no alerts; write address 400; code.missing none since v0.2.75. Security: fold hourly detached counts into days, identity steps per day too; building.
+- 31 Dec 16:29Z: compaction (context ~782k before; reloaded per the hook).
+- 31 Dec 16:30Z: detached steps counted per day merged to template dev (96405d9) after cl-1.security.semgrep's yes; tests pass. The data vault's history still holds the older hourly `.alone.json` files, encrypted to the drain key (not rewritten). Hand-over point 11 updated.

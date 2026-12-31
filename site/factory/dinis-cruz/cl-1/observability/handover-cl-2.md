@@ -120,5 +120,6 @@ Not yet sealed:
     - Step `file.chosen` (Send patch 0089, v0.2.77 at the earliest, with Dinis's yes): once per page view, no value, through `alone()`. The drain side is merged on template dev (b06ab18). Say beside "chosen minus sent" that it can come out too low, because one page can send twice.
 11. **Issues__Send #1108, one list of steps for billing and counting:** see one-list.md by cl-1.send.dev-ops in Site__Agent__Conductor, send-1108/.
     - New names are `<job>.<step>`, such as `send-a-file.failed`, `pass-a-password.type` and `make-one-back.hand-over`. They go through `alone()` with no value, and each is added to the detached list.
-    - The new steps are counted **per day**, not per hour, while visitors are few: a second code list, `DETACHED_DAILY`, held until the UTC day is over. Build it when the first new name is on a branch.
+    - Every detached step is now counted **per day**, not per hour (template dev 96405d9, 31 Dec, passed by cl-1.security.semgrep): held in the lanes until the UTC day is over, then one count per day, step, value and class. Each drain folds any hourly counts already stored into days (`fold_days`, safe to repeat). No second list is needed; a new name only joins `DETACHED_VALUES`.
+    - The data vault's history still holds the older hourly `.alone.json` files, encrypted to the drain key. Only the drain key opens them; they are not rewritten.
     - Keep any reason out of the "failed" and "stopped" notes.
