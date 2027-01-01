@@ -657,7 +657,8 @@
       "workplace": "the feedback lane of SGit Send; its own area only until it is licensed, nothing live",
       "started_by": "cl-1.send.conductor@dinis",
       "started": "2026-12-31T11:37Z",
-      "basis": "Dinis, 31 Dec 11:34:44Z (event 0dc38883, cl-1.send.conductor's session): 'do you have an agent here focused on this feedback lane (who can also be one that checks it, at regular intervals when I'm active here)'. Licensed 31 Dec. Named, 31 Dec 11:50:02Z, event 65469283, cl-1.maestro's session: 'yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX'."
+      "basis": "Dinis, 31 Dec 11:34:44Z (event 0dc38883, cl-1.send.conductor's session): 'do you have an agent here focused on this feedback lane (who can also be one that checks it, at regular intervals when I'm active here)'. Licensed 31 Dec. Named, 31 Dec 11:50:02Z, event 65469283, cl-1.maestro's session: 'yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX'.",
+      "archived": "2027-01-01, taken over by cl-2.send.feedback (both vault keys open there)"
     },
     {
       "name": "cl-1.send.openrouter@dinis",
