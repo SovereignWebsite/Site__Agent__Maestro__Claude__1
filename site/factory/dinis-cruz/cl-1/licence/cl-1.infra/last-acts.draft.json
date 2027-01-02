@@ -1,0 +1,23 @@
+{
+  "amendment_last_acts": {
+    "for": "cl-1.infra@dinis gen 5",
+    "status": "DRAFT, NOT IN FORCE. Written by cl-1.licence-to-operate gen 4 on 2027-01-02T11:22Z and sent as a message, as it has no signing key any more; placed here word for word by cl-1.maestro, but for the field cl-1.maestro_checked. Valid only after Dinis's yes in cl-1.infra's session that names the three acts, and cl-1.maestro's signature",
+    "asked_by": "cl-1.maestro, 2027-01-02T11:19:32Z, after Dinis's 'Yes' in its session (11:18:55Z, event 272136ad)",
+    "checked_by_issuer": "2027-01-02T11:20Z: SovereignWebsite__IaC dev at 0ab119f5; Site__Agent__Infra dev daa4a54: policy-1.patch 77e5381a..., policy-2.patch 9fe48ff1..., web-archive.patch 315273a9..., retire-key-gen5.patch 98ae616d... (all four as given). policy-1 and policy-2 change policy/abp.json; web-archive.patch changes org/repos.json and org/signer-overrides.json; retire-key-gen5.patch changes team/keys.json.",
+    "cl-1.maestro_checked": "2027-01-02T11:21Z: the two readings of cl-2.security, c56399b and 2d9517f in Site__Agent__Security, name these hashes and say yes.",
+    "adds": [
+      "LA1: ONE push to SovereignWebsite__IaC dev, on 0ab119f, of three commits in this order: policy-1.patch (sha256 77e5381a6cfc78828ad64c585bcd806db1b3dcad79384627aac710217f867abc), policy-2.patch (9fe48ff184a9c6bf643ee50b2de343ceadad49ad6c4d8d72d9e5e6d43218eace), web-archive.patch (315273a9317b5e30542109a94aa259e7695cb775a98b7336ffa75bd966ea8127), from Site__Agent__Infra dev, site/factory/dinis-cruz/cl-2/drafts/policy-entries/ and cl-1/drafts/.",
+      "LA2: Org apply by hand for the one cell AgileCell__Service__Web-Archive: a plan-only run first, read by cl-1.infra (it touches that cell and nothing else), then the run; once.",
+      "LA3: As the very last act, a push of its own to SovereignWebsite__IaC dev: retire-key-gen5.patch (sha256 98ae616d047c7dd62ebb507599bd5f3d86240dc52b449ccfc75532944244fb89), which retires cl-1.infra gen 5's own key; only its date may change with the day, and the hash of the pushed diff, with that date alone changed, goes to cl-1.maestro."
+    ],
+    "conditions": [
+      "Valid only after Dinis's yes in cl-1.infra's session to a question that names the three acts; the event goes to cl-1.maestro before LA1.",
+      "Each act once. If IaC dev has moved from 0ab119f, or one byte of a patch differs from its hash, it stops and asks.",
+      "The checks are green before each push; if LA1's checks or LA2's run go red, it stops, tells Dinis and cl-1.maestro, and does nothing further.",
+      "No other path, cell, key or repository; not policy-3.patch or policy-4.patch; no repository setting beyond what web-archive.patch declares, and the new cell's repository is public (standing condition 8.1).",
+      "Readings: cl-2.security yes to policy-1 and policy-2 (Site__Agent__Security c56399b) and to web-archive.patch (2d9517f), per cl-1.maestro; the issuer has not checked those commits. retire-key-gen5.patch has no reading known: it changes team/keys.json, which every signature check reads, so a reading by cl-2.security at its hash is needed before LA3 (the issuer's advice; cl-1.maestro may decide otherwise).",
+      "It ends with LA3, and the licence of cl-1.infra gen 5 with it ('ended, key retired'); after LA3 it pushes nothing anywhere."
+    ],
+    "not_covered": "The gate of Site__Skills and the two commits of Site__Agent__Programme-Manager (account B's); anything else."
+  }
+}
